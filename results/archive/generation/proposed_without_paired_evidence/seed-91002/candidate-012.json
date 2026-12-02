@@ -1,0 +1,354 @@
+{
+  "valid": true,
+  "document": {
+    "version": 1,
+    "report": {
+      "send": [
+        "lt",
+        [
+          "var",
+          "last_outcome"
+        ],
+        [
+          "if",
+          [
+            "gt",
+            [
+              "var",
+              "tokens"
+            ],
+            0
+          ],
+          [
+            "max",
+            0,
+            [
+              "sub",
+              1000000,
+              [
+                "div",
+                104,
+                [
+                  "var",
+                  "tokens"
+                ]
+              ]
+            ]
+          ],
+          1000000
+        ]
+      ],
+      "intervalMs": [
+        "if",
+        [
+          "lt",
+          [
+            "var",
+            "last_outcome"
+          ],
+          0.5
+        ],
+        [
+          "if",
+          [
+            "lt",
+            [
+              "var",
+              "last_outcome"
+            ],
+            0.3
+          ],
+          30,
+          50
+        ],
+        [
+          "if",
+          [
+            "gt",
+            [
+              "var",
+              "last_outcome"
+            ],
+            0.8
+          ],
+          20,
+          100
+        ]
+      ],
+      "memory": [
+        [
+          "if",
+          [
+            "lt",
+            [
+              "var",
+              "last_outcome"
+            ],
+            0.5
+          ],
+          [
+            "var",
+            "last_outcome"
+          ],
+          [
+            "m",
+            0
+          ]
+        ],
+        [
+          "m",
+          1
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "m",
+          4
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "m",
+          6
+        ],
+        [
+          "m",
+          7
+        ]
+      ]
+    },
+    "dispatch": {
+      "admit": true,
+      "score": [
+        "add",
+        [
+          "var",
+          "estimated_path_delay"
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "var",
+              "work"
+            ],
+            [
+              "var",
+              "server_rate"
+            ]
+          ],
+          [
+            "if",
+            [
+              "gt",
+              [
+                "var",
+                "known"
+              ],
+              0
+            ],
+            [
+              "if",
+              [
+                "gt",
+                [
+                  "var",
+                  "available"
+                ],
+                0
+              ],
+              [
+                "max",
+                0,
+                [
+                  "sub",
+                  [
+                    "var",
+                    "reported_queue_delay"
+                  ],
+                  [
+                    "var",
+                    "age"
+                  ]
+                ]
+              ],
+              1000000.0
+            ],
+            [
+              "mul",
+              [
+                "var",
+                "slack"
+              ],
+              0.1
+            ]
+          ]
+        ]
+      ],
+      "memory": [
+        [
+          "m",
+          0
+        ],
+        [
+          "m",
+          1
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "m",
+          4
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "m",
+          6
+        ],
+        [
+          "m",
+          7
+        ]
+      ]
+    }
+  },
+  "origin": {
+    "methodId": "proposed_without_paired_evidence",
+    "kind": "generated",
+    "callReceiptSha256": "567f8472583d195e6523592748142429e73573e51892ef0fbc379e7da085d3bd",
+    "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-025.json",
+    "operator": "policy_revision_12",
+    "generationRole": "report",
+    "attempts": [
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-025.json",
+        "sha256": "567f8472583d195e6523592748142429e73573e51892ef0fbc379e7da085d3bd",
+        "callIndex": 25,
+        "completionTokens": 290
+      }
+    ]
+  },
+  "policySha256": "9d439567d4be4909999f9ad769186c61f52dbaa9992efa76eef6f923685f112a",
+  "slot": 12,
+  "thought": "Adjusted the reporting interval to be more frequent (20ms) when the last outcome is very good (last_outcome > 0.8), to capture favorable conditions and maintain high performance. Retained the existing logic for poor outcomes to ensure timely adjustments.",
+  "score": 0.6243262037444866,
+  "critical": 0.6146640585475918,
+  "ordinary": 0.6629747845320652,
+  "telemetry": 1676.4800000000002,
+  "rows": [
+    {
+      "caseIndex": 0,
+      "environmentId": 0,
+      "critical": 0.9406844106463879,
+      "ordinary": 0.9620253164556962,
+      "telemetry": 237.12,
+      "directory": "results/episodes/22e1f239b5710a9fec2f3f58139af46ac0442893c41766733298a08177e122df"
+    },
+    {
+      "caseIndex": 1,
+      "environmentId": 0,
+      "critical": 0.9650190114068441,
+      "ordinary": 0.9736627194773377,
+      "telemetry": 954.72,
+      "directory": "results/episodes/604333901c821a515ec4d7994f684f4b8c8963a3ffb30ef674df719799bbe5aa"
+    },
+    {
+      "caseIndex": 2,
+      "environmentId": 0,
+      "critical": 0.9695817490494296,
+      "ordinary": 0.9630461412821559,
+      "telemetry": 3837.6,
+      "directory": "results/episodes/dd86a6eab821b1fdeb365f4fefbd346ed8293ecb4567884687bedee67d0bbcf0"
+    },
+    {
+      "caseIndex": 3,
+      "environmentId": 0,
+      "critical": 0.29224876070301936,
+      "ordinary": 0.40663405321560675,
+      "telemetry": 237.12,
+      "directory": "results/episodes/6a20e44d0a763385b0bdee32ebf0ffc280cf83732f2e0b595ee9410e595823b8"
+    },
+    {
+      "caseIndex": 4,
+      "environmentId": 0,
+      "critical": 0.2782785038305543,
+      "ordinary": 0.3139243527025415,
+      "telemetry": 954.72,
+      "directory": "results/episodes/33d08daa40a97c6f2f68335bcefc618a32b70eb246cf4d8af42b71db3f2a26af"
+    },
+    {
+      "caseIndex": 5,
+      "environmentId": 0,
+      "critical": 0.27602523659305994,
+      "ordinary": 0.31738456031499823,
+      "telemetry": 3837.6,
+      "directory": "results/episodes/458bf1d2de38bdc65918896434497e3cc63852b9eab55583806e62156bbe48d5"
+    },
+    {
+      "caseIndex": 6,
+      "environmentId": 0,
+      "critical": 0.9198201573623079,
+      "ordinary": 0.9752454991816694,
+      "telemetry": 237.12,
+      "directory": "results/episodes/47e81e9b14cafc24091ea713c18d259595f77df3b1b4b98a328d9d56c0f275a7"
+    },
+    {
+      "caseIndex": 7,
+      "environmentId": 0,
+      "critical": 0.938928437617085,
+      "ordinary": 0.9670621931260229,
+      "telemetry": 954.72,
+      "directory": "results/episodes/a58ebfc11ad755c7bf59c77afefd80a6ca38d1a0e1e6d238826c18c1376d9a9f"
+    },
+    {
+      "caseIndex": 8,
+      "environmentId": 0,
+      "critical": 0.9546646684151368,
+      "ordinary": 0.9568330605564648,
+      "telemetry": 3837.6,
+      "directory": "results/episodes/467b9da6ba408892bfb305a7398cec5bccdec040cedf115c28b99f4cd7be8ad8"
+    },
+    {
+      "caseIndex": 9,
+      "environmentId": 0,
+      "critical": 0.2966326982720425,
+      "ordinary": 0.43939759036144577,
+      "telemetry": 237.12,
+      "directory": "results/episodes/2dd67702b57d498b7e6f653a7813faa6c76d642afa8a8e9fca40392717a3c6c5"
+    },
+    {
+      "caseIndex": 10,
+      "environmentId": 0,
+      "critical": 0.2680549401860877,
+      "ordinary": 0.33518072289156625,
+      "telemetry": 954.72,
+      "directory": "results/episodes/2869de58e6c2bfa749ebfc5d391e6a939c54641633586f9c0942c5f47589dcd0"
+    },
+    {
+      "caseIndex": 11,
+      "environmentId": 0,
+      "critical": 0.2760301284891449,
+      "ordinary": 0.3453012048192771,
+      "telemetry": 3837.6,
+      "directory": "results/episodes/4b86454bab75f44fb7ef1e2f688413c6716b3a49f881b0a36cbeb5c8bc11f87f"
+    }
+  ]
+}

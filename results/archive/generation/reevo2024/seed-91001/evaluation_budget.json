@@ -1,0 +1,66 @@
+{
+  "panels": {
+    "0": {
+      "reserved": 12
+    },
+    "1": {
+      "reserved": 12
+    },
+    "2": {
+      "reserved": 12
+    },
+    "3": {
+      "reserved": 12
+    },
+    "4": {
+      "reserved": 12
+    },
+    "5": {
+      "reserved": 12
+    },
+    "6": {
+      "reserved": 12
+    },
+    "7": {
+      "reserved": 12
+    },
+    "8": {
+      "reserved": 12
+    },
+    "9": {
+      "reserved": 12
+    },
+    "10": {
+      "reserved": 12
+    },
+    "11": {
+      "reserved": 12
+    },
+    "12": {
+      "reserved": 12
+    },
+    "13": {
+      "reserved": 12
+    },
+    "14": {
+      "reserved": 12
+    },
+    "15": {
+      "reserved": 12
+    },
+    "16": {
+      "reserved": 12
+    },
+    "17": {
+      "reserved": 12
+    },
+    "18": {
+      "reserved": 12
+    },
+    "19": {
+      "reserved": 12
+    }
+  },
+  "pairs": {},
+  "chargedTrainingEpisodeSlots": 240
+}

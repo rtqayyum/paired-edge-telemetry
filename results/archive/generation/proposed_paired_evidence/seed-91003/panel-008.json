@@ -1,0 +1,103 @@
+{
+  "critical": 0.6212985789275046,
+  "ordinary": 0.6610596722684294,
+  "telemetry": 786.4133333333333,
+  "rows": [
+    {
+      "caseIndex": 0,
+      "environmentId": 0,
+      "critical": 0.9536121673003802,
+      "ordinary": 0.9785626786443447,
+      "telemetry": 222.56,
+      "directory": "results/episodes/acb3a586b470b20ff561ea26cef706e295adf9fa27bd452619625e55a389dabc"
+    },
+    {
+      "caseIndex": 1,
+      "environmentId": 0,
+      "critical": 0.9562737642585551,
+      "ordinary": 0.9685585953450387,
+      "telemetry": 436.8,
+      "directory": "results/episodes/80079b6f25f56ee530208dae3b71f1287726ff32e70b6168dfdfb5a7af3e8a70"
+    },
+    {
+      "caseIndex": 2,
+      "environmentId": 0,
+      "critical": 0.9463878326996198,
+      "ordinary": 0.9383421804818293,
+      "telemetry": 628.16,
+      "directory": "results/episodes/e669b5de1e063773226025ef574ff2943c2aee0a9fb23a4d78c242a99836dd5f"
+    },
+    {
+      "caseIndex": 3,
+      "environmentId": 0,
+      "critical": 0.29337539432176657,
+      "ordinary": 0.4208328361770672,
+      "telemetry": 237.12,
+      "directory": "results/episodes/ec0c8dc6fca37c12c0ec1cd561a17bbae3f34db36385e66d6f0fa49ea747767d"
+    },
+    {
+      "caseIndex": 4,
+      "environmentId": 0,
+      "critical": 0.2938260477692654,
+      "ordinary": 0.32716859563297934,
+      "telemetry": 709.28,
+      "directory": "results/episodes/62979aaf7512a9b32616687473901568867fcb8e95056ea98b9fae492323b197"
+    },
+    {
+      "caseIndex": 5,
+      "environmentId": 0,
+      "critical": 0.29337539432176657,
+      "ordinary": 0.33146402577258083,
+      "telemetry": 2379.52,
+      "directory": "results/episodes/552fb1ab8cde9141831f3255b63aea539bbe8a0a87e8466d318b9c905c120109"
+    },
+    {
+      "caseIndex": 6,
+      "environmentId": 0,
+      "critical": 0.9509179467965531,
+      "ordinary": 0.9588788870703764,
+      "telemetry": 220.48,
+      "directory": "results/episodes/087d6e7ae13fc5d25e58c3dac404e18173f32eb6e1a746c9553cbf4aea3f35dd"
+    },
+    {
+      "caseIndex": 7,
+      "environmentId": 0,
+      "critical": 0.9512926189584114,
+      "ordinary": 0.9605155482815058,
+      "telemetry": 401.44,
+      "directory": "results/episodes/d6ff6acb44536fb9b5ed640199f58e33bda23ab95eb0b4359f2429c285a19e8b"
+    },
+    {
+      "caseIndex": 8,
+      "environmentId": 0,
+      "critical": 0.9408017984263769,
+      "ordinary": 0.9521276595744681,
+      "telemetry": 869.44,
+      "directory": "results/episodes/fb13d3d04273e55711e3fa1f7efaf8d64e5f5e607b07b3bc088f78ccf223b93b"
+    },
+    {
+      "caseIndex": 9,
+      "environmentId": 0,
+      "critical": 0.2913159060700044,
+      "ordinary": 0.3710843373493976,
+      "telemetry": 232.96,
+      "directory": "results/episodes/b62e880f98ac736025398897d3c1647a4d82803a6cb1360581b4f6f3c1da1be6"
+    },
+    {
+      "caseIndex": 10,
+      "environmentId": 0,
+      "critical": 0.28644217988480286,
+      "ordinary": 0.36048192771084336,
+      "telemetry": 698.88,
+      "directory": "results/episodes/74cc826bba2eef9ccfdc3906adbb39f5f0d89246a8a02805ef07780132f952f8"
+    },
+    {
+      "caseIndex": 11,
+      "environmentId": 0,
+      "critical": 0.29796189632255204,
+      "ordinary": 0.3646987951807229,
+      "telemetry": 2400.32,
+      "directory": "results/episodes/f22d58c88300e327e9567a2e3492ee56b8292db31d8dbbb446cf403a4fd9d07d"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "collect": 20,
+  "joint": 80,
+  "pretrained": true,
+  "checkpoint": "results/episodes/a86633662cf1c66abeede71c26e338eec5fdd15fa9081938bcd347c63326b662/learning.pt",
+  "checkpointSha256": "36a4c731fb99a0dd7cf18ba3bd08905da4efde107a99e51b1d62b470620ac9e1"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "validGenerated": 20,
+  "operations": [
+    "crossover",
+    "initial_population",
+    "long_term_reflection",
+    "mutation",
+    "short_term_reflection"
+  ],
+  "routingScoreVariants": 7,
+  "routingProbeVariants": 2,
+  "routingProbeMeaning": "128 fixed synthetic observation histories; diagnostic differences do not prove general equivalence or performance"
+}

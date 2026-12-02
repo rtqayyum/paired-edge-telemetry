@@ -1,0 +1,9 @@
+# Python 3.9 CPU environment, isolated from the previous study.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+matplotlib==3.9.4
+traci==1.28.0
+sumolib==1.28.0
+# PyTorch is installed separately from its official CPU wheel index:
+# torch==2.5.1, https://download.pytorch.org/whl/cpu

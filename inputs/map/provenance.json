@@ -1,0 +1,12 @@
+{
+  "source": "Archived OpenStreetMap road extract and converted SUMO network",
+  "reuse": "Road map only; no old mobility traces, task files or performance results",
+  "copiedOn": "2026-11-11",
+  "files": {
+    "map.osm.xml": "4c6e639f0a6c345aae995252b28f214a0fb9c3f1c891b4b5770812c07baec423",
+    "map.net.xml": "f060697bc06d4d78f714e1260410d52eb582787bf67e615157d65f56ed9a3c13"
+  },
+  "attribution": "OpenStreetMap contributors",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "releaseChange": "Removed only XML comments containing workstation paths; canonical XML elements and attributes are unchanged."
+}

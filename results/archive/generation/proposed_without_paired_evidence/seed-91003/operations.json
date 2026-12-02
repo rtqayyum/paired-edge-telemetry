@@ -1,0 +1,106 @@
+[
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "policy_revision_14",
+    "attempt": 0,
+    "error": "Policy exceeds expression depth or role node limit",
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-027.json",
+      "sha256": "ef1faf701e01fd9952fcd38988aecb015737130ddf693f71e4b8ba1104020199",
+      "callIndex": 27,
+      "completionTokens": 427
+    }
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "policy_revision_14",
+    "attempt": 1,
+    "error": "Policy exceeds expression depth or role node limit",
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-028.json",
+      "sha256": "6878130523c08bb346db128710155088903f5c82c37110b9cc5c822309d62039",
+      "callIndex": 28,
+      "completionTokens": 426
+    }
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  }
+]

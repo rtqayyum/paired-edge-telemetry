@@ -1,0 +1,94 @@
+[
+  {
+    "operation": "paired_interventions",
+    "count": 2
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "paired_interventions",
+    "count": 4
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "paired_interventions",
+    "count": 6
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "paired_interventions",
+    "count": 8
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "caseIndex": 9,
+  "server": 2,
+  "decision": 141,
+  "time": 24.0,
+  "observableServerState": {
+    "arrival_rate": 51.374096322915086,
+    "available": 1,
+    "head_wait": 0.0,
+    "idle_resource": 80.0,
+    "last_outcome": 1.0,
+    "last_report_queue": 0.035118672813999996,
+    "queue_change": -0.035118672813999996,
+    "queue_delay": 0.0,
+    "queue_work": 0.0,
+    "report_age": 1.0,
+    "service_rate": 80.0,
+    "storage": 307200.0,
+    "time": 24.0,
+    "tokens": 80.0
+  },
+  "preInterventionPrefixSha256": "3c67d7f7004f6855114b0a84ecc1deaba4c95243c372b83db495f3c242246182",
+  "deltaCritical": 0.0,
+  "deltaOrdinary": 0.0,
+  "deltaTelemetryIpBytes": 0.0,
+  "measuredDeltaUtility": 0.0,
+  "refreshDirectory": "results/episodes/cf6740900641c293dd18ba774270f074df27adaf8f46afce24dd1270fa91becd",
+  "holdDirectory": "results/episodes/4495f89b63a93db94f00ee339978a2a8b9bd0cf9b5514329c7f5a4ea6ec2b5a7",
+  "rule": "Full measured continuations; control cost and delay are included. No benefit is assumed."
+}

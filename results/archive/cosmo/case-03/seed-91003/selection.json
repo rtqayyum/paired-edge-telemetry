@@ -1,0 +1,40 @@
+{
+  "methodId": "cosmo2026",
+  "caseIndex": 3,
+  "policySeed": 91003,
+  "selected": {
+    "checkpoint": "results/cosmo/case-03/seed-91003/checkpoint-040.pt",
+    "checkpointSha256": "45decc0c1cf3e3aee982fb405bf799e7d9c03acca6120763dbf2fa3931f66972",
+    "policySha256": "d9107883d48f34ae22b9e2ef6b895167b4d8d2e783502b77f0e46c21e21864b2",
+    "critical": 0.11531079075050063,
+    "ordinary": 0.5674144187315158,
+    "score": 0.20573151634670367,
+    "telemetry": 236.16,
+    "maxActorP99PolicyAndIpcUs": 942.495
+  },
+  "candidates": [
+    {
+      "checkpoint": "results/cosmo/case-03/seed-91003/checkpoint-040.pt",
+      "checkpointSha256": "45decc0c1cf3e3aee982fb405bf799e7d9c03acca6120763dbf2fa3931f66972",
+      "policySha256": "d9107883d48f34ae22b9e2ef6b895167b4d8d2e783502b77f0e46c21e21864b2",
+      "critical": 0.11531079075050063,
+      "ordinary": 0.5674144187315158,
+      "score": 0.20573151634670367,
+      "telemetry": 236.16,
+      "maxActorP99PolicyAndIpcUs": 942.495
+    },
+    {
+      "checkpoint": "results/cosmo/case-03/seed-91003/checkpoint-080.pt",
+      "checkpointSha256": "ff396720e536bb3c58a38e760e4b441eba91e94bcfd4c333356d5bf147eca613",
+      "policySha256": "b49382444d6ab9862c12917d1bb4234c83527e99999b7b5b0eab3673697d128f",
+      "critical": 0.1338136749922788,
+      "ordinary": 0.45421666329131205,
+      "score": 0.19789427265208548,
+      "telemetry": 236.16,
+      "maxActorP99PolicyAndIpcUs": 1042.551
+    }
+  ],
+  "developmentSha256": "6ebcedb7397dfd1a633a3c865e1fc4025979f661822954bdc53d6680405a9238",
+  "encoderCollectionEpisodes": 20,
+  "jointLearningEpisodes": 80
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "operation": "initial_population",
+    "index": 0
+  },
+  {
+    "operation": "initial_population",
+    "index": 1
+  },
+  {
+    "operation": "initial_population",
+    "index": 2
+  },
+  {
+    "operation": "initial_population",
+    "index": 3
+  },
+  {
+    "operation": "initial_population",
+    "index": 4
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "long_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "reevo_mutation_1_0",
+    "attempt": 0,
+    "error": "Expecting ',' delimiter: line 1 column 2323 (char 2322)",
+    "receipt": {
+      "path": "results/generation/reevo2024/seed-91003/model_calls/call-016.json",
+      "sha256": "b64925c1a72dd37205b5e6049b998ba561a9081fd204ebcad433c77386e01d39",
+      "callIndex": 16,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "reevo_mutation_1_0",
+    "attempt": 1,
+    "error": "Expecting ',' delimiter: line 1 column 2306 (char 2305)",
+    "receipt": {
+      "path": "results/generation/reevo2024/seed-91003/model_calls/call-017.json",
+      "sha256": "531aea5bfe13bfa741cd79928e8372b6a14b66500a17bb9a494f7e37d4d811f5",
+      "callIndex": 17,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "mutation",
+    "generation": 1
+  },
+  {
+    "operation": "mutation",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "reevo_crossover_2_3",
+    "attempt": 0,
+    "error": "Expecting ',' delimiter: line 22 column 1919 (char 2447)",
+    "receipt": {
+      "path": "results/generation/reevo2024/seed-91003/model_calls/call-026.json",
+      "sha256": "d9ac86b92b465b97fd735af7af57b8940f718a77c32d4257c9152f66b7409873",
+      "callIndex": 26,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "reevo_crossover_2_4",
+    "attempt": 0,
+    "error": "Expecting ',' delimiter: line 1 column 2323 (char 2322)",
+    "receipt": {
+      "path": "results/generation/reevo2024/seed-91003/model_calls/call-029.json",
+      "sha256": "95a7ae43ccb2126e13dc43075b27eea6ca85507a88eaae3faf688f77e96698e8",
+      "callIndex": 29,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "long_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "mutation",
+    "generation": 2
+  },
+  {
+    "operation": "mutation",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 3
+  },
+  {
+    "operation": "crossover",
+    "generation": 3
+  },
+  {
+    "operation": "long_term_reflection",
+    "generation": 3
+  }
+]

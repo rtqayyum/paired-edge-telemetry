@@ -1,0 +1,29 @@
+{
+  "valid": false,
+  "error": "Invalid program schema",
+  "slot": 14,
+  "thought": "Malformed real-model output after charged repair: Policy exceeds expression depth or role node limit",
+  "document": {},
+  "origin": {
+    "methodId": "proposed_without_paired_evidence",
+    "kind": "generated",
+    "callReceiptSha256": "6878130523c08bb346db128710155088903f5c82c37110b9cc5c822309d62039",
+    "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-028.json",
+    "operator": "policy_revision_14",
+    "generationRole": "report",
+    "attempts": [
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-027.json",
+        "sha256": "ef1faf701e01fd9952fcd38988aecb015737130ddf693f71e4b8ba1104020199",
+        "callIndex": 27,
+        "completionTokens": 427
+      },
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-028.json",
+        "sha256": "6878130523c08bb346db128710155088903f5c82c37110b9cc5c822309d62039",
+        "callIndex": 28,
+        "completionTokens": 426
+      }
+    ]
+  }
+}

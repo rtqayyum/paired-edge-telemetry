@@ -1,0 +1,4 @@
+<config>
+    <interface among='gNB* gNodeB* gnb* *Gnb* upf* *Upf*' address='10.x.x.x' netmask='255.255.255.0'/>
+    <interface hosts='*' address='192.168.x.x' netmask='255.255.254.0'/>
+</config>

@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "studyId": "TelemetrySynthesisV2",
+  "designedOn": "2026-11-29",
+  "status": "DESIGN_ONLY_NOT_REGISTERED",
+  "goal": "Test paired simulator feedback for offline reporting and dispatch program synthesis",
+  "execution": {
+    "computeLocation": "HPC_ONLY",
+    "scheduler": "Slurm",
+    "campaignCount": 1,
+    "submitReady": false,
+    "pathConfiguration": "TPS_HPC_ROOT and TPS_STACK_ROOT environment variables"
+  },
+  "methodIds": [
+    "proposed_paired_evidence",
+    "cosmo2026",
+    "reevo2024",
+    "coupleevo2026",
+    "power4_control",
+    "proposed_without_paired_evidence"
+  ],
+  "learnedMethodIds": [
+    "proposed_paired_evidence",
+    "cosmo2026",
+    "reevo2024",
+    "coupleevo2026",
+    "proposed_without_paired_evidence"
+  ],
+  "llmMethodIds": [
+    "proposed_paired_evidence",
+    "reevo2024",
+    "coupleevo2026",
+    "proposed_without_paired_evidence"
+  ],
+  "model": {
+    "repository": "Qwen/Qwen2.5-72B-Instruct-GGUF",
+    "revision": "7ca3bc388f97b264c4283bc9bf1055e2abc38441",
+    "precision": "Q4_K_M",
+    "runtime": "Pinned llama.cpp; existing verified runtime reused read-only",
+    "perTaskInference": false,
+    "generationSettings": {
+      "baseTemperature": 0.7,
+      "topP": 0.9,
+      "maxOutputTokensPerCall": 2048,
+      "contextTokens": 8192
+    },
+    "note": "Preserve author search operators, including temperature adjustments, within identical call/token ceilings; all repairs and reflections count"
+  },
+  "scenario": {
+    "map": "inputs/map/map.net.xml",
+    "mapProvenance": "inputs/map/provenance.json",
+    "roadRegion": "Dubai downtown; archived map only, all movement and task traces generated anew",
+    "vehiclesRequested": [
+      75,
+      150
+    ],
+    "offeredLoad": [
+      0.7,
+      1.2
+    ],
+    "aggregateTelemetryIpBytesPerSecond": [
+      240,
+      960,
+      3840
+    ],
+    "serverRatesWorkUnitsPerSecond": [
+      80,
+      80,
+      80,
+      80
+    ],
+    "roles": "One ingress/execution node (server 0) plus three remote service nodes",
+    "serviceDiscipline": "Non-preemptive FCFS at each server; rejected tasks remain in offered denominators",
+    "duration": {
+      "mobilitySeconds": 60,
+      "stepSeconds": 0.5,
+      "taskStartSeconds": 10,
+      "taskStopSeconds": 60,
+      "drainStopSeconds": 62.5
+    },
+    "tasks": {
+      "arrivalProcess": "Independent pre-generated Poisson task streams within each vehicle's active window",
+      "criticalProbability": 0.35,
+      "criticalDeadlineSeconds": 0.7,
+      "ordinaryDeadlineSeconds": 2,
+      "workUniform": [
+        1,
+        2
+      ],
+      "requestBytes": 1200,
+      "responseBytes": 240,
+      "loadDefinition": "Expected offered work per second divided by total nominal server capacity (320); normalize intensity using mean active vehicles during the offer window",
+      "identicalExogenousTaskFilesAcrossMethods": true
+    },
+    "telemetry": {
+      "accountingLayer": "IPv4 datagram length, including UDP/IP and application metadata; separately report lower-layer control traffic",
+      "metadataBytes": 16,
+      "rawBodyFloat32Count": 4,
+      "cosmoLatentFloat32Count": 2,
+      "budgetEnforcement": "Independent per-remote token buckets, each allocated one third of aggregate rate; no global runtime budget oracle",
+      "bucketBurstReports": 2,
+      "initialTokens": 0,
+      "deniedSend": "Record budget denial; do not send or expose fresh remote state",
+      "decisionIntervalsMilliseconds": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        100,
+        200
+      ],
+      "feedbackAccounting": "Any inter-node update acknowledgments or task-feedback messages are included in control budget; ordinary task responses counted as task traffic",
+      "adaptationDisclosure": "A common hard limiter is an explicit constrained adaptation of native soft-cost methods"
+    },
+    "fault": {
+      "countPerEpisode": 1,
+      "serverSelection": "Uniform among remote servers, independent exogenous seed",
+      "startUniformSeconds": [
+        25,
+        35
+      ],
+      "durationSeconds": 6,
+      "unobservableSchedule": true
+    },
+    "networkImplementation": "Study-owned OMNeT++/INET/Simu5G configuration; exact radio/transport parameters and binary hashes must be locked after implementation checks, before registration"
+  },
+  "replication": {
+    "policySeeds": [
+      91001,
+      91002,
+      91003
+    ],
+    "llmTrainingEnvironmentIds": [
+      0
+    ],
+    "validationEnvironmentIds": [
+      0,
+      1
+    ],
+    "testEnvironmentIds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "environmentSeedDerivation": "SHA256(studyId|split|density|environmentId|component); first 8 hex digits modulo 2147483646 plus 1",
+    "components": [
+      "mobility",
+      "tasks",
+      "network",
+      "fault",
+      "control"
+    ],
+    "sameEnvironmentAcrossMethods": true,
+    "baselinePolicyReplicates": 1,
+    "learnedPolicyReplicates": 3,
+    "testPolicySelection": "Every independently developed run contributes one validation-selected policy; never select the best development seed"
+  },
+  "development": {
+    "llmPerMethodPerReplicate": {
+      "maxPhysicalTrainingEpisodes": 256,
+      "maxModelCalls": 64,
+      "maxGeneratedTokens": 131072,
+      "targetWholeCandidatePanels": 20,
+      "casesPerPanel": 12,
+      "proposedPairedInterventions": 8,
+      "proposedPairedPhysicalEpisodes": 16,
+      "rule": "20 panels including seed policy cost 240 episodes; 8 full refresh/hold pairs cost 16. Other frameworks and the ablation can spend the same 256-episode ceiling without paired evidence; invalid candidates and retries consume allowances.",
+      "syntaxRepairAttemptsPerCandidate": 1,
+      "generationRule": "Typed role-specific decoding, one shared charged syntax repair. Proposed and ablation alternate report and dispatch mutations, starting with dispatch; pair evidence is their only difference. Finalists may retain seed routing if validation prefers it. ReEvo retains elitist and uniform distinct-fitness parent selection. Failed method/operator coverage blocks final testing."
+    },
+    "cosmoPerCasePerReplicate": {
+      "encoderCollectionEpisodes": 20,
+      "jointTrainingEpisodes": 80,
+      "rule": "Retain native 20-episode encoder collection and 80-episode joint training per setting; specialize by the 12 scenario cells and disclose larger training cost",
+      "source": "https://arxiv.org/html/2609.01082v1",
+      "nativeActionIntervalsMilliseconds": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        100,
+        200
+      ],
+      "criticalRequirements": [
+        "Pretrained 4-32-16-2 encoder frozen during joint RL",
+        "GRU dueling Double DQN semi-Markov updater",
+        "Task-terminal gate/route learner and training-only oracle labels",
+        "Multi-remote route-head adaptation; preserve local execution and rejection",
+        "All deployed remote information arrives via counted packets"
+      ],
+      "authorCodeVerified": false
+    },
+    "validation": {
+      "maxFinalistsPerLearnedRunPerCase": 2,
+      "episodesPerFinalistPerCase": 2,
+      "selectionScore": "0.8 * criticalCompletion + 0.2 * ordinaryCompletion; unweighted mean across the 12 scenario cells",
+      "tieBreak": [
+        "ordinaryCompletion_descending",
+        "telemetryIpBytes_ascending",
+        "policySha256_ascending"
+      ],
+      "commonSeedPolicyIsEligible": true,
+      "selectionGranularity": "LLM methods select one global policy per generation seed across all cells. CoSMO selects one of two checkpoints per specialized cell/run. All three development seeds remain in testing."
+    },
+    "maxPhysicalImplementationCheckEpisodes": 24,
+    "qualification": "Before main registration: 22 physical engineering episodes including 15 real-Qwen operator/packet probes, matched-prefix and conservation checks, and frozen-encoder/two-agent CoSMO checks. No qualification policy seeds development. Four neural unit checks also run only on HPC."
+  },
+  "analysis": {
+    "primary": "Critical on-time completions / all offered critical tasks",
+    "secondary": [
+      "Ordinary on-time completions / all offered ordinary tasks",
+      "Telemetry IPv4 bytes per offer-window second",
+      "Latency quantiles with response coverage",
+      "Policy decision time and accounted simulated delay",
+      "All model calls, tokens, training/validation episodes and resource usage"
+    ],
+    "comparisons": [
+      "cosmo2026",
+      "reevo2024",
+      "coupleevo2026",
+      "proposed_without_paired_evidence"
+    ],
+    "scenarioWeights": "Equal across 12 cells; report each cell as well",
+    "uncertainty": "Paired crossed bootstrap resampling independent policy seeds and shared environment IDs; scenarios retained as fixed strata",
+    "bootstrapResamples": 10000,
+    "multipleComparisons": "Two-sided bootstrap tests with Holm correction across the four prespecified primary comparisons, alpha=0.05",
+    "ordinaryNoninferiorityMargin": 0.02,
+    "overallImprovementClaim": "Requires positive critical-completion difference supported by adjusted testing and an ordinary-completion lower confidence bound above -0.02 for the claimed comparator. Otherwise describe the trade-off.",
+    "publishedNumbers": "Literature context only; retain original scenario, denominator and metric"
+  },
+  "resources": {
+    "estimatesMeasured": false,
+    "slurmNodeResourcesRechecked": false,
+    "generator": {
+      "tasks": 12,
+      "cpus": 24,
+      "memoryGiB": 128,
+      "wallHoursPerTask": 48,
+      "maxConcurrent": 4,
+      "includesTrainingAndValidation": true
+    },
+    "cosmo": {
+      "tasks": 36,
+      "cpus": 4,
+      "memoryGiB": 16,
+      "wallHoursPerTask": 12,
+      "maxConcurrent": 8,
+      "includesTrainingAndValidation": true
+    },
+    "heldOut": {
+      "tasks": 36,
+      "cpus": 2,
+      "memoryGiB": 6,
+      "wallHoursPerTask": 12,
+      "maxConcurrent": 10
+    },
+    "support": {
+      "tasks": 3,
+      "cpus": 4,
+      "memoryGiB": 8,
+      "wallHoursPerTask": 2
+    },
+    "timingScenariosSecondsPerPhysicalEpisode": [
+      30,
+      120,
+      300
+    ],
+    "tokensPerSecondScenarios": [
+      2,
+      5,
+      10
+    ],
+    "rule": "Ceilings and sensitivity calculations, not measured runtime or promised completion date. Refine before registration from short accounting/timing checks; do not resize from comparative performance."
+  },
+  "readinessRequired": [
+    "Study-owned SUMO trace and exogenous task generator",
+    "Study-owned packet engine and common timestamped API with controller-delay accounting",
+    "Bounded policy interpreter and real Qwen search implementation",
+    "Faithful CoSMO multi-server adapter with encoder and both learners",
+    "ReEvo adapter preserving reflection, crossover and mutation",
+    "Predeclared CoupleEvo iterative coupled-search adapter",
+    "Paired intervention prefix verification and cost ledger",
+    "Audited result aggregator and full coverage checks",
+    "HPC inventory, new environment and short checks",
+    "Source/binary/input hashes and frozen registration before final testing"
+  ],
+  "scopeExclusions": [
+    "Additional model sizes",
+    "Additional cities or server counts",
+    "Live bidirectional traffic coupling",
+    "CALM training pipeline",
+    "Replacing missing local comparator outputs with published numbers",
+    "Post-test method tuning or performance-driven scenario extensions"
+  ],
+  "controllerContract": {
+    "generatedRepresentation": "Typed JSON expression/state machine; same vocabulary and limits for all LLM methods",
+    "maxExpressionNodesPerRole": 64,
+    "maxExpressionDepth": 8,
+    "floatMemorySlotsPerRole": 8,
+    "forbiddenCapabilities": [
+      "Hidden remote simulator state",
+      "Future faults, tasks or test outcomes",
+      "Runtime model calls",
+      "Unbounded loops",
+      "External file/network access by generated rules"
+    ],
+    "routingActions": "Reject, execute locally at server 0, or forward to remote server 1/2/3",
+    "reportActions": "Send/hold and next decision interval from the nine documented CoSMO intervals, subject to local budget limiter",
+    "decisionDelayRule": "Before registration, time each controller class on the allocated CPU. Use a common fixed actuation delay equal to max(0.1 ms, worst measured class p99), rounded upward to microseconds. Record measurements and freeze the value before held-out tests.",
+    "power4Control": "All four servers are candidates; randomized score ties, last-reported availability only for remote servers, predicted completion from delivered reports. A fixed 100 ms reporting attempt interval is subject to the identical budget limiter.",
+    "pairedEvidence": "Full refresh/hold episode replays with identical observable prefixes and common exogenous task files; record both physical costs, outcomes and actual byte expenditure. Retrieve positive, harmful and neutral examples by a rule fixed before generation."
+  },
+  "revision": "Corrected comparator interfaces and role-directed exploration; fresh complete retraining"
+}

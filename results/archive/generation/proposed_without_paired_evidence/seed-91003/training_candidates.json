@@ -1,0 +1,6941 @@
+{
+  "methodId": "proposed_without_paired_evidence",
+  "candidates": [
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": true,
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                1
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "shared_seed"
+      },
+      "policySha256": "b73c172cca497535e77ef13ec10c6f0cb396e8902040001fa2c704e0e3311955",
+      "slot": 0,
+      "thought": "",
+      "score": 0.6222159784280533,
+      "critical": 0.6121629843186035,
+      "ordinary": 0.6624279548658523,
+      "telemetry": 1435.2,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9357414448669201,
+          "ordinary": 0.9628419763168641,
+          "telemetry": 237.12,
+          "directory": "results/episodes/99590ed57315ff7a8cafdcf2d6758c577c65d32e49d82928f66bff029772238b"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.9593155893536122,
+          "ordinary": 0.9661086157615353,
+          "telemetry": 954.72,
+          "directory": "results/episodes/4b20251460a4890ec6117d34e55581aa64bc6f6cfc0a7b24103b95e969b8a7e6"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9665399239543726,
+          "ordinary": 0.9681502654144549,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/424920841b496bfea4a97706230f0a48d0071641671e7c0c6543ef5bf0b6796b"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.29652996845425866,
+          "ordinary": 0.4120033408901086,
+          "telemetry": 237.12,
+          "directory": "results/episodes/c4dd37e3f8127314947727579691dacf8486a16a670057d800f094c3e8b8c8b8"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.2735466426318161,
+          "ordinary": 0.31762319532275385,
+          "telemetry": 954.72,
+          "directory": "results/episodes/6cefefc58559160ccd1f715d15ba58f7b474b205a2ae0f4c1d3df0a397c04a0f"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27534925642181163,
+          "ordinary": 0.3151175277413196,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/11e1422e6453b8d5a7e9fb02a5c8d9ac5b10947b8be719bdcf55360bd06e8c8e"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.926938928437617,
+          "ordinary": 0.9588788870703764,
+          "telemetry": 237.12,
+          "directory": "results/episodes/b5092be71c92345c00166e170619e7c0c6d7b3876a5f3d47902ad5270cff0d44"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.931809666541776,
+          "ordinary": 0.9744271685761048,
+          "telemetry": 954.72,
+          "directory": "results/episodes/6f4a034bb3acaa53ace03b4b202ef8ddb90aa4c75f8c0f361a4de28b0a1b5c0f"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.9505432746346947,
+          "ordinary": 0.9613338788870703,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/7a7fdf1d7bf2a0b658c7e9b2f42ec52950ec4afac72e8f286b4c6bcedddd7a47"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.29220203810367745,
+          "ordinary": 0.4372289156626506,
+          "telemetry": 237.12,
+          "directory": "results/episodes/9b1d640da4c03ac637ae9ff693368735150c7d0203a8ad989cba215a8c51511c"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.26295968099246786,
+          "ordinary": 0.3327710843373494,
+          "telemetry": 954.72,
+          "directory": "results/episodes/a17d26bb77876c38c30d7fff98510ee1d71ab23e35ad5c33b52b4aa92ec6f811"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2744793974302171,
+          "ordinary": 0.34265060240963857,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/d84427212edd90d6d37dfd0e30967403a394ab6e9b399f6868ccad2783d65c28"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": true,
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "67b6b9fb737d231f03b8e96b1ebba30577181f66d7b1b2b2559556788ee2dcd2",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-001.json",
+        "operator": "policy_revision_1",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-001.json",
+            "sha256": "67b6b9fb737d231f03b8e96b1ebba30577181f66d7b1b2b2559556788ee2dcd2",
+            "callIndex": 1,
+            "completionTokens": 248
+          }
+        ]
+      },
+      "policySha256": "a4a42e45cea771c7e47840c72e7a9998c13f2bd3a9c7fbc20a5434255eafdf0b",
+      "slot": 1,
+      "thought": "The revised score incorporates the `queue_trend` to account for the trend in queue delays, which could help in predicting future delays and making more informed routing decisions. The `queue_trend` is multiplied by 100 to give it more weight in the score, ensuring that servers with increasing queue delays are penalized",
+      "score": 0.6245219737154963,
+      "critical": 0.6143629995449553,
+      "ordinary": 0.6651578703976601,
+      "telemetry": 1435.2,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9494296577946768,
+          "ordinary": 0.9732543895467538,
+          "telemetry": 237.12,
+          "directory": "results/episodes/974c764c75427db0b2f9602c190bcef583e2ac105930adc603c1e4836d45cfe9"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.9608365019011407,
+          "ordinary": 0.9661086157615353,
+          "telemetry": 954.72,
+          "directory": "results/episodes/3bda43440fcb40d4fa8f2f4d7e780c88f657a7df4638d79e4936ec91b40d303f"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9650190114068441,
+          "ordinary": 0.9693752552062066,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/4c4aaf39532a0c085dd1d0747ce80436aad2b14905220b2909c5f06c5d3eeccc"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28729157278053175,
+          "ordinary": 0.4032931631070278,
+          "telemetry": 237.12,
+          "directory": "results/episodes/eb52572c635fceae881f07fb616659c1119763f3aa4df1f97f827f0ed2efe9a7"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.27534925642181163,
+          "ordinary": 0.3177425128266317,
+          "telemetry": 954.72,
+          "directory": "results/episodes/c324021fb3ca4c2abec083e25b130928979fa9ba156f2785060f752b6f298aa0"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.2757999098693105,
+          "ordinary": 0.3147595752296862,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/2688ca3717ae7fc328f1b3799f6103265e4f85bf4a70102e2179352655efcc15"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9306856500562009,
+          "ordinary": 0.9605155482815058,
+          "telemetry": 237.12,
+          "directory": "results/episodes/1d34a4f00fa603641b3c4511bb1aedd2bfaa4d18a5e2634b4d97584dea4138c9"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.931809666541776,
+          "ordinary": 0.9744271685761048,
+          "telemetry": 954.72,
+          "directory": "results/episodes/81bdbfa31a621f6bcfd386067dc6eca738fe009c4b8b89c8935f994f1af393ae"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.9505432746346947,
+          "ordinary": 0.9613338788870703,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/b3e0e7aecd71f2a79c548a8ff7463b1627d1a1de3966b5127c21e4477e859c2b"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.30128489144882586,
+          "ordinary": 0.4460240963855422,
+          "telemetry": 237.12,
+          "directory": "results/episodes/3cccb91ad300657076ff66c950c6c2e561299dcfe371774c9e105ece14fa9446"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.27226406734603453,
+          "ordinary": 0.3557831325301205,
+          "telemetry": 954.72,
+          "directory": "results/episodes/36ef94d06423d48d1334e8da35a5997baec79a914b10b5644f9b45687939c965"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2720425343376163,
+          "ordinary": 0.33927710843373493,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/a11ebe472002a584ce1eba57675e5539ea70d77a87476d442cc29583d013e8eb"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "or",
+            [
+              "lt",
+              [
+                "var",
+                "idle_resource"
+              ],
+              0.1
+            ],
+            [
+              "lt",
+              [
+                "var",
+                "last_report_queue"
+              ],
+              0.1
+            ]
+          ],
+          "intervalMs": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "tokens"
+              ],
+              1040
+            ],
+            200,
+            100
+          ],
+          "memory": [
+            [
+              "clip",
+              [
+                "var",
+                "idle_resource"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "head_wait"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "last_report_queue"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "queue_delay"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "arrival_rate"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "service_rate"
+              ],
+              0,
+              1
+            ],
+            [
+              "clip",
+              [
+                "var",
+                "time"
+              ],
+              0,
+              1000
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "0b839bd8f0e528d9b62146e54065709accd100640e890b523ea7398609379b1b",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-003.json",
+        "operator": "policy_revision_2",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-003.json",
+            "sha256": "0b839bd8f0e528d9b62146e54065709accd100640e890b523ea7398609379b1b",
+            "callIndex": 3,
+            "completionTokens": 268
+          }
+        ]
+      },
+      "policySha256": "84d0a20fabf7bd52ca291e4c78337556b7ca78d1c07b282d1f06fea05b97b1a2",
+      "slot": 2,
+      "thought": "The revised report logic prioritizes sending reports when the local server is idle or the last reported queue is low, and adjusts the interval based on the remaining token budget. Memory is updated to reflect key server metrics, ensuring the broker has the most relevant information for decision-making.",
+      "score": 0.6205761196061712,
+      "critical": 0.6109104062264368,
+      "ordinary": 0.6592389731251089,
+      "telemetry": 908.7866666666665,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9387832699619771,
+          "ordinary": 0.972029399755002,
+          "telemetry": 237.12,
+          "directory": "results/episodes/759ea5264f95bb9a43849882ef6975f9b7819dd379665e293e8719c713babfde"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.9482889733840304,
+          "ordinary": 0.9624336463862802,
+          "telemetry": 952.64,
+          "directory": "results/episodes/8417f9180f3b8ba04aa36f56af4e8a619d2973835dcfc7135e72667cc56ddfcb"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9581749049429658,
+          "ordinary": 0.9561045324622295,
+          "telemetry": 1524.64,
+          "directory": "results/episodes/e2c19f435297819a7a9725bc946348a60360fabada8a9edb8a4c06c85b01ae4e"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.30419107706173953,
+          "ordinary": 0.4153442309986875,
+          "telemetry": 237.12,
+          "directory": "results/episodes/9ea483fa485eeaa0aae918bfee3f1ffb1e091da03c13aa5dbe74f8d97ee35cd2"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.27557458314556105,
+          "ordinary": 0.3179811478343873,
+          "telemetry": 954.72,
+          "directory": "results/episodes/178846c084f031c6cbb31efc152e2f477fb3a17c756970c4ff34c3d746d30195"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27670121676430826,
+          "ordinary": 0.3155947977568309,
+          "telemetry": 1543.36,
+          "directory": "results/episodes/0d23d2713b5f7f089b4fd969d199816408fc3c54a9ded72fb50f4c452f328ef0"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.913825402772574,
+          "ordinary": 0.9357610474631751,
+          "telemetry": 237.12,
+          "directory": "results/episodes/0b4d86c63c562e29926129c6965ac1fe833a41ff531d68c009567051af87928a"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9340576995129262,
+          "ordinary": 0.9521276595744681,
+          "telemetry": 950.56,
+          "directory": "results/episodes/d97ce75fdc7382bfdbf14f3429802aed5aa45057005e517ad666ab70dc22b06e"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.947920569501686,
+          "ordinary": 0.9607201309328969,
+          "telemetry": 1530.88,
+          "directory": "results/episodes/3321bfe2c29681fb6587d2fc19023372c0a4c02875411473ae5cc042430e18d2"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2913159060700044,
+          "ordinary": 0.4404819277108434,
+          "telemetry": 237.12,
+          "directory": "results/episodes/1fe0c46daff7ecfa5275113ed7a73350849f7f99e40c54ce8f07d0ae5fd3b420"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2676118741692512,
+          "ordinary": 0.3393975903614458,
+          "telemetry": 954.72,
+          "directory": "results/episodes/179e4f08968db834f1eb40ae92eeb2d667a57e7346090904d1f9890da6627dc8"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2744793974302171,
+          "ordinary": 0.34289156626506023,
+          "telemetry": 1545.44,
+          "directory": "results/episodes/9991f6d260622ef26ca8a2de453b2aad59f4256f02d50877589e91732459e8c1"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": true,
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "slack"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "2843ab7ba0b486c88d25ac2463f1ab363faa03242649cfb83673b88348778888",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-005.json",
+        "operator": "policy_revision_3",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-005.json",
+            "sha256": "2843ab7ba0b486c88d25ac2463f1ab363faa03242649cfb83673b88348778888",
+            "callIndex": 5,
+            "completionTokens": 243
+          }
+        ]
+      },
+      "policySha256": "8bb5ab3607a2a2f813a8956f0f4f55bdbf87ce5e53366e190d83ab9b65e31b5d",
+      "slot": 3,
+      "thought": "The revised score introduces a term for task slack, weighted by 100, to prioritize tasks with more slack. This balances the load by routing tasks to servers that can handle them without causing significant delays, especially for non-critical tasks. The slack term helps in improving the overall on-time completion rate.",
+      "score": 0.6222159784280533,
+      "critical": 0.6121629843186035,
+      "ordinary": 0.6624279548658523,
+      "telemetry": 1435.2,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9357414448669201,
+          "ordinary": 0.9628419763168641,
+          "telemetry": 237.12,
+          "directory": "results/episodes/d1a056df565e99ed9d4f083accb846aa1964a2e48dfdebfbf9d94235d32eb19f"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.9593155893536122,
+          "ordinary": 0.9661086157615353,
+          "telemetry": 954.72,
+          "directory": "results/episodes/cb08df08f1aab66aae7e4b5488564b204ede124dd67169b4841b1bb97901ff62"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9665399239543726,
+          "ordinary": 0.9681502654144549,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/a6ec2a9fd84c30a3a607c720f0c3d5c0e45df8f3eb7a0a9ebf0687d5dcb54c5f"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.29652996845425866,
+          "ordinary": 0.4120033408901086,
+          "telemetry": 237.12,
+          "directory": "results/episodes/26c1f0c532c4b088ae34fa036f47d7baf75808743c405aaacdab5fc1d599c6d1"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.2735466426318161,
+          "ordinary": 0.31762319532275385,
+          "telemetry": 954.72,
+          "directory": "results/episodes/6f7a3ecc8f5f172de96bfc0a61cbda8f9042636c3cb2da6fefe396d764396494"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27534925642181163,
+          "ordinary": 0.3151175277413196,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/fbe51ab5a36a280489ddb079714c99151ac8364e26cf79fd4d363a70ab098f30"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.926938928437617,
+          "ordinary": 0.9588788870703764,
+          "telemetry": 237.12,
+          "directory": "results/episodes/78178bab267a55ba6a658ad6e0c846550389de19707caa6e110d9e6c7e587542"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.931809666541776,
+          "ordinary": 0.9744271685761048,
+          "telemetry": 954.72,
+          "directory": "results/episodes/38131255973fa55d50a40b5e977ac05b6c261276c014eba5b5cc8cd4a0ba9668"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.9505432746346947,
+          "ordinary": 0.9613338788870703,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/2c416e5704449bc79f1f49236a1b0279ea47bad39748d1b3fc2a6a3b061c6317"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.29220203810367745,
+          "ordinary": 0.4372289156626506,
+          "telemetry": 237.12,
+          "directory": "results/episodes/584c64e5e17e866c4e26574f2a032f53b98084bb2db4fe83909a61055e3f89b6"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.26295968099246786,
+          "ordinary": 0.3327710843373494,
+          "telemetry": 954.72,
+          "directory": "results/episodes/8c8a4e96154c848fd6057bc9b73ccb91afbe4836ced0f08ddfd5e76132c9ab72"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2744793974302171,
+          "ordinary": 0.34265060240963857,
+          "telemetry": 3113.76,
+          "directory": "results/episodes/9e0f5ceccda577da3ccb1dd279b4d2a1d3d0f770a6db800dbc9cb0cc67ce893a"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "76ddcb50e489fadc095881976d8cbf186ccb1cf15013367519f20642eead5014",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-007.json",
+        "operator": "policy_revision_4",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-007.json",
+            "sha256": "76ddcb50e489fadc095881976d8cbf186ccb1cf15013367519f20642eead5014",
+            "callIndex": 7,
+            "completionTokens": 193
+          }
+        ]
+      },
+      "policySha256": "2eb5779cb0daa6a015a50abd1ed161ce1a4fd66f4361b7cb7a79524bca779b51",
+      "slot": 4,
+      "thought": "The revised report logic prioritizes sending reports when the last outcome was a failure or rejection, and when there are sufficient tokens and the report age is less than 100ms. This aims to reduce the likelihood of late critical outcomes by ensuring timely updates when the system is under stress.",
+      "score": 0.6821941916228514,
+      "critical": 0.6747141528127577,
+      "ordinary": 0.7121143468632263,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/d3710b8c3405b03d2a53567003539bd45fef57af0e9f3b8481fd951e48d35818"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e4e61823d202a1826229e56f945d95b5cd4cd80c20154e977dcba916cc7baccd"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/bfcefc0d8ba592c2bbf0a712bcef54a9c294072f6fa83a7c549d410c26ac6fe4"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/8c61b3eafeedb98b2bfd6cb51fce50723c7128ee0fac1601446673d77fa8a828"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/72a3f515330736fbb541da49852eac7c42fae9b9b0f60f875671c3d8f2ee44b3"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/88ec9f5395f5c33acea246b6ae5673cfcf4c622334de981f29dcf3ca31c91f11"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/0940f0cc2f1a71d5597851748035c9fa59f77d141ee4b51305a1d9ca6e4e1031"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/5c62ec744c8cb1d876eea9c44eac3a098a80b525a1b9499d8f240180222ce3e7"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e96f0c497f8256aaec7e061e45a4fed7813a745d5d2dd017cd605a6c7a9027e3"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/c8847cc56faaac7b4e3789e4afb2ec0ef5c3f68a9514cc27761b3cb2c801f508"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/b039813306176a8dea47b245eadc7f4ae3894e46a5f714e80454b0ffeb17666a"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e1138ef994084609293fd9a82fc9bcf618902c718de1dbc02d7c635874f24179"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "slack"
+                  ],
+                  50
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "83ddbf0a10bb8dedf0e8076954f04f9b56d4b41d5accdbf6529aec771c4b2341",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-009.json",
+        "operator": "policy_revision_5",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-009.json",
+            "sha256": "83ddbf0a10bb8dedf0e8076954f04f9b56d4b41d5accdbf6529aec771c4b2341",
+            "callIndex": 9,
+            "completionTokens": 223
+          }
+        ]
+      },
+      "policySha256": "6a63c525b20bd57c61a676113c5ae45fed290486499d856c8e4656e90a7789b2",
+      "slot": 5,
+      "thought": "Adjusted the routing score to incorporate task slack with a lower multiplier (50) to balance the impact of queue trends and slack. This should help in routing critical tasks more effectively while still considering the overall system load.",
+      "score": 0.023109607362464202,
+      "critical": 0.01889471921719903,
+      "ordinary": 0.03996915994352488,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a442bf714a2d418c1fe8525faacc87ed042381e0e8174735e57fb6b213d09212"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/bdf051aaeada87bc0381dcfa197ccd5509909426e7ce481be109a31fd2270275"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/4e6a72807f88931978b1fa7d4fbea40b948286aa06c1e5bd69ce8b08757c8546"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/63c15354face0e91ebfbbbfaf7a0c5df2536e7a092c7eab7c3a448b83e145d26"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3169976efc418aa6a117ef3685756889fb1d0aa362761902425c2d1d985b36c5"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a8694cd1ed69757c1349ed3922fa1c638290b4bf23fbb770cae4eaa4ed9be163"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/52cd5d40ca3a7ac3c984820d606af284e13940c1804edf3b48a81a7b23c8b3fa"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/1e39474443164aeee31f3cd52166ad8370aeb483453c6fe71b91c8296c122e84"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/06bfd887d86c1675e167de3768327b79c82e6951655a8440f13472dbf774517f"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/1c2908a3e6ed8d243882377a795f8adadc466f55c69c8a45ebe5676f6b9f91fc"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/cc5cdafcddb9df28c9565d60037c205790637fc16338ae2f2c772d4cf5eafe4c"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3f0384887a46c6518cca7fbf687b4e9ce743a8dad7184e0f146551c905ec2b44"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.1
+                  ],
+                  true,
+                  false
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "ebfe9d7495378cffad2422648ddbc6ab2e487b0edebbfdb12c9c52fba250ed6e",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-011.json",
+        "operator": "policy_revision_6",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-011.json",
+            "sha256": "ebfe9d7495378cffad2422648ddbc6ab2e487b0edebbfdb12c9c52fba250ed6e",
+            "callIndex": 11,
+            "completionTokens": 212
+          }
+        ]
+      },
+      "policySha256": "2bc2935a040e045ad1b9b8332b8ad0f465f60154386b9ef41b6e36644ec1e68f",
+      "slot": 6,
+      "thought": "Reducing the report interval to 50ms and sending reports more frequently when the local queue delay is low or the report age is low can help in providing more timely updates. This should improve the critical on-time completion rate by allowing the broker to make more informed decisions more quickly.",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/1de9440f89dd8bea5574cc6344452eac23998b53d2122f14977848a520af251b"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/a743f8d001fa7a0d5112158e744b0d648252f16a3cc7c9a95c3441998722d657"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/1129155a356b6556ccf63f91c4021451f9c164349c91e740333b93cca27e7111"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/ef183c3b2dec9d7041f525e3c46c67e8da20d35d63b905e06e03a0dfc3d44512"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/255c906c9fc1c3354981cb34809a34a7221fc903b92e6908f4195d56e5c61923"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/28af9eddcbde2d0a3f1880de3794080a374ad9db3a8d06689ccd782a994c86f9"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/05fc2d3fdd776b908315966fe511844cb0d7919618237ed17364b8b680c6e8a7"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/eb3f1e28fd8de4dd760285d22e497b2ebf6f594e229b4197f452d7ed04bbffc3"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/858ff21f04ebad2750fc8326febafba519770502522ff08b63d01f536fe833da"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/de3c552a56724b112f116df8c81624d4c3e40c699cf658b55c3d79f4526d45aa"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/b28f664966a4524aad2999553dbac3b084c182af7f3f50a2acd15260357ad57b"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/91c9e63f9807b86c606d3bd529f634beb7ac2f9fe9eb2cffdd24b237352d7b37"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "slack"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "efd54a5033e83b605fae6f0e9edfc874d8f17f04973c2cdcd906308ee6170d2a",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-013.json",
+        "operator": "policy_revision_7",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-013.json",
+            "sha256": "efd54a5033e83b605fae6f0e9edfc874d8f17f04973c2cdcd906308ee6170d2a",
+            "callIndex": 13,
+            "completionTokens": 230
+          }
+        ]
+      },
+      "policySha256": "6884ae64e042ba788a28da0d4eff52508e0ff5ae183e1a878966f7eeedd3fd9a",
+      "slot": 7,
+      "thought": "Incorporated task slack into the score to prioritize tasks with more slack, aiming to balance the load and improve on-time completion for both critical and ordinary tasks. This should help in reducing the number of late critical outcomes observed in previous cases.",
+      "score": 0.023109607362464202,
+      "critical": 0.01889471921719903,
+      "ordinary": 0.03996915994352488,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/ef9d0390e7de820a5cc34c2908a2e359cc69068cada152953eb2bca6bdef505c"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/afc861a997b631eb037b415aba50fd32f262d21ea6dfbb370319a8c6308c2730"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3bc90dd66ff35fa2ac40f4cf5913ac0f4e520904e31ac9d3ecf1a33c641b9ed0"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/b5f366d9fe6e661e80892b26dd541d8576c745863731652605a3dbb78ca868eb"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/f948b8697c490abd2cf5e436c762f785c0ee315a19398326e0015abf858bbd27"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/da1415df7a32a6dcad98bd5b9b47df5094ca126700067e68169d19803ba3654c"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/91dedf019c4c56ec406f09396e66a8b49739c8df3c644f0df25be14600954ee4"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/06125587cf42a63a591bc6c671dd4f36654f0fe93dd587309880a65cc994ac59"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/ee3be457cdb6e01c472d7f177a995832840e0ffe96b80978752c192ac1e9951a"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/676c0c4445f5540752adb916e0b49ac6c5e441cd81f1e8e3aa67ffdbc10c7459"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/0fd5fbd2a9be55d0a9cee82e091a8e2e58a01ff08d5271349a20dc6d9ba79680"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/b0f6cc0b75c3961e5f7e64c21b38534e888a5e94223fb7aef402391f59b01df0"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.1
+                  ],
+                  true,
+                  [
+                    "if",
+                    [
+                      "lt",
+                      [
+                        "var",
+                        "last_report_queue"
+                      ],
+                      0.2
+                    ],
+                    true,
+                    false
+                  ]
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "cc5f52df6c67015477237d8a77d474544d0cffe0ce5bbbaa69a6ccce3ff79cad",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-015.json",
+        "operator": "policy_revision_8",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-015.json",
+            "sha256": "cc5f52df6c67015477237d8a77d474544d0cffe0ce5bbbaa69a6ccce3ff79cad",
+            "callIndex": 15,
+            "completionTokens": 236
+          }
+        ]
+      },
+      "policySha256": "3c811234a57e099f88b6dadfa71d2d08f62e54b2df5009d975b949bc6f3dfe92",
+      "slot": 8,
+      "thought": "The revised send condition now considers a wider range of `last_report_queue` values (0.1 to 0.2) to trigger reporting, aiming to balance the need for frequent updates with the IP byte budget. This should help in more accurately reflecting the local server's state without excessive reporting.",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/b6d9b161a3be385e81f8e3d3e4386c4845b330115fe1292fd23934ba51f0c4c1"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/ce122bb18562d062409905cc18928ef1fff57c9eb9d78cabd8acbd050d9c3a7d"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/0414f837572a53273a8bd79f51a186f6e014bc4871210485081c6d29afda6506"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/9d83d1c7ffdd9277996ad4947dd7b109be168d3e9c0fbca6bd6403a91f1db235"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/12fe85b2f32354fc67d09acde7e97d2a384e832cd15ea5ae3e0e5ba5d2d4004c"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/ad4b362a15b85e5ce959cc9e5378d961a3d1b8bba84dac334d63893acdd1209f"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/bda5168e36ac2f2087c7e9151952ba212525d124cf010233d9f58b2fbbb3ab95"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/829a050abc7a1d7a9882bfc75d362a30bdffcf40b20a8b4703f96c57a7079472"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/236998b9e13356e8f1a372d04faf46941e5d53e70a5d4ecaa0cb1fd0168b7ebb"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/cbb79fe490a87b83530f06d83effa972bf8f52bdbb11688859deecf53ba5b015"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/104af65319d413202d6ad097affc344b438b5d64724ef9e6e29af27fe0589dbd"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/00c5878d08aecbba43bbeff6c04eeed9a20ef5f61c1653fde41f01d66b9e6259"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "4af2f8f9db349da4776841a3d5ee308044c4f43b43ba0089af03f2c9c3f60f32",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-017.json",
+        "operator": "policy_revision_9",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-017.json",
+            "sha256": "4af2f8f9db349da4776841a3d5ee308044c4f43b43ba0089af03f2c9c3f60f32",
+            "callIndex": 17,
+            "completionTokens": 225
+          }
+        ]
+      },
+      "policySha256": "2eb5779cb0daa6a015a50abd1ed161ce1a4fd66f4361b7cb7a79524bca779b51",
+      "slot": 9,
+      "thought": "The routing score now includes the `queue_trend` to account for the trend in queue delays. This should help in routing tasks to servers where the queue is not growing, potentially improving on-time completion rates.",
+      "score": 0.6821941916228514,
+      "critical": 0.6747141528127577,
+      "ordinary": 0.7121143468632263,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/0179b624e2433eda7e36d3e1d7409f63c68e472582561f7645c1df1bdebecfa2"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/b228a05d0030af99cb2867292271758d7bcbcb4dd485c27ba7386d1b113c0c21"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a3bcae381c4ae12f348e5e9fe85fc99f83ea6e117b810fda8bd920fb79803d9d"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/37037d1e519d9a01ebd9606e058f76833c2f4322803bf36f90882d4b31131983"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/fbbec51bae2f88a3fb10893ac374e21a24e5c6680c8cbbaf7c551847ab5c178b"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e4002c8b00c21c3a5d5246cb5f1eb2c35255b4f8dd9fb2f9abfe7f2065089979"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/606464eb680914110deeed62a703f0498ed79340a9e3660d06d3d453bfc08dc1"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/dc7c3371c1d4a9b8633402bcf7e75936d4d4415f2fda528351d058f62ba4622c"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/697f4137699abc76ab8a0ee6d36f326670b207a87f97ff9fe2d5bef104ccc568"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e67ebf9784a5a2b8d3bf31a2a9f8b271b28a7b717be9412e2091d3ee0cdb262e"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/75df480f58db96027344c40c34374be6db3c85faad4ee7436dccaaeff0371cb2"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/f1fab828cc4afa3828103fef3b214b0149f51f67269043a10adcb4af9b2e4606"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.2
+                  ],
+                  true,
+                  [
+                    "if",
+                    [
+                      "lt",
+                      [
+                        "var",
+                        "last_report_queue"
+                      ],
+                      0.3
+                    ],
+                    true,
+                    false
+                  ]
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "392ff8d45b1f92f1f9e1080eb00b12f2ed05dfd51ed8dd3a2a56134d03928360",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-019.json",
+        "operator": "policy_revision_10",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-019.json",
+            "sha256": "392ff8d45b1f92f1f9e1080eb00b12f2ed05dfd51ed8dd3a2a56134d03928360",
+            "callIndex": 19,
+            "completionTokens": 210
+          }
+        ]
+      },
+      "policySha256": "1a83f9aff018b06a71a61b53d4d71586ca038b47152e47cdbc9924747bec91d3",
+      "slot": 10,
+      "thought": "Refined the report send logic to balance critical task outcomes and IP byte budget. Added a third threshold for `last_report_queue` to further optimize the decision-making process.",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/e7f55a10fddc2c4f444cacfcfe583160154c974d8685bd712aa95ed18193efe1"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/da5ea8a7587da9cc42fda5a6c4f164d8d41bb235c66b75fd7cacc2355834dae1"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/b846f74077aa47222456145654623c8b7d8da9516fffb9d21c802d7a8156082b"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/a2d6df166400a678631815a57f9b520eaf1f2d508d7b7b7220b7b38ac9ec1140"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/9525bc34b918c48543b0591446ffbde6de57fb77906d3978e80e6a45f804b2b2"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/2b215444f9d369b1cd4eed189d3fbb07c6a155c443c9eb3b30e814555d24055d"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/1053bb27b1431b31878f4e874ac50dd745248980554f1045db94da6b8ea80181"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/cd58e5884e64a466982f9c23faf493355a4105a5134878656f6c9edc3863b244"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/a3bdedd312c59755f79b1e6d389b9612506efb37e228ea8f68aec433872564b4"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/79719cf3afee76a68f1fe36ca37ba37d897c70c9e9c511dd6abeb6e7326b9f5a"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/267ff468567617985642dc23fcd66693f7931dd155f30ab6f7227de365426f6d"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/53a7a87cc7c59a8210488ca6dd92be34e051a769e3911351927a9117f8111a0d"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "a4c075c7f684f091ed4addd3cda015702475fa7b63ffca8dd7470afb40e82b83",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-021.json",
+        "operator": "policy_revision_11",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-021.json",
+            "sha256": "a4c075c7f684f091ed4addd3cda015702475fa7b63ffca8dd7470afb40e82b83",
+            "callIndex": 21,
+            "completionTokens": 238
+          }
+        ]
+      },
+      "policySha256": "2eb5779cb0daa6a015a50abd1ed161ce1a4fd66f4361b7cb7a79524bca779b51",
+      "slot": 11,
+      "thought": "The new score incorporates the `queue_trend` to account for the trend in queue delays, which can help in routing tasks to servers with decreasing queue delays. This adjustment aims to improve the overall task completion rate by favoring servers that are becoming less congested over time.",
+      "score": 0.6821941916228514,
+      "critical": 0.6747141528127577,
+      "ordinary": 0.7121143468632263,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e34f965011a3bc164a8d4a9529093c3c771a9aa94738593cab5892bcaceedcb5"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/70dacab9c950f5be90204951a24b6d463f1151dde1cf136c57c73ec059a32a03"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/33e36b152ae27b190b5a536403f935a9c5f2350ec799877eab2ccf9e1f4dff97"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/0a814da53688485a538dd4dc88da7f9469c4053b4611c1ed791300bc4b990033"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/2a26a0e322e826df4087f34c538f47332edbf05505ae39be68e75b23f65b28d5"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/469420d809179616881b8d1c9eac1a1ee265fe630154d5ebf83211af182b58fd"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/bb82035a4ff19bde12febbe1b39584ec509b34f9ed0005437b08c41f05dc2fa6"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/39d7a24661e06604f87c81419b106dc494bc188f0d1c16517615f3beba7a9843"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/dcb8858d0b0677f1fa5db3ed06c6e6c30dbba232a9d1f2d1cc51515fe17ec2dd"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/dacb6f6fdecc83a051a6e64ceffa0ef210f7546e14a80b8d3f23bdbe69a36738"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/92f4f32d644a0d431e17c1a1cb712fe93494a6ea91a07b0ded4eff7687fc8e83"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/556056b8c44392397f65d0a6bd649fd49b32417cca6132d1c0e14a457c1eb186"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.2
+                  ],
+                  true,
+                  [
+                    "if",
+                    [
+                      "lt",
+                      [
+                        "var",
+                        "last_report_queue"
+                      ],
+                      0.3
+                    ],
+                    true,
+                    false
+                  ]
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "dcef89598edbad7ccdacf1639cead6276425c907ee78e5d4fe2c50bf044175e3",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-023.json",
+        "operator": "policy_revision_12",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-023.json",
+            "sha256": "dcef89598edbad7ccdacf1639cead6276425c907ee78e5d4fe2c50bf044175e3",
+            "callIndex": 23,
+            "completionTokens": 247
+          }
+        ]
+      },
+      "policySha256": "1a83f9aff018b06a71a61b53d4d71586ca038b47152e47cdbc9924747bec91d3",
+      "slot": 12,
+      "thought": "The revised report send condition prioritizes sending reports when the last outcome was late, the token budget allows, and the report age is less than 50ms. If the last report queue was below 0.2, it sends even if the report age is higher. This balances the need for timely updates with the token budget, aiming to catch",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/87e6b547cff993491c504f2dc0ab3aaddf6b1b8e1baddedd2c6b55af5ecd63d6"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/962916907bcda9989530f5488b2e785cf177bdce78438f258e5691a070bf3487"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/c3a6a776921885b231af567bf5da3386e173cb3a43f9bd02e25cdcbc9e437a42"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/18e4de6e6e551f71d20aa4617e1324be13f0732c37646f5acc37d5a525a24fb1"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/34c68c7734e635ffbf13f82f1f36660acfe0f89e12e63d22daa2d4c72f546c72"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/0465cede0ed11258a8b0d351772330b5588d1ef22dc778c87da69688f4af86bb"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/0235bd47ac56cc6de27394cb1642027b9fb830d348a5784b8da1674c6a70c3c1"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/41fc6a8a5c644a94ce7330c205c3feec7cae7c28b534423f619b3b247ac3a8f3"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/8fb385b142e3f8d9761409ad18d6a547e06f0431ac97f303c1423fd71ec772f8"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/9e3a95ed8323c80efa90b72d2d8c810ab91403114f5cdf1d822af6f60f7fae6e"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/5e08e98b7f48509dcd3b5d4fd7d165688cf66794a12d4128ee6523a8a234ac68"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/2ead6b35d1932eb50de56c14320aa3ba2a388b3d9e671c9e45e331b8ad344502"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "354e16356207485875244df8726894d62638763ad4dbe8052c87d5de45ce0d0d",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-025.json",
+        "operator": "policy_revision_13",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-025.json",
+            "sha256": "354e16356207485875244df8726894d62638763ad4dbe8052c87d5de45ce0d0d",
+            "callIndex": 25,
+            "completionTokens": 238
+          }
+        ]
+      },
+      "policySha256": "2eb5779cb0daa6a015a50abd1ed161ce1a4fd66f4361b7cb7a79524bca779b51",
+      "slot": 13,
+      "thought": "The routing score is modified to include the `queue_trend` as a factor, which helps in routing tasks to servers with a decreasing queue trend. This adjustment aims to balance the load more effectively and potentially reduce the local server's queue delay, improving overall task completion times.",
+      "score": 0.6821941916228514,
+      "critical": 0.6747141528127577,
+      "ordinary": 0.7121143468632263,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a3879bf87a25f76f583e41809b20b8e3e37f8092e610577e7ddfb511454e4e81"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/5b71971019cfe0176421634f19c92f44f93bfe2c7a0d2be998cb4c923d906320"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/970c6059411d74fe7bad0cac37e0210eaf3332972c96e914e267767a46e424dc"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a8b2b40b8a8b5c57061987f5f36a0d689b3c6d3bb4a7ed6b8b88c712b0adeda5"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/daf41b51a3ab0b478bdead9ba501e1f35ce0fb89a454a03f3b54aea34082d30e"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/9494f8ef68682c511a759d7062751e9e7e8e9d68d404954f09cdcaeaaf73abde"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/74fab2648b5a683a2e94b12a6ff6a553307f4bfdf14eb9fdcd0b738640cb1de2"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/cf22ed241bd995def03bc2fa57e99df830e156b9ece35c4f496a2fc0b597c809"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/ca5d85d12707c751158d852971f7909526324447f1f346b9c365624a92082bed"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/5b9195c913895ecdf96160530eefdfcd4d8320c584a5da35250840b1ac787aa3"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e6e6a06466053f2bf2457a7c6648a0ff5a80c36041b9cff7b289167acc3f8055"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/d3dfa101b3e71a01479d92c7678ded45b5b5206d123ecb3138d69417a855b56f"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "error": "Invalid program schema",
+      "slot": 14,
+      "thought": "Malformed real-model output after charged repair: Policy exceeds expression depth or role node limit",
+      "document": {},
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "6878130523c08bb346db128710155088903f5c82c37110b9cc5c822309d62039",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-028.json",
+        "operator": "policy_revision_14",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-027.json",
+            "sha256": "ef1faf701e01fd9952fcd38988aecb015737130ddf693f71e4b8ba1104020199",
+            "callIndex": 27,
+            "completionTokens": 427
+          },
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-028.json",
+            "sha256": "6878130523c08bb346db128710155088903f5c82c37110b9cc5c822309d62039",
+            "callIndex": 28,
+            "completionTokens": 426
+          }
+        ]
+      }
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "slack"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "eebb53166d92802e2e522450215cdf60cec278f27ad236f312181cb6316c5582",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-030.json",
+        "operator": "policy_revision_15",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-030.json",
+            "sha256": "eebb53166d92802e2e522450215cdf60cec278f27ad236f312181cb6316c5582",
+            "callIndex": 30,
+            "completionTokens": 2048
+          }
+        ]
+      },
+      "policySha256": "6884ae64e042ba788a28da0d4eff52508e0ff5ae183e1a878966f7eeedd3fd9a",
+      "slot": 15,
+      "thought": "The new dispatch score incorporates the task's slack, which can help in prioritizing tasks with more critical deadlines. This should improve the on-time completion rate for critical tasks while maintaining a balance for ordinary tasks. The structure is distinct from the seed by adding the `slack` term, which is a key\u4e0d\u540c",
+      "score": 0.023109607362464202,
+      "critical": 0.01889471921719903,
+      "ordinary": 0.03996915994352488,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/9569e56d8976c9149406257e07f349837a853b0c85446814388b888d7542a6cc"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/2091b4ab1a9b31998690af365b238664f8d0d52f321b46d55564e8b0ee1483ba"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/09194f692d9f48642ede7bc54f29e68ab3711ec92871ae770c249ff9e0589b9f"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/4c40ce7a6344e8296e920b450b9d3dec5f4cb7e254812090cbde11aaaa5cfdb9"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/038ae09e3dc8c554e3f06208825f569e298e6ef6dd7005d4f28a004886f8eaf4"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e3fc17186966d1a9ead75e2e9de91b9a2cef5a491cef6618d9aaf5fb8448133a"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/97f33f970cfce1ca0493ae469041e82b5eed53c286861836d03f51c98af92f3e"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/fa2b1854612375a410ba1e6405ebfb3c5c9c660c76246263fd101abc86dd9979"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/f2f8fb104d6db916fce30aff39f2979825a9699663cc3ac02393500655a6086e"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e6656699ac6cd5bfebf4989ead1001e7d714d40e9867b17d10dbdd421d67a590"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/b46ccc3e95936fadade7795c48b0880ebab08cd4428268b1cfa17750633849b9"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/b83acfa1cd4a2dba5681ed3e472a5b5195bf219ee38b97dc6f07c673c93cbb97"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.2
+                  ],
+                  true,
+                  [
+                    "if",
+                    [
+                      "lt",
+                      [
+                        "var",
+                        "last_report_queue"
+                      ],
+                      0.3
+                    ],
+                    true,
+                    false
+                  ]
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "fd70df0747a8f2871ad00292882fbbcc155fc7d038a3022f3a7f91414c80630f",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-032.json",
+        "operator": "policy_revision_16",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-032.json",
+            "sha256": "fd70df0747a8f2871ad00292882fbbcc155fc7d038a3022f3a7f91414c80630f",
+            "callIndex": 32,
+            "completionTokens": 237
+          }
+        ]
+      },
+      "policySha256": "1a83f9aff018b06a71a61b53d4d71586ca038b47152e47cdbc9924747bec91d3",
+      "slot": 16,
+      "thought": "The revised report logic aims to balance the frequency of reports with the available tokens and the urgency of the last outcome. It sends reports more frequently when the last outcome was late and the local queue is not heavily loaded, while conserving tokens when the system is performing well or when the report age is",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/952ad4648cba8f97678b61820d0e640dc73dd6e0db838649c0b95149968bc873"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/051b194a3f5d924e146532018c6aaf47839fecd484cef8b3e6187497a7e042b4"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/7aed2070cefe078e027622fde4bb04d065e44a37287c542b1e25fb226e85ae37"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/52df506058fb25539b26812a0016c6c4800101c45cddb06a122c44411302a4ee"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/f67b6e53ebba86f5fe518c5a123ff25932bc1a397be933c5ce3ad46bcdc9c657"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/4db66996863d2125f71795ec952f90727f5b076a82c5798e0635390cb4671172"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/bb2f121fa8c58135dd2147dc8b76c71d63495ff9a9141a8f0da9278b9d722bab"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/ef4deba642cfe9ab3ad99211d31de10758a7102228591e09e7fbe17269fa0122"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/f68296eecf97eed329435a4f83eb1a65994e3aa479344a874857d3764d29dd8e"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/8edc0484306a0a1e704ece0214b42c24b1156fa09d77667fbc6310b98a122f00"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/6d9f06653cbe711857c3ff2386542eeb0491d549ba5b33bbf7c14b1303515667"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/8123ea13ec73142b7dd1b414cea45c0c30180c426ccd039bad504e0600fb5cd7"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "slack"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "8d645d2c12bd438574d0e95fda6b3ad0b003a336f6f8e4f4bd1d4e61e04e1d49",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-034.json",
+        "operator": "policy_revision_17",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-034.json",
+            "sha256": "8d645d2c12bd438574d0e95fda6b3ad0b003a336f6f8e4f4bd1d4e61e04e1d49",
+            "callIndex": 34,
+            "completionTokens": 234
+          }
+        ]
+      },
+      "policySha256": "6884ae64e042ba788a28da0d4eff52508e0ff5ae183e1a878966f7eeedd3fd9a",
+      "slot": 17,
+      "thought": "The revised score introduces a term for task slack, which can help in prioritizing tasks with more available time to complete. This can improve the overall on-time completion rate, especially for critical tasks. The score remains simple and compact, adhering to the expression limits.",
+      "score": 0.023109607362464202,
+      "critical": 0.01889471921719903,
+      "ordinary": 0.03996915994352488,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/8bc4bc6ec18f44269006ee20af4faf3b58f2a39c37ad81274fc4a3f23bb01d30"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/2fb703bf15b82b660b822ea100e3d4631e29ab7bd894c084afe3344302243067"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.038403041825095054,
+          "ordinary": 0.06553695385871784,
+          "telemetry": 0.0,
+          "directory": "results/episodes/feed4f02b025d18737d3ace5848d3814e5c99eedd0ae7eda8e61bd5c2361e28b"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/8f8f04026abeab2415c28c0dc4866fbc7b95c3d015d31788e66cf2f2b71453b5"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/16e300f2f0abf560caed37f46c62c7cd3f3676d6ef47c248101b852a38239967"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.006534474988733664,
+          "ordinary": 0.017420355566161557,
+          "telemetry": 0.0,
+          "directory": "results/episodes/1bf6d28233779a136d608e6634a4a40dc57147b12e0f9e1991c38109f346afb8"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e8ab60fb3b1a0d2a1f18d346fdf4fa973b11b3f07429092aede3e78ce5ebbdda"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/00e38ebe704f0a30ac03540e8b2630078271520ea85658835e593aa2a7983d7a"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.02510303484451105,
+          "ordinary": 0.05932896890343699,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3660126592f9d6e44cc6c271c326308d2ad3d9de0c134b1c4c083a831c09540e"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/27d0557c5f32705d86d6bca205b44ec5c0ba704ca246aac8cf0180a3758712b6"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/24eb8669aff59757458b9edb4b35144f4fdad40413805a503fa0d6865c181807"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.005538325210456358,
+          "ordinary": 0.01759036144578313,
+          "telemetry": 0.0,
+          "directory": "results/episodes/159c9dc8011a0ea266f88c51a0e98bf41946f13e831a39d6004c4b54ce1f08a1"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.2
+                  ],
+                  true,
+                  [
+                    "if",
+                    [
+                      "lt",
+                      [
+                        "var",
+                        "last_report_queue"
+                      ],
+                      0.3
+                    ],
+                    true,
+                    false
+                  ]
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "if",
+              [
+                "gt",
+                [
+                  "var",
+                  "last_outcome"
+                ],
+                0
+              ],
+              [
+                "var",
+                "last_outcome"
+              ],
+              [
+                "m",
+                0
+              ]
+            ],
+            [
+              "var",
+              "last_report_queue"
+            ],
+            [
+              "var",
+              "idle_resource"
+            ],
+            [
+              "var",
+              "queue_work"
+            ],
+            [
+              "var",
+              "service_rate"
+            ],
+            [
+              "var",
+              "arrival_rate"
+            ],
+            [
+              "var",
+              "storage"
+            ],
+            [
+              "var",
+              "time"
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "0b4946f9d5dc0ca9a72cc30fb5ffdf6a95611dd95e6ceb66f61ccc123fc456a4",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-036.json",
+        "operator": "policy_revision_18",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-036.json",
+            "sha256": "0b4946f9d5dc0ca9a72cc30fb5ffdf6a95611dd95e6ceb66f61ccc123fc456a4",
+            "callIndex": 36,
+            "completionTokens": 268
+          }
+        ]
+      },
+      "policySha256": "e790b74fb0e4acbd53560838be16489d531f7a91a2dbf04baf109c9681f2dc5f",
+      "slot": 18,
+      "thought": "The revised report component includes a more nuanced decision for sending reports based on the last outcome, report age, and last reported queue length. The memory is updated to track key metrics like last outcome, last reported queue length, idle resource, queue work, service rate, arrival rate, storage, and time.",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/4e89c4b54b1d34516ac205b4bde69a13333b0f9ffb69d7a99c400871240ab145"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/1a73ed845fc0fab273c1b96263d504d03179b8d15eef927b4529fafeb7e02bcd"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/32e71f1104ae53e9867fbb62e18edf349f6d1c77676a2c6415f8e4a48b39ba13"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/ce621b2e59d885abf5bfbabbafddbbd0fbbb62be3bd9660f2dfdccd418d5ee7a"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/96f659a18f50903e4633be60dd95eb136edb53497d972f90b3a712ca25c1a62b"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/f3df6facdc2616d44b67511325a9489818fb4233e100166d8c817ab1cd45f6de"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/bb2d7c065ef1876029aae1c30bd3b5ad1971ca4c06e37156f6a2a90c4a486149"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/4e7aaca33b37e539d3e6d34bbfe217cd915d2a90bb3701c0a9aae1a0f19e0595"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/4077c08d9f3669b413e663aa5248acc0e010359f6f2fccfb82d3f9174b4b0dc8"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/8268e9a8b10218f9e46f461b0aa4cf4fb4dd2dfd5ba788020cafe1aa79a776f2"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/fec4741597f495ea9bea7cc61ee0afbd1c5287f4a16aa9275c8ff18248b21edd"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/7c1e26610ffc9316229170ed8526e4d7c8cbe26c72e1a1fe3bd52ef93ca56220"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "slack"
+                    ],
+                    0.5
+                  ],
+                  1000000.0,
+                  0
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "09566295944aca3da1bd2b93e6b286000604a8befb56d468e96fc520fbcd7b20",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-038.json",
+        "operator": "policy_revision_19",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-038.json",
+            "sha256": "09566295944aca3da1bd2b93e6b286000604a8befb56d468e96fc520fbcd7b20",
+            "callIndex": 38,
+            "completionTokens": 242
+          }
+        ]
+      },
+      "policySha256": "453374aa803929bae869351b800bb401795fe73f85b25635f84d04f709a6e8d9",
+      "slot": 19,
+      "thought": "The new score introduces a penalty for tasks with low slack, which should help prioritize critical tasks with tight deadlines. This is intended to improve the on-time completion of critical tasks while still considering the queue delays and path delays.",
+      "score": 0.6793399045091769,
+      "critical": 0.6711372835311042,
+      "ordinary": 0.7121503884214676,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9406844106463879,
+          "ordinary": 0.9493670886075949,
+          "telemetry": 0.0,
+          "directory": "results/episodes/2435232178e5e5deeb973693e36b657a9433a6d95cf280cae1e0dc715f5dde50"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.9406844106463879,
+          "ordinary": 0.9493670886075949,
+          "telemetry": 0.0,
+          "directory": "results/episodes/718259ba2ef709d71d8cf501c9346c27baa88371cebd7ab2b54bae930303b98a"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9406844106463879,
+          "ordinary": 0.9493670886075949,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3e39c92fb28a4dedcddc00a753a2d405185d2453d11ca6aa958b97ec961dedfb"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.3945470932852636,
+          "ordinary": 0.4537644672473452,
+          "telemetry": 0.0,
+          "directory": "results/episodes/4dad52a12c546096a86019fc318762a169814b46ad7526eb216ec77bdb1068ea"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.3945470932852636,
+          "ordinary": 0.4537644672473452,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3760aff3d2802c9b576a1f6df815ed81b8f56706e869df7a8663f8cddbd8b93f"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.3945470932852636,
+          "ordinary": 0.4537644672473452,
+          "telemetry": 0.0,
+          "directory": "results/episodes/292b71d8a5a01f04ae194b3a03c2ce3429ef31e7ae27f2ea143161ced8b71da8"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9261895841139003,
+          "ordinary": 0.9373977086743044,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3b426415a48e7a81ab38fa8eff090545ea7990445788472b2a5e04e762547094"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9261895841139003,
+          "ordinary": 0.9373977086743044,
+          "telemetry": 0.0,
+          "directory": "results/episodes/89421475b08a72606b17563edd418320bcfc4c4457f314004ee96bae9b527f0d"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.9261895841139003,
+          "ordinary": 0.9373977086743044,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a64deb18e6c8b5c89c719bef8d3129c60105bdd3ce634ff59dbd8c2442a0a051"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.4231280460788657,
+          "ordinary": 0.5080722891566265,
+          "telemetry": 0.0,
+          "directory": "results/episodes/c7bfc9238a16a67b19a72b104cdf74b8e6a77ad7927d766422725dc6a42b2fc0"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.4231280460788657,
+          "ordinary": 0.5080722891566265,
+          "telemetry": 0.0,
+          "directory": "results/episodes/0290edb816b56768799a4b08d2b059b7f1ca5c8e7bd0287b0e403ec2b3def347"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.4231280460788657,
+          "ordinary": 0.5080722891566265,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a56d86335ebe7cf36d4e25db288219e90b3f847694744756af6aadc452dde8a0"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  50
+                ],
+                true,
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "last_report_queue"
+                    ],
+                    0.3
+                  ],
+                  true,
+                  [
+                    "if",
+                    [
+                      "lt",
+                      [
+                        "var",
+                        "last_report_queue"
+                      ],
+                      0.4
+                    ],
+                    true,
+                    false
+                  ]
+                ]
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 50,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "05acc5c73e0915f3ebdc1317c97de31016065a502a21f9a95d3ec0745cba6495",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-040.json",
+        "operator": "policy_revision_20",
+        "generationRole": "report",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-040.json",
+            "sha256": "05acc5c73e0915f3ebdc1317c97de31016065a502a21f9a95d3ec0745cba6495",
+            "callIndex": 40,
+            "completionTokens": 216
+          }
+        ]
+      },
+      "policySha256": "3d1fdca9844b96bd6b98897600532dbd52152ee03c28805f0afb207a8a75838b",
+      "slot": 20,
+      "thought": "Adjusted the report send condition to be more sensitive to queue delays and report age, aiming to improve critical task completion. Increased the interval to 50ms to reduce unnecessary reports while maintaining timely updates.",
+      "score": 0.6319074663790388,
+      "critical": 0.6225358961627483,
+      "ordinary": 0.6693937472442005,
+      "telemetry": 519.6533333333333,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9547528517110266,
+          "ordinary": 0.9699877501020825,
+          "telemetry": 27.04,
+          "directory": "results/episodes/21057fc6845b110cb77eb4b976e5c1bea7bb7549985f8112dab6eaf79dde3688"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.967680608365019,
+          "ordinary": 0.972437729685586,
+          "telemetry": 62.4,
+          "directory": "results/episodes/896fff262d4c65b1840f9f2914002e61d22af506b4743326b96d465b21aefd0b"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9699619771863118,
+          "ordinary": 0.9824418129848917,
+          "telemetry": 212.16,
+          "directory": "results/episodes/44ae10492913f2dbf2b5b973b41a16277e6112e37212532427b750460e7943c7"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.28819287967552953,
+          "ordinary": 0.4115260708745973,
+          "telemetry": 149.76,
+          "directory": "results/episodes/7d94dc80b2508ff0e4b32ac5190635b32c306fc4647412feb440e74dd3fe453a"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.28030644434429924,
+          "ordinary": 0.3167879727956091,
+          "telemetry": 565.76,
+          "directory": "results/episodes/08ed8a84300d0a575cf66c8701729fc3bacef974878d4777c55cfc1c54a91307"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.27963046417305093,
+          "ordinary": 0.31523684524519746,
+          "telemetry": 2148.64,
+          "directory": "results/episodes/9cd808b6fc28050423f09a99f2ae7ba6f4537001a130200d18918ced627be1bb"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9520419632821281,
+          "ordinary": 0.978518821603928,
+          "telemetry": 24.96,
+          "directory": "results/episodes/427377674eb5584b47076042dbd119b20c150eef2d41eeb0f9e5dc5c286a5dd0"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9651554889471712,
+          "ordinary": 0.972176759410802,
+          "telemetry": 52.0,
+          "directory": "results/episodes/65c56d90eec462bd0b5ae090479cba07b75e178e9405b6fdb351e814303ebaac"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.962907455976021,
+          "ordinary": 0.9715630114566285,
+          "telemetry": 201.76,
+          "directory": "results/episodes/6b78a8795072401fe988cb434efa117eaad33647da7f6c71fa598edf1059c05f"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.2899867080194949,
+          "ordinary": 0.4383132530120482,
+          "telemetry": 151.84,
+          "directory": "results/episodes/dfe01441189299608cec0d2ba93d28756766f399b2406bd59e8fe9bd66f8f5f0"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.2800177226406735,
+          "ordinary": 0.35012048192771084,
+          "telemetry": 561.6,
+          "directory": "results/episodes/88b101eee300e92a8098a082e6972e7193acccc683d250e91d2cdce8769683a2"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.2797961896322552,
+          "ordinary": 0.3536144578313253,
+          "telemetry": 2077.92,
+          "directory": "results/episodes/d433c44745e333779d0e598fa37267c998d88ae02aa731d2d95fda4b3111111b"
+        }
+      ]
+    }
+  ],
+  "actualModelCalls": 41,
+  "finalists": [
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "mul",
+                  [
+                    "var",
+                    "queue_trend"
+                  ],
+                  100
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "354e16356207485875244df8726894d62638763ad4dbe8052c87d5de45ce0d0d",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-025.json",
+        "operator": "policy_revision_13",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-025.json",
+            "sha256": "354e16356207485875244df8726894d62638763ad4dbe8052c87d5de45ce0d0d",
+            "callIndex": 25,
+            "completionTokens": 238
+          }
+        ]
+      },
+      "policySha256": "2eb5779cb0daa6a015a50abd1ed161ce1a4fd66f4361b7cb7a79524bca779b51",
+      "slot": 13,
+      "thought": "The routing score is modified to include the `queue_trend` as a factor, which helps in routing tasks to servers with a decreasing queue trend. This adjustment aims to balance the load more effectively and potentially reduce the local server's queue delay, improving overall task completion times.",
+      "score": 0.6821941916228514,
+      "critical": 0.6747141528127577,
+      "ordinary": 0.7121143468632263,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a3879bf87a25f76f583e41809b20b8e3e37f8092e610577e7ddfb511454e4e81"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/5b71971019cfe0176421634f19c92f44f93bfe2c7a0d2be998cb4c923d906320"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.944106463878327,
+          "ordinary": 0.9495712535728869,
+          "telemetry": 0.0,
+          "directory": "results/episodes/970c6059411d74fe7bad0cac37e0210eaf3332972c96e914e267767a46e424dc"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a8b2b40b8a8b5c57061987f5f36a0d689b3c6d3bb4a7ed6b8b88c712b0adeda5"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/daf41b51a3ab0b478bdead9ba501e1f35ce0fb89a454a03f3b54aea34082d30e"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.4028841820639928,
+          "ordinary": 0.451258799665911,
+          "telemetry": 0.0,
+          "directory": "results/episodes/9494f8ef68682c511a759d7062751e9e7e8e9d68d404954f09cdcaeaaf73abde"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/74fab2648b5a683a2e94b12a6ff6a553307f4bfdf14eb9fdcd0b738640cb1de2"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/cf22ed241bd995def03bc2fa57e99df830e156b9ece35c4f496a2fc0b597c809"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.938928437617085,
+          "ordinary": 0.9367839607201309,
+          "telemetry": 0.0,
+          "directory": "results/episodes/ca5d85d12707c751158d852971f7909526324447f1f346b9c365624a92082bed"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/5b9195c913895ecdf96160530eefdfcd4d8320c584a5da35250840b1ac787aa3"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/e6e6a06466053f2bf2457a7c6648a0ff5a80c36041b9cff7b289167acc3f8055"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.41293752769162606,
+          "ordinary": 0.5108433734939759,
+          "telemetry": 0.0,
+          "directory": "results/episodes/d3dfa101b3e71a01479d92c7678ded45b5b5206d123ecb3138d69417a855b56f"
+        }
+      ]
+    },
+    {
+      "valid": true,
+      "document": {
+        "version": 1,
+        "report": {
+          "send": [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "last_outcome"
+              ],
+              0.5
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "tokens"
+                ],
+                104
+              ],
+              false,
+              [
+                "if",
+                [
+                  "lt",
+                  [
+                    "var",
+                    "report_age"
+                  ],
+                  100
+                ],
+                true,
+                false
+              ]
+            ],
+            false
+          ],
+          "intervalMs": 100,
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        },
+        "dispatch": {
+          "admit": true,
+          "score": [
+            "add",
+            [
+              "var",
+              "estimated_path_delay"
+            ],
+            [
+              "add",
+              [
+                "div",
+                [
+                  "var",
+                  "work"
+                ],
+                [
+                  "var",
+                  "server_rate"
+                ]
+              ],
+              [
+                "if",
+                [
+                  "gt",
+                  [
+                    "var",
+                    "known"
+                  ],
+                  0
+                ],
+                [
+                  "if",
+                  [
+                    "gt",
+                    [
+                      "var",
+                      "available"
+                    ],
+                    0
+                  ],
+                  [
+                    "max",
+                    0,
+                    [
+                      "sub",
+                      [
+                        "var",
+                        "reported_queue_delay"
+                      ],
+                      [
+                        "var",
+                        "age"
+                      ]
+                    ]
+                  ],
+                  1000000.0
+                ],
+                [
+                  "if",
+                  [
+                    "lt",
+                    [
+                      "var",
+                      "slack"
+                    ],
+                    0.5
+                  ],
+                  1000000.0,
+                  0
+                ]
+              ]
+            ]
+          ],
+          "memory": [
+            [
+              "m",
+              0
+            ],
+            [
+              "m",
+              1
+            ],
+            [
+              "m",
+              2
+            ],
+            [
+              "m",
+              3
+            ],
+            [
+              "m",
+              4
+            ],
+            [
+              "m",
+              5
+            ],
+            [
+              "m",
+              6
+            ],
+            [
+              "m",
+              7
+            ]
+          ]
+        }
+      },
+      "origin": {
+        "methodId": "proposed_without_paired_evidence",
+        "kind": "generated",
+        "callReceiptSha256": "09566295944aca3da1bd2b93e6b286000604a8befb56d468e96fc520fbcd7b20",
+        "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-038.json",
+        "operator": "policy_revision_19",
+        "generationRole": "dispatch",
+        "attempts": [
+          {
+            "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-038.json",
+            "sha256": "09566295944aca3da1bd2b93e6b286000604a8befb56d468e96fc520fbcd7b20",
+            "callIndex": 38,
+            "completionTokens": 242
+          }
+        ]
+      },
+      "policySha256": "453374aa803929bae869351b800bb401795fe73f85b25635f84d04f709a6e8d9",
+      "slot": 19,
+      "thought": "The new score introduces a penalty for tasks with low slack, which should help prioritize critical tasks with tight deadlines. This is intended to improve the on-time completion of critical tasks while still considering the queue delays and path delays.",
+      "score": 0.6793399045091769,
+      "critical": 0.6711372835311042,
+      "ordinary": 0.7121503884214676,
+      "telemetry": 0.0,
+      "rows": [
+        {
+          "caseIndex": 0,
+          "environmentId": 0,
+          "critical": 0.9406844106463879,
+          "ordinary": 0.9493670886075949,
+          "telemetry": 0.0,
+          "directory": "results/episodes/2435232178e5e5deeb973693e36b657a9433a6d95cf280cae1e0dc715f5dde50"
+        },
+        {
+          "caseIndex": 1,
+          "environmentId": 0,
+          "critical": 0.9406844106463879,
+          "ordinary": 0.9493670886075949,
+          "telemetry": 0.0,
+          "directory": "results/episodes/718259ba2ef709d71d8cf501c9346c27baa88371cebd7ab2b54bae930303b98a"
+        },
+        {
+          "caseIndex": 2,
+          "environmentId": 0,
+          "critical": 0.9406844106463879,
+          "ordinary": 0.9493670886075949,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3e39c92fb28a4dedcddc00a753a2d405185d2453d11ca6aa958b97ec961dedfb"
+        },
+        {
+          "caseIndex": 3,
+          "environmentId": 0,
+          "critical": 0.3945470932852636,
+          "ordinary": 0.4537644672473452,
+          "telemetry": 0.0,
+          "directory": "results/episodes/4dad52a12c546096a86019fc318762a169814b46ad7526eb216ec77bdb1068ea"
+        },
+        {
+          "caseIndex": 4,
+          "environmentId": 0,
+          "critical": 0.3945470932852636,
+          "ordinary": 0.4537644672473452,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3760aff3d2802c9b576a1f6df815ed81b8f56706e869df7a8663f8cddbd8b93f"
+        },
+        {
+          "caseIndex": 5,
+          "environmentId": 0,
+          "critical": 0.3945470932852636,
+          "ordinary": 0.4537644672473452,
+          "telemetry": 0.0,
+          "directory": "results/episodes/292b71d8a5a01f04ae194b3a03c2ce3429ef31e7ae27f2ea143161ced8b71da8"
+        },
+        {
+          "caseIndex": 6,
+          "environmentId": 0,
+          "critical": 0.9261895841139003,
+          "ordinary": 0.9373977086743044,
+          "telemetry": 0.0,
+          "directory": "results/episodes/3b426415a48e7a81ab38fa8eff090545ea7990445788472b2a5e04e762547094"
+        },
+        {
+          "caseIndex": 7,
+          "environmentId": 0,
+          "critical": 0.9261895841139003,
+          "ordinary": 0.9373977086743044,
+          "telemetry": 0.0,
+          "directory": "results/episodes/89421475b08a72606b17563edd418320bcfc4c4457f314004ee96bae9b527f0d"
+        },
+        {
+          "caseIndex": 8,
+          "environmentId": 0,
+          "critical": 0.9261895841139003,
+          "ordinary": 0.9373977086743044,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a64deb18e6c8b5c89c719bef8d3129c60105bdd3ce634ff59dbd8c2442a0a051"
+        },
+        {
+          "caseIndex": 9,
+          "environmentId": 0,
+          "critical": 0.4231280460788657,
+          "ordinary": 0.5080722891566265,
+          "telemetry": 0.0,
+          "directory": "results/episodes/c7bfc9238a16a67b19a72b104cdf74b8e6a77ad7927d766422725dc6a42b2fc0"
+        },
+        {
+          "caseIndex": 10,
+          "environmentId": 0,
+          "critical": 0.4231280460788657,
+          "ordinary": 0.5080722891566265,
+          "telemetry": 0.0,
+          "directory": "results/episodes/0290edb816b56768799a4b08d2b059b7f1ca5c8e7bd0287b0e403ec2b3def347"
+        },
+        {
+          "caseIndex": 11,
+          "environmentId": 0,
+          "critical": 0.4231280460788657,
+          "ordinary": 0.5080722891566265,
+          "telemetry": 0.0,
+          "directory": "results/episodes/a56d86335ebe7cf36d4e25db288219e90b3f847694744756af6aadc452dde8a0"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "invalid_generation",
+      "operator": "policy_revision_14",
+      "attempt": 0,
+      "error": "Policy exceeds expression depth or role node limit",
+      "receipt": {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-027.json",
+        "sha256": "ef1faf701e01fd9952fcd38988aecb015737130ddf693f71e4b8ba1104020199",
+        "callIndex": 27,
+        "completionTokens": 427
+      }
+    },
+    {
+      "operation": "invalid_generation",
+      "operator": "policy_revision_14",
+      "attempt": 1,
+      "error": "Policy exceeds expression depth or role node limit",
+      "receipt": {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-028.json",
+        "sha256": "6878130523c08bb346db128710155088903f5c82c37110b9cc5c822309d62039",
+        "callIndex": 28,
+        "completionTokens": 426
+      }
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    },
+    {
+      "operation": "evidence_reflection",
+      "paired": false
+    }
+  ]
+}

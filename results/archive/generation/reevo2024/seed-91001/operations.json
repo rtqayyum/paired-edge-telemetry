@@ -1,0 +1,131 @@
+[
+  {
+    "operation": "initial_population",
+    "index": 0
+  },
+  {
+    "operation": "initial_population",
+    "index": 1
+  },
+  {
+    "operation": "initial_population",
+    "index": 2
+  },
+  {
+    "operation": "initial_population",
+    "index": 3
+  },
+  {
+    "operation": "initial_population",
+    "index": 4
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "crossover",
+    "generation": 1
+  },
+  {
+    "operation": "long_term_reflection",
+    "generation": 1
+  },
+  {
+    "operation": "mutation",
+    "generation": 1
+  },
+  {
+    "operation": "mutation",
+    "generation": 1
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "short_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "crossover",
+    "generation": 2
+  },
+  {
+    "operation": "long_term_reflection",
+    "generation": 2
+  },
+  {
+    "operation": "mutation",
+    "generation": 2
+  },
+  {
+    "operation": "mutation",
+    "generation": 2
+  },
+  {
+    "operation": "stop_fitness_convergence",
+    "generation": 3,
+    "evaluatedCandidates": 20
+  }
+]

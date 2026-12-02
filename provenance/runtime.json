@@ -1,0 +1,24 @@
+{
+  "python": "3.9.18",
+  "modules": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.4",
+    "torch": "2.5.1+cpu",
+    "traci": "1.28.0",
+    "sumolib": "1.28.0"
+  },
+  "llama": {
+    "repository": "https://github.com/ggml-org/llama.cpp",
+    "revision": "8642541b255bfb5dc39cd351a178be09013a55d6",
+    "backend": "CPU",
+    "binarySha256": "16b08f91ec4044c935744c9d75ce210d710697f554a7b134ab3695a886353c0e"
+  },
+  "simulatorVersions": {
+    "omnetpp": "6.4.0",
+    "inet": "4.7.0",
+    "simu5g": "1.8.0",
+    "sumo": "1.28.0"
+  }
+}

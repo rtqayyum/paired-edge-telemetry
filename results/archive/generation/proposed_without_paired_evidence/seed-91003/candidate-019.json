@@ -1,0 +1,310 @@
+{
+  "valid": true,
+  "document": {
+    "version": 1,
+    "report": {
+      "send": [
+        "if",
+        [
+          "lt",
+          [
+            "var",
+            "last_outcome"
+          ],
+          0.5
+        ],
+        [
+          "if",
+          [
+            "lt",
+            [
+              "var",
+              "tokens"
+            ],
+            104
+          ],
+          false,
+          [
+            "if",
+            [
+              "lt",
+              [
+                "var",
+                "report_age"
+              ],
+              100
+            ],
+            true,
+            false
+          ]
+        ],
+        false
+      ],
+      "intervalMs": 100,
+      "memory": [
+        [
+          "m",
+          0
+        ],
+        [
+          "m",
+          1
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "m",
+          4
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "m",
+          6
+        ],
+        [
+          "m",
+          7
+        ]
+      ]
+    },
+    "dispatch": {
+      "admit": true,
+      "score": [
+        "add",
+        [
+          "var",
+          "estimated_path_delay"
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "var",
+              "work"
+            ],
+            [
+              "var",
+              "server_rate"
+            ]
+          ],
+          [
+            "if",
+            [
+              "gt",
+              [
+                "var",
+                "known"
+              ],
+              0
+            ],
+            [
+              "if",
+              [
+                "gt",
+                [
+                  "var",
+                  "available"
+                ],
+                0
+              ],
+              [
+                "max",
+                0,
+                [
+                  "sub",
+                  [
+                    "var",
+                    "reported_queue_delay"
+                  ],
+                  [
+                    "var",
+                    "age"
+                  ]
+                ]
+              ],
+              1000000.0
+            ],
+            [
+              "if",
+              [
+                "lt",
+                [
+                  "var",
+                  "slack"
+                ],
+                0.5
+              ],
+              1000000.0,
+              0
+            ]
+          ]
+        ]
+      ],
+      "memory": [
+        [
+          "m",
+          0
+        ],
+        [
+          "m",
+          1
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "m",
+          4
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "m",
+          6
+        ],
+        [
+          "m",
+          7
+        ]
+      ]
+    }
+  },
+  "origin": {
+    "methodId": "proposed_without_paired_evidence",
+    "kind": "generated",
+    "callReceiptSha256": "09566295944aca3da1bd2b93e6b286000604a8befb56d468e96fc520fbcd7b20",
+    "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-038.json",
+    "operator": "policy_revision_19",
+    "generationRole": "dispatch",
+    "attempts": [
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91003/model_calls/call-038.json",
+        "sha256": "09566295944aca3da1bd2b93e6b286000604a8befb56d468e96fc520fbcd7b20",
+        "callIndex": 38,
+        "completionTokens": 242
+      }
+    ]
+  },
+  "policySha256": "453374aa803929bae869351b800bb401795fe73f85b25635f84d04f709a6e8d9",
+  "slot": 19,
+  "thought": "The new score introduces a penalty for tasks with low slack, which should help prioritize critical tasks with tight deadlines. This is intended to improve the on-time completion of critical tasks while still considering the queue delays and path delays.",
+  "score": 0.6793399045091769,
+  "critical": 0.6711372835311042,
+  "ordinary": 0.7121503884214676,
+  "telemetry": 0.0,
+  "rows": [
+    {
+      "caseIndex": 0,
+      "environmentId": 0,
+      "critical": 0.9406844106463879,
+      "ordinary": 0.9493670886075949,
+      "telemetry": 0.0,
+      "directory": "results/episodes/2435232178e5e5deeb973693e36b657a9433a6d95cf280cae1e0dc715f5dde50"
+    },
+    {
+      "caseIndex": 1,
+      "environmentId": 0,
+      "critical": 0.9406844106463879,
+      "ordinary": 0.9493670886075949,
+      "telemetry": 0.0,
+      "directory": "results/episodes/718259ba2ef709d71d8cf501c9346c27baa88371cebd7ab2b54bae930303b98a"
+    },
+    {
+      "caseIndex": 2,
+      "environmentId": 0,
+      "critical": 0.9406844106463879,
+      "ordinary": 0.9493670886075949,
+      "telemetry": 0.0,
+      "directory": "results/episodes/3e39c92fb28a4dedcddc00a753a2d405185d2453d11ca6aa958b97ec961dedfb"
+    },
+    {
+      "caseIndex": 3,
+      "environmentId": 0,
+      "critical": 0.3945470932852636,
+      "ordinary": 0.4537644672473452,
+      "telemetry": 0.0,
+      "directory": "results/episodes/4dad52a12c546096a86019fc318762a169814b46ad7526eb216ec77bdb1068ea"
+    },
+    {
+      "caseIndex": 4,
+      "environmentId": 0,
+      "critical": 0.3945470932852636,
+      "ordinary": 0.4537644672473452,
+      "telemetry": 0.0,
+      "directory": "results/episodes/3760aff3d2802c9b576a1f6df815ed81b8f56706e869df7a8663f8cddbd8b93f"
+    },
+    {
+      "caseIndex": 5,
+      "environmentId": 0,
+      "critical": 0.3945470932852636,
+      "ordinary": 0.4537644672473452,
+      "telemetry": 0.0,
+      "directory": "results/episodes/292b71d8a5a01f04ae194b3a03c2ce3429ef31e7ae27f2ea143161ced8b71da8"
+    },
+    {
+      "caseIndex": 6,
+      "environmentId": 0,
+      "critical": 0.9261895841139003,
+      "ordinary": 0.9373977086743044,
+      "telemetry": 0.0,
+      "directory": "results/episodes/3b426415a48e7a81ab38fa8eff090545ea7990445788472b2a5e04e762547094"
+    },
+    {
+      "caseIndex": 7,
+      "environmentId": 0,
+      "critical": 0.9261895841139003,
+      "ordinary": 0.9373977086743044,
+      "telemetry": 0.0,
+      "directory": "results/episodes/89421475b08a72606b17563edd418320bcfc4c4457f314004ee96bae9b527f0d"
+    },
+    {
+      "caseIndex": 8,
+      "environmentId": 0,
+      "critical": 0.9261895841139003,
+      "ordinary": 0.9373977086743044,
+      "telemetry": 0.0,
+      "directory": "results/episodes/a64deb18e6c8b5c89c719bef8d3129c60105bdd3ce634ff59dbd8c2442a0a051"
+    },
+    {
+      "caseIndex": 9,
+      "environmentId": 0,
+      "critical": 0.4231280460788657,
+      "ordinary": 0.5080722891566265,
+      "telemetry": 0.0,
+      "directory": "results/episodes/c7bfc9238a16a67b19a72b104cdf74b8e6a77ad7927d766422725dc6a42b2fc0"
+    },
+    {
+      "caseIndex": 10,
+      "environmentId": 0,
+      "critical": 0.4231280460788657,
+      "ordinary": 0.5080722891566265,
+      "telemetry": 0.0,
+      "directory": "results/episodes/0290edb816b56768799a4b08d2b059b7f1ca5c8e7bd0287b0e403ec2b3def347"
+    },
+    {
+      "caseIndex": 11,
+      "environmentId": 0,
+      "critical": 0.4231280460788657,
+      "ordinary": 0.5080722891566265,
+      "telemetry": 0.0,
+      "directory": "results/episodes/a56d86335ebe7cf36d4e25db288219e90b3f847694744756af6aadc452dde8a0"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "serverLogs": [
+    {
+      "path": "provenance/recovery_evidence/amendments/recovery_2026_12_01/rejected_calls/proposed_paired_evidence/seed-91001/model-server.log",
+      "sha256": "a587f6f47ede17a6ab5cff75169b50cdc202376ee6ce02889548ca534888152d",
+      "bytes": 200622,
+      "reason": "Machine-specific full server diagnostic log; terminal error records and original log hashes retained"
+    },
+    {
+      "path": "provenance/recovery_evidence/amendments/recovery_2026_12_01/rejected_calls/proposed_paired_evidence/seed-91003/model-server.log",
+      "sha256": "da333aa90fab308682b33cb428e4995b457739a48f0db429a1489622ce89aa37",
+      "bytes": 199976,
+      "reason": "Machine-specific full server diagnostic log; terminal error records and original log hashes retained"
+    },
+    {
+      "path": "provenance/recovery_evidence/amendments/recovery_2026_12_01/rejected_calls/proposed_without_paired_evidence/seed-91001/model-server.log",
+      "sha256": "b80abd8cd11b78f0ef3bcbafe347f221976af09f257e7429cb28274c53eb57bc",
+      "bytes": 47874,
+      "reason": "Machine-specific full server diagnostic log; terminal error records and original log hashes retained"
+    },
+    {
+      "path": "provenance/recovery_evidence/amendments/recovery_2026_12_01/rejected_calls/proposed_without_paired_evidence/seed-91002/model-server.log",
+      "sha256": "c1df284394e90ca783de05cd778fd4eb49049537a5a633343e96f716f3070bc2",
+      "bytes": 37511,
+      "reason": "Machine-specific full server diagnostic log; terminal error records and original log hashes retained"
+    }
+  ],
+  "note": "Large packet traces, model weights, native checkpoints and external simulator installations are also excluded; frozen metrics and audit records remain included."
+}

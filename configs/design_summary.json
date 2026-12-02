@@ -1,0 +1,49 @@
+{
+  "status": "DESIGN_ONLY_NOT_REGISTERED",
+  "submitReady": false,
+  "scenarioCells": 12,
+  "heldOutPhysicalRuns": 1920,
+  "heldOutByMethod": {
+    "proposed_paired_evidence": 360,
+    "cosmo2026": 360,
+    "reevo2024": 360,
+    "coupleevo2026": 360,
+    "power4_control": 120,
+    "proposed_without_paired_evidence": 360
+  },
+  "trainingEpisodeCeilings": {
+    "llm": 3072,
+    "cosmo": 3600
+  },
+  "validationEpisodeCeiling": 720,
+  "mainEpisodeCeiling": 9312,
+  "totalEpisodeCeilingIncludingChecks": 9336,
+  "llmCallCeiling": 768,
+  "generatedTokenCeiling": 1572864,
+  "allocationCpuHourCeiling": 16440,
+  "simulationSerialHoursSensitivity": {
+    "30": 77.6,
+    "120": 310.4,
+    "300": 776.0
+  },
+  "inferenceSerialHoursSensitivity": {
+    "2": 218.45,
+    "5": 87.38,
+    "10": 43.69
+  },
+  "timingMeasured": false,
+  "qualificationChecklist": [
+    "Study-owned SUMO trace and exogenous task generator",
+    "Study-owned packet engine and common timestamped API with controller-delay accounting",
+    "Bounded policy interpreter and real Qwen search implementation",
+    "Faithful CoSMO multi-server adapter with encoder and both learners",
+    "ReEvo adapter preserving reflection, crossover and mutation",
+    "Predeclared CoupleEvo iterative coupled-search adapter",
+    "Paired intervention prefix verification and cost ledger",
+    "Audited result aggregator and full coverage checks",
+    "HPC inventory, new environment and short checks",
+    "Source/binary/input hashes and frozen registration before final testing"
+  ],
+  "legacyProtectedFilesVerified": 2,
+  "draftDesignSha256": "abb1ac90337675dabb104c2202071fd7cd044a5f327c03c1bd9b15336ec951c4"
+}

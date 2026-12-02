@@ -1,0 +1,141 @@
+{
+  "status": "COMPLETE",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen2.5-72B-Instruct-GGUF",
+      "revision": "7ca3bc388f97b264c4283bc9bf1055e2abc38441",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf",
+          "size": 3986869120,
+          "sha256": "3531a90691b5f4edb4bdf488246d72ce0b5d40cacfab1489718a662cec386e43"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00002-of-00012.gguf",
+          "size": 3877864544,
+          "sha256": "a4cfb079461591e2c23ef73953aeba4b2520a9b93afaa841f31adf4e480647ab"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00003-of-00012.gguf",
+          "size": 3963622720,
+          "sha256": "c67c3641d018b7ca646e7c37b50152687d4b52ce6ab6bf170b006a756b52778d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00004-of-00012.gguf",
+          "size": 3941463040,
+          "sha256": "92f5149d685ad5c5ab0fc30f5e0725d95a746d9a8e54d8397707b97dc435cd76"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00005-of-00012.gguf",
+          "size": 3963688384,
+          "sha256": "f5abb6ecd7f3ec4438a4e89ae704acd43405182a0477776d5e8aa35a71a5ecdc"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00006-of-00012.gguf",
+          "size": 3941463040,
+          "sha256": "ead67a4ac2648b0f7b71fea755f910ed208f3f8b881b55c208fc3fdca67359ee"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00007-of-00012.gguf",
+          "size": 3826849152,
+          "sha256": "f7b168a5fdf78695736a6441dc846b19251339750ea78bf993057b7bf499671d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00008-of-00012.gguf",
+          "size": 3983901792,
+          "sha256": "4ab253ada85c14097597546ac13cfb1426cb175d1d8da520b7a2904d0c323e32"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00009-of-00012.gguf",
+          "size": 3921183968,
+          "sha256": "51661b80af773b488e807a03fc7ea31bb64630c50e3ee77fbb5e37bdd9ff9979"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00010-of-00012.gguf",
+          "size": 3995005888,
+          "sha256": "fcc180433606a81e2137ba1f088defe3ad51ec9353f5d129a7209614597e16f9"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00011-of-00012.gguf",
+          "size": 3586683584,
+          "sha256": "57b9437649f12062bdbed6c623c3f6adc6924a3d2f4e7aabdd3ab32883f5485d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00012-of-00012.gguf",
+          "size": 1021870240,
+          "sha256": "60ae16428f9edb62b60e6c8657ba9344c6fae6ef44c497845dc6a6fd002e4d5b"
+        }
+      ],
+      "verified": true,
+      "firstShard": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf"
+    },
+    "runtime": {
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "revision": "8642541b255bfb5dc39cd351a178be09013a55d6",
+      "backend": "CPU",
+      "binarySha256": "16b08f91ec4044c935744c9d75ce210d710697f554a7b134ab3695a886353c0e"
+    },
+    "options": {
+      "model": "tps-qwen72b",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You design compact network-control programs. Follow the supplied observation and bounded-program contract exactly. Never invent simulator outcomes."
+        },
+        {
+          "role": "user",
+          "content": "{\"instruction\": \"Explain which observable conditions support revising reporting and dispatch. Distinguish measured pair effects from hypotheses. Keep useful earlier lessons.\", \"evidence\": {\"feedback\": {\"elites\": [{\"program\": {\"version\": 1, \"report\": {\"send\": true, \"intervalMs\": 100, \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], 1000000.0], 1]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6222159784280533, \"critical\": 0.6121629843186035, \"ordinary\": 0.6624279548658523, \"telemetryBytesPerSecond\": 1435.2}, {\"program\": {\"version\": 1, \"report\": {\"send\": true, \"intervalMs\": 100, \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"mul\", [\"var\", \"age\"], 0.5]]], 1000000.0], 1]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6023892623056207, \"critical\": 0.590481900632628, \"ordinary\": 0.6500187089975917, \"telemetryBytesPerSecond\": 1435.2}], \"pairedEvidence\": [{\"caseIndex\": 0, \"server\": 1, \"decision\": 101, \"time\": 20.0, \"observableServerState\": {\"arrival_rate\": 16.566023715029395, \"available\": 1, \"head_wait\": 0.0, \"idle_resource\": 80.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.01927705905, \"queue_change\": -0.01927705905, \"queue_delay\": 0.0, \"queue_work\": 0.0, \"report_age\": 0.9000000000000021, \"service_rate\": 80.0, \"storage\": 307200.0, \"time\": 20.0, \"tokens\": 72.0}, \"preInterventionPrefixSha256\": \"788a6b079687aeb50cf193e773050ec5b0d179034ff11c3c82927cfa82b1faa4\", \"deltaCritical\": 0.0, \"deltaOrdinary\": 0.0, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.0, \"refreshDirectory\": \"results/episodes/be60de2bb623944301151b8da90a56b58287c17fc50c9297ce7bca37b252154c\", \"holdDirectory\": \"results/episodes/0df00ca0b80c20263d3f60d4bca5838d39d558a1454a712bbf13df37f3ebd4d2\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}, {\"caseIndex\": 3, \"server\": 2, \"decision\": 141, \"time\": 24.0, \"observableServerState\": {\"arrival_rate\": 49.619022719479105, \"available\": 1, \"head_wait\": 0.0, \"idle_resource\": 0.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.156735477799, \"queue_change\": -0.14574999973299999, \"queue_delay\": 0.010985478066, \"queue_work\": 0.8788382452800001, \"report_age\": 1.0, \"service_rate\": 80.0, \"storage\": 306000.0, \"time\": 24.0, \"tokens\": 80.0}, \"preInterventionPrefixSha256\": \"675c708ca9045f7832d2325ee02a27a52df68b2150b39676e3ef0295f2dd08b7\", \"deltaCritical\": 0.0, \"deltaOrdinary\": 0.0, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.0, \"refreshDirectory\": \"results/episodes/1a86bd91ceb43579c568caf47a274e4aec379565a5c1c92d39d604a6b1cd1fd5\", \"holdDirectory\": \"results/episodes/aee2fba9029827e63175064c49a7e7755834f482e3aae217c85b31661e342d37\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}], \"unpairedFailures\": [{\"caseIndex\": 10, \"outcome\": \"late\", \"critical\": true, \"observedBeforeDecision\": {\"observation\": {\"ack_failure_rate\": 0.0, \"critical\": 1, \"known_reports\": 3, \"last_response_delay\": 0.0805538710949989, \"local_head_wait\": 0.006429, \"local_idle_resource\": 0.0, \"local_queue_delay\": 0.039227178107499996, \"local_storage\": 304800.0, \"max_remote_age\": 0.20288318440000097, \"min_remote_queue_delay\": 0.0, \"remaining_access_time\": 90.26388954534487, \"slack\": 0.6695417795999999, \"telemetry_budget\": 960.0, \"time\": 28.4028831844, \"uplink_rate\": 315185.84716788086, \"uplink_trend\": 0.0, \"work\": 1.409836714}, \"cachedServers\": [{\"age\": 0.0, \"available\": true, \"estimated_path_delay\": 0.015, \"known\": 1, \"local\": 1, \"queue_trend\": 0, \"reported_queue_delay\": 0.039227178107499996, \"reported_queue_work\": 3.1381742485999995, \"server_id\": 0, \"server_rate\": 80.0}, {\"age\": 0.20288318440000097, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.2781752943992615, \"reported_queue_work\": 22.254024505615234, \"server_id\": 1, \"server_rate\": 80.0}, {\"age\": 0.20288318440000097, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.18172867596149445, \"reported_queue_work\": 14.538294792175293, \"server_id\": 2, \"server_rate\": 80.0}, {\"age\": 0.20288318440000097, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.12247292697429657, \"reported_queue_work\": 9.797834396362305, \"server_id\": 3, \"server_rate\": 80.0}]}}, {\"caseIndex\": 4, \"outcome\": \"late\", \"critical\": true, \"observedBeforeDecision\": {\"observation\": {\"ack_failure_rate\": 0.0, \"critical\": 1, \"known_reports\": 3, \"last_response_delay\": 0.17313574059999937, \"local_head_wait\": 0.003525, \"local_idle_resource\": 0.0, \"local_queue_delay\": 0.034863073637, \"local_storage\": 304800.0, \"max_remote_age\": 0.18697918440000194, \"min_remote_queue_delay\": 0.0, \"remaining_access_time\": 352.45732499961565, \"slack\": 0.6724687756, \"telemetry_budget\": 960.0, \"time\": 28.7869791844, \"uplink_rate\": 330901.9945059059, \"uplink_trend\": 4448.24872055219, \"work\": 1.123644877}, \"cachedServers\": [{\"age\": 0.0, \"available\": true, \"estimated_path_delay\": 0.015, \"known\": 1, \"local\": 1, \"queue_trend\": 0, \"reported_queue_delay\": 0.034863073637, \"reported_queue_work\": 2.78904589096, \"server_id\": 0, \"server_rate\": 80.0}, {\"age\": 0.18697918440000194, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.1996205747127533, \"reported_queue_work\": 15.969645500183105, \"server_id\": 1, \"server_rate\": 80.0}, {\"age\": 0.18697918440000194, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.01906360499560833, \"reported_queue_work\": 1.5250884294509888, \"server_id\": 2, \"server_rate\": 80.0}, {\"age\": 0.18697918440000194, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.2382052093744278, \"reported_queue_work\": 19.05641746520996, \"server_id\": 3, \"server_rate\": 80.0}]}}], \"invalidOutput\": \"\"}, \"earlierLessons\": \"To determine whether to revise reporting and dispatch in the network-control program, we should focus on observable conditions that indicate inefficiencies or issues in the current system. Here\\u2019s a structured approach to distinguish measured pair effects from hypotheses, while also keeping useful earlier lessons in mind:\\n\\n### Observable Conditions Supporting Revisions\\n\\n1. **Queue Work and Delay:**\\n   - **Case 0:** The queue work is 0.0, and the queue delay is 0.0. This suggests that the server is not under load, and the current reporting and dispatch settings might be too frequent.\\n   - **Case 3:** The queue work is 0.8788382452800001, and the queue delay is 0.010985478066. This indicates some load on the server, and the current settings might be appropriate or slightly over-reporting.\\n\\n2. **Report Age:**\\n   - **Case 0:** The report age is 0.9000000000000021, which is close to the interval of 1 second. This suggests that the reporting interval is well-timed.\\n   - **Case 3:** The report age is 1.0, which matches the interval. This also indicates well-timed reporting.\\n\\n3. **Telemetry and Uplink:**\\n   - **Case 0 and Case 3:** The telemetryBytesPerSecond is 1435.2, and the uplink rate is 315185.84716788086 (Case 10) and 330901.9945059059 (Case 4). The uplink rate is significantly higher than the telemetry rate, suggesting that the current reporting rate is not overwhelming the uplink.\\n\\n4. **Critical and Ordinary Scores:**\\n   - The critical and ordinary scores are close to each other, indicating that the system is performing consistently across different scenarios.\\n\\n### Measured Pair Effects vs. Hypotheses\\n\\n- **Measured Pair Effects:**\\n  - **Case 0 and Case 3:** The measuredDeltaUtility is 0.0, and the deltaCritical and deltaOrdinary are 0.0. This indicates that the intervention (if any) did not change the utility or performance metrics.\\n  - **Case 10 and Case 4:** These\"}}"
+        }
+      ],
+      "max_tokens": 512,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "seed": 91003,
+      "stream": false
+    },
+    "label": "evidence_reflection_2",
+    "callIndex": 2
+  },
+  "reservedTokens": 512,
+  "completionTokens": 512,
+  "content": "### Observable Conditions Supporting Revisions\n\nTo determine whether to revise reporting and dispatch in the network-control program, we should focus on observable conditions that indicate inefficiencies or issues in the current system. Here\u2019s a structured approach to distinguish measured pair effects from hypotheses, while also keeping useful earlier lessons in mind:\n\n#### 1. **Queue Work and Delay:**\n   - **Case 0:** The queue work is 0.0, and the queue delay is 0.0. This suggests that the server is not under load, and the current reporting and dispatch settings might be too frequent. Reducing the reporting interval or the frequency of dispatch could be considered to save resources.\n   - **Case 3:** The queue work is 0.8788382452800001, and the queue delay is 0.010985478066. This indicates some load on the server, and the current settings might be appropriate or slightly over-reporting. Monitoring these metrics over time can help in fine-tuning the settings.\n\n#### 2. **Report Age:**\n   - **Case 0:** The report age is 0.9000000000000021, which is close to the interval of 1 second. This suggests that the reporting interval is well-timed.\n   - **Case 3:** The report age is 1.0, which matches the interval. This also indicates well-timed reporting. However, if the report age consistently matches the interval, it might suggest that the interval is too short, leading to unnecessary frequent reports.\n\n#### 3. **Telemetry and Uplink:**\n   - **Case 0 and Case 3:** The telemetryBytesPerSecond is 1435.2, and the uplink rate is 315185.84716788086 (Case 10) and 330901.9945059059 (Case 4). The uplink rate is significantly higher than the telemetry rate, suggesting that the current reporting rate is not overwhelming the uplink. This indicates that the current settings are not causing congestion on the uplink, but there is room to increase the reporting rate if more detailed data is needed.\n\n#### 4. **Critical and Ordinary Scores:**\n   - The critical and ordinary scores are close to each",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "length",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "### Observable Conditions Supporting Revisions\n\nTo determine whether to revise reporting and dispatch in the network-control program, we should focus on observable conditions that indicate inefficiencies or issues in the current system. Here\u2019s a structured approach to distinguish measured pair effects from hypotheses, while also keeping useful earlier lessons in mind:\n\n#### 1. **Queue Work and Delay:**\n   - **Case 0:** The queue work is 0.0, and the queue delay is 0.0. This suggests that the server is not under load, and the current reporting and dispatch settings might be too frequent. Reducing the reporting interval or the frequency of dispatch could be considered to save resources.\n   - **Case 3:** The queue work is 0.8788382452800001, and the queue delay is 0.010985478066. This indicates some load on the server, and the current settings might be appropriate or slightly over-reporting. Monitoring these metrics over time can help in fine-tuning the settings.\n\n#### 2. **Report Age:**\n   - **Case 0:** The report age is 0.9000000000000021, which is close to the interval of 1 second. This suggests that the reporting interval is well-timed.\n   - **Case 3:** The report age is 1.0, which matches the interval. This also indicates well-timed reporting. However, if the report age consistently matches the interval, it might suggest that the interval is too short, leading to unnecessary frequent reports.\n\n#### 3. **Telemetry and Uplink:**\n   - **Case 0 and Case 3:** The telemetryBytesPerSecond is 1435.2, and the uplink rate is 315185.84716788086 (Case 10) and 330901.9945059059 (Case 4). The uplink rate is significantly higher than the telemetry rate, suggesting that the current reporting rate is not overwhelming the uplink. This indicates that the current settings are not causing congestion on the uplink, but there is room to increase the reporting rate if more detailed data is needed.\n\n#### 4. **Critical and Ordinary Scores:**\n   - The critical and ordinary scores are close to each"
+        }
+      }
+    ],
+    "created": 1795981631,
+    "model": "tps-qwen72b",
+    "system_fingerprint": "b0-8642541b255bfb5dc39cd351a178be09013a55d6",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 3895,
+      "total_tokens": 4407,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    },
+    "id": "chatcmpl-OjHSvAmHQVMaMbQEJ7pTR6uKtnMClZOR",
+    "timings": {
+      "cache_n": 31,
+      "prompt_n": 3864,
+      "prompt_ms": 296379.684,
+      "prompt_per_token_ms": 76.70281677018633,
+      "prompt_per_second": 13.037330858345879,
+      "predicted_n": 512,
+      "predicted_ms": 253469.596,
+      "predicted_per_token_ms": 496.0266066536203,
+      "predicted_per_second": 2.0160208879648036
+    }
+  },
+  "wallSeconds": 550.3326128385961,
+  "slurmJobId": "3128089"
+}

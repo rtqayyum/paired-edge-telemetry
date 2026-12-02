@@ -1,0 +1,141 @@
+{
+  "status": "COMPLETE",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen2.5-72B-Instruct-GGUF",
+      "revision": "7ca3bc388f97b264c4283bc9bf1055e2abc38441",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf",
+          "size": 3986869120,
+          "sha256": "3531a90691b5f4edb4bdf488246d72ce0b5d40cacfab1489718a662cec386e43"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00002-of-00012.gguf",
+          "size": 3877864544,
+          "sha256": "a4cfb079461591e2c23ef73953aeba4b2520a9b93afaa841f31adf4e480647ab"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00003-of-00012.gguf",
+          "size": 3963622720,
+          "sha256": "c67c3641d018b7ca646e7c37b50152687d4b52ce6ab6bf170b006a756b52778d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00004-of-00012.gguf",
+          "size": 3941463040,
+          "sha256": "92f5149d685ad5c5ab0fc30f5e0725d95a746d9a8e54d8397707b97dc435cd76"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00005-of-00012.gguf",
+          "size": 3963688384,
+          "sha256": "f5abb6ecd7f3ec4438a4e89ae704acd43405182a0477776d5e8aa35a71a5ecdc"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00006-of-00012.gguf",
+          "size": 3941463040,
+          "sha256": "ead67a4ac2648b0f7b71fea755f910ed208f3f8b881b55c208fc3fdca67359ee"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00007-of-00012.gguf",
+          "size": 3826849152,
+          "sha256": "f7b168a5fdf78695736a6441dc846b19251339750ea78bf993057b7bf499671d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00008-of-00012.gguf",
+          "size": 3983901792,
+          "sha256": "4ab253ada85c14097597546ac13cfb1426cb175d1d8da520b7a2904d0c323e32"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00009-of-00012.gguf",
+          "size": 3921183968,
+          "sha256": "51661b80af773b488e807a03fc7ea31bb64630c50e3ee77fbb5e37bdd9ff9979"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00010-of-00012.gguf",
+          "size": 3995005888,
+          "sha256": "fcc180433606a81e2137ba1f088defe3ad51ec9353f5d129a7209614597e16f9"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00011-of-00012.gguf",
+          "size": 3586683584,
+          "sha256": "57b9437649f12062bdbed6c623c3f6adc6924a3d2f4e7aabdd3ab32883f5485d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00012-of-00012.gguf",
+          "size": 1021870240,
+          "sha256": "60ae16428f9edb62b60e6c8657ba9344c6fae6ef44c497845dc6a6fd002e4d5b"
+        }
+      ],
+      "verified": true,
+      "firstShard": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf"
+    },
+    "runtime": {
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "revision": "8642541b255bfb5dc39cd351a178be09013a55d6",
+      "backend": "CPU",
+      "binarySha256": "16b08f91ec4044c935744c9d75ce210d710697f554a7b134ab3695a886353c0e"
+    },
+    "options": {
+      "model": "tps-qwen72b",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You design compact network-control programs. Follow the supplied observation and bounded-program contract exactly. Never invent simulator outcomes."
+        },
+        {
+          "role": "user",
+          "content": "{\"instruction\": \"Explain which observable conditions support revising reporting and dispatch. Distinguish measured pair effects from hypotheses. Keep useful earlier lessons.\", \"evidence\": {\"feedback\": {\"elites\": [{\"program\": {\"version\": 1, \"report\": {\"send\": [\"if\", [\"or\", [\"gt\", [\"var\", \"queue_delay\"], 0.1], [\"gt\", [\"var\", \"report_age\"], 1.5]], true, false], \"intervalMs\": [\"if\", [\"gt\", [\"var\", \"queue_work\"], 5], 50, 100], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"if\", [\"gt\", [\"var\", \"queue_trend\"], 0], [\"min\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]]], 1000000.0], 1]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6319270203701384, \"critical\": 0.623368544755319, \"ordinary\": 0.6661609228294159, \"telemetryBytesPerSecond\": 801.32}, {\"program\": {\"version\": 1, \"report\": {\"send\": [\"if\", [\"or\", [\"gt\", [\"var\", \"queue_delay\"], 0.1], [\"gt\", [\"var\", \"report_age\"], 1.5]], true, false], \"intervalMs\": [\"if\", [\"gt\", [\"var\", \"queue_work\"], 5], 50, 100], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], 1000000.0], 1]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6319270203701384, \"critical\": 0.623368544755319, \"ordinary\": 0.6661609228294159, \"telemetryBytesPerSecond\": 801.32}, {\"program\": {\"version\": 1, \"report\": {\"send\": [\"if\", [\"gt\", [\"var\", \"queue_delay\"], 0.1], true, [\"if\", [\"gt\", [\"var\", \"report_age\"], 1.5], true, false]], \"intervalMs\": [\"if\", [\"gt\", [\"var\", \"queue_work\"], 5], 50, 100], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], 1000000.0], 1]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6319270203701384, \"critical\": 0.623368544755319, \"ordinary\": 0.6661609228294159, \"telemetryBytesPerSecond\": 801.32}], \"pairedEvidence\": [{\"caseIndex\": 1, \"server\": 2, \"decision\": 292, \"time\": 36.0, \"observableServerState\": {\"arrival_rate\": 35.655690235421154, \"available\": 1, \"head_wait\": 0.44778581559999997, \"idle_resource\": 0.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.22954553078849999, \"queue_change\": -0.1499999999975, \"queue_delay\": 0.07954553079099999, \"queue_work\": 6.36364246328, \"report_age\": 0.14999999999999858, \"service_rate\": 80.0, \"storage\": 301200.0, \"time\": 36.0, \"tokens\": 47.52799999999979}, \"preInterventionPrefixSha256\": \"445703f3558582b1e6a23113767abb1c0960ecf9444899776a43c57bca56a1dc\", \"deltaCritical\": 0.0, \"deltaOrdinary\": 0.0, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.0, \"refreshDirectory\": \"results/episodes/63842d908ef576fc4215873fa7550201f33de8e220974cd54ae6e0d1fbfb6918\", \"holdDirectory\": \"results/episodes/fb8ad0a99e017c292876fc5865000c79c530971ea39aaea3a245870126a7880d\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}, {\"caseIndex\": 0, \"server\": 3, \"decision\": 353, \"time\": 40.05, \"observableServerState\": {\"arrival_rate\": 41.240748316833674, \"available\": 1, \"head_wait\": 0.0452018156, \"idle_resource\": 0.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.053612999601, \"queue_change\": 0.08149963197600002, \"queue_delay\": 0.13511263157700001, \"queue_work\": 10.809010526160002, \"report_age\": 1.5, \"service_rate\": 80.0, \"storage\": 298800.0, \"time\": 40.05, \"tokens\": 139.88199999999983}, \"preInterventionPrefixSha256\": \"2bd4a77dcd36f5b9a2b512dc397a1a8c44634b675b07c4c113af73c56a2062c3\", \"deltaCritical\": 0.006844106463878341, \"deltaOrdinary\": 0.001429154757043638, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.005761116122511401, \"refreshDirectory\": \"results/episodes/270a0a63e9926eda5835b488bf06b85e08e1ec0d5847803334cdee3da2896af4\", \"holdDirectory\": \"results/episodes/4652d6d021f9fe997aef237649b08e021fa43653bf860276d93d9edf922e75b6\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}, {\"caseIndex\": 8, \"server\": 1, \"decision\": 363, \"time\": 44.0, \"observableServerState\": {\"arrival_rate\": 36.59856589245931, \"available\": 1, \"head_wait\": 0.0095938156, \"idle_resource\": 0.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.1165712539255, \"queue_change\": -0.070152299388, \"queue_delay\": 0.0464189545375, \"queue_work\": 3.713516363, \"report_age\": 0.6000000000000014, \"service_rate\": 80.0, \"storage\": 303600.0, \"time\": 44.0, \"tokens\": 208.0}, \"preInterventionPrefixSha256\": \"ae9e27463561096076328fe6514daf3431226eaa13badb52b39f69971d22c5bb\", \"deltaCritical\": -0.0037467216185838037, \"deltaOrdinary\": -0.00040916530278223284, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": -0.0030792103554234894, \"refreshDirectory\": \"results/episodes/d593883f35f0be85c56182e14ce9f1422d04b0d58673e3c2a0b9851e57e4b151\", \"holdDirectory\": \"results/episodes/caa3e17095675e18158a911ccecc3fc9ba3edbeeeb367598eb6d21108da2958c\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}, {\"caseIndex\": 6, \"server\": 2, \"decision\": 388, \"time\": 48.05, \"observableServerState\": {\"arrival_rate\": 30.92335306158657, \"available\": 1, \"head_wait\": 0.030167737474999998, \"idle_resource\": 0.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.0, \"queue_change\": 0.0433801429125, \"queue_delay\": 0.0433801429125, \"queue_work\": 3.470411433, \"report_age\": 0.29999999999999716, \"service_rate\": 80.0, \"storage\": 303600.0, \"time\": 48.05, \"tokens\": 67.88199999999972}, \"preInterventionPrefixSha256\": \"5a87de417bfacdc443b804b382ee345efdb7df46a9f95dd65e28e597cfe8c1e9\", \"deltaCritical\": 0.0, \"deltaOrdinary\": 0.0, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.0, \"refreshDirectory\": \"results/episodes/dc1aa8915f06ce42000740deb08718c9940937cfb52c53a7ff273dea059499d8\", \"holdDirectory\": \"results/episodes/3cf472f6bd02fee6ccc96ccced243fd8472860f313da54d14a800700276b4478\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}], \"unpairedFailures\": [{\"caseIndex\": 10, \"outcome\": \"rejected\", \"critical\": false, \"observedBeforeDecision\": {\"observation\": {\"ack_failure_rate\": 0.0, \"critical\": 0, \"known_reports\": 3, \"last_response_delay\": 0.05172682449799737, \"local_head_wait\": 0.000525, \"local_idle_resource\": 0.0, \"local_queue_delay\": 0.0343957374735, \"local_storage\": 304800.0, \"max_remote_age\": 0.3339791844000004, \"min_remote_queue_delay\": 0.0, \"remaining_access_time\": 600.0, \"slack\": 1.9723495446, \"telemetry_budget\": 960.0, \"time\": 29.1839791844, \"uplink_rate\": 318533.58837435016, \"uplink_trend\": 7164.450004439277, \"work\": 1.076841597}, \"cachedServers\": [{\"age\": 0.0, \"available\": true, \"estimated_path_delay\": 0.015, \"known\": 1, \"local\": 1, \"queue_trend\": 0, \"reported_queue_delay\": 0.0343957374735, \"reported_queue_work\": 2.75165899788, \"server_id\": 0, \"server_rate\": 80.0}, {\"age\": 0.18397918439999827, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.5234459042549133, \"reported_queue_work\": 41.875675201416016, \"server_id\": 1, \"server_rate\": 80.0}, {\"age\": 0.3339791844000004, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.2773624360561371, \"reported_queue_work\": 22.188995361328125, \"server_id\": 2, \"server_rate\": 80.0}, {\"age\": 0.23397918439999899, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.2505771815776825, \"reported_queue_work\": 20.046175003051758, \"server_id\": 3, \"server_rate\": 80.0}]}}, {\"caseIndex\": 4, \"outcome\": \"rejected\", \"critical\": false, \"observedBeforeDecision\": {\"observation\": {\"ack_failure_rate\": 0.0, \"critical\": 0, \"known_reports\": 3, \"last_response_delay\": 0.07353609294899854, \"local_head_wait\": 0.011500999999999999, \"local_idle_resource\": 0.0, \"local_queue_delay\": 0.031004272198999996, \"local_storage\": 304800.0, \"max_remote_age\": 0.2709551843999982, \"min_remote_queue_delay\": 0.0, \"remaining_access_time\": 600.0, \"slack\": 1.9732486366, \"telemetry_budget\": 960.0, \"time\": 30.020955184399998, \"uplink_rate\": 340403.6303980996, \"uplink_trend\": 4614.14595173049, \"work\": 1.756925726}, \"cachedServers\": [{\"age\": 0.0, \"available\": true, \"estimated_path_delay\": 0.015, \"known\": 1, \"local\": 1, \"queue_trend\": 0, \"reported_queue_delay\": 0.031004272198999996, \"reported_queue_work\": 2.4803417759199995, \"server_id\": 0, \"server_rate\": 80.0}, {\"age\": 0.17095518440000035, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.12082690000534058, \"reported_queue_work\": 9.666152000427246, \"server_id\": 1, \"server_rate\": 80.0}, {\"age\": 0.2709551843999982, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.17105121910572052, \"reported_queue_work\": 13.684097290039062, \"server_id\": 2, \"server_rate\": 80.0}, {\"age\": 0.07095518439999893, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.19457410275936127, \"reported_queue_work\": 15.56592845916748, \"server_id\": 3, \"server_rate\": 80.0}]}}], \"invalidOutput\": \"\"}, \"earlierLessons\": \"### Observable Conditions Supporting Revising Reporting and Dispatch\\n\\nTo support revising reporting and dispatch, we must focus on observable conditions that can directly influence the performance and reliability of the system. Here are the key conditions and their distinctions from hypotheses:\\n\\n#### Observable Conditions:\\n\\n1. **Queue Delay and Work**:\\n   - **Observable**: The `queue_delay` and `queue_work` values for each server. For example, in the paired evidence:\\n     - Server 1 has a `queue_delay` of 0.0464189545375 and `queue_work` of 3.713516363 at time 44.0.\\n     - Server 3 has a `queue_delay` of 0.13511263157700001 and `queue_work` of 10.809010526160002 at time 40.05.\\n   - **Impact**: High queue delay or work can indicate that a server is under heavy load, which may require more frequent reporting or different dispatch strategies to manage the load effectively. If the queue delay exceeds a certain threshold (e.g., 0.1), it might trigger more frequent reporting to ensure timely adjustments. For instance, in the paired evidence, server 3 has a `queue_delay` of 0.13511263157700001 at time 40.05, which might trigger more frequent reporting.\\n\\n2. **Report Age**:\\n   - **Observable**: The `report_age` for each server. For example, in the paired evidence:\\n     - Server 1 has a `report_age` of 0.6000000000000014 at time 44.0.\\n     - Server 3 has a `report_age` of 1.5 at time 40.05.\\n   - **Impact**: A high report age can indicate that the server's state is outdated, which may necessitate more frequent reporting to ensure the controller has the most current information. If the report age exceeds a threshold (e.g., 1.5), it might trigger immediate reporting to update the controller. In the paired evidence, server 3 has a `report_age` of 1.5 at time 40.05, which might\"}}"
+        }
+      ],
+      "max_tokens": 512,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "seed": 91036,
+      "stream": false
+    },
+    "label": "evidence_reflection_17",
+    "callIndex": 33
+  },
+  "reservedTokens": 512,
+  "completionTokens": 512,
+  "content": "### Observable Conditions Supporting Revising Reporting and Dispatch\n\nTo support revising reporting and dispatch, we must focus on observable conditions that can directly influence the performance and reliability of the system. Here are the key conditions and their distinctions from hypotheses:\n\n#### Observable Conditions:\n\n1. **Queue Delay and Work**:\n   - **Observable**: The `queue_delay` and `queue_work` values for each server. For example, in the paired evidence:\n     - Server 1 has a `queue_delay` of 0.0464189545375 and `queue_work` of 3.713516363 at time 44.0.\n     - Server 3 has a `queue_delay` of 0.13511263157700001 and `queue_work` of 10.809010526160002 at time 40.05.\n   - **Impact**: High queue delay or work can indicate that a server is under heavy load, which may require more frequent reporting or different dispatch strategies to manage the load effectively. If the queue delay exceeds a certain threshold (e.g., 0.1), it might trigger more frequent reporting to ensure timely adjustments. For instance, in the paired evidence, server 3 has a `queue_delay` of 0.13511263157700001 at time 40.05, which might trigger more frequent reporting.\n\n2. **Report Age**:\n   - **Observable**: The `report_age` for each server. For example, in the paired evidence:\n     - Server 1 has a `report_age` of 0.6000000000000014 at time 44.0.\n     - Server 3 has a `report_age` of 1.5 at time 40.05.\n   - **Impact**: A high report age can indicate that the server's state is outdated, which may necessitate more frequent reporting to ensure the controller has the most current information. If the report age exceeds a threshold (e.g., 1.5), it might trigger immediate reporting to update the controller. In the paired evidence, server 3 has a `report_age` of 1.5 at time 40.05, which might",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "length",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "### Observable Conditions Supporting Revising Reporting and Dispatch\n\nTo support revising reporting and dispatch, we must focus on observable conditions that can directly influence the performance and reliability of the system. Here are the key conditions and their distinctions from hypotheses:\n\n#### Observable Conditions:\n\n1. **Queue Delay and Work**:\n   - **Observable**: The `queue_delay` and `queue_work` values for each server. For example, in the paired evidence:\n     - Server 1 has a `queue_delay` of 0.0464189545375 and `queue_work` of 3.713516363 at time 44.0.\n     - Server 3 has a `queue_delay` of 0.13511263157700001 and `queue_work` of 10.809010526160002 at time 40.05.\n   - **Impact**: High queue delay or work can indicate that a server is under heavy load, which may require more frequent reporting or different dispatch strategies to manage the load effectively. If the queue delay exceeds a certain threshold (e.g., 0.1), it might trigger more frequent reporting to ensure timely adjustments. For instance, in the paired evidence, server 3 has a `queue_delay` of 0.13511263157700001 at time 40.05, which might trigger more frequent reporting.\n\n2. **Report Age**:\n   - **Observable**: The `report_age` for each server. For example, in the paired evidence:\n     - Server 1 has a `report_age` of 0.6000000000000014 at time 44.0.\n     - Server 3 has a `report_age` of 1.5 at time 40.05.\n   - **Impact**: A high report age can indicate that the server's state is outdated, which may necessitate more frequent reporting to ensure the controller has the most current information. If the report age exceeds a threshold (e.g., 1.5), it might trigger immediate reporting to update the controller. In the paired evidence, server 3 has a `report_age` of 1.5 at time 40.05, which might"
+        }
+      }
+    ],
+    "created": 1796159810,
+    "model": "tps-qwen72b",
+    "system_fingerprint": "b0-8642541b255bfb5dc39cd351a178be09013a55d6",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 5651,
+      "total_tokens": 6163,
+      "prompt_tokens_details": {
+        "cached_tokens": 5650
+      }
+    },
+    "id": "chatcmpl-MUpAlidZgGdyBXvMJkDPe9AjywMzmVSg",
+    "timings": {
+      "cache_n": 5650,
+      "prompt_n": 1,
+      "prompt_ms": 573.363,
+      "prompt_per_token_ms": 573.363,
+      "prompt_per_second": 1.7440957996940853,
+      "predicted_n": 512,
+      "predicted_ms": 294985.853,
+      "predicted_per_token_ms": 577.2717279843445,
+      "predicted_per_second": 1.7322864632426966
+    }
+  },
+  "wallSeconds": 296.7679819762707,
+  "slurmJobId": "3130066"
+}

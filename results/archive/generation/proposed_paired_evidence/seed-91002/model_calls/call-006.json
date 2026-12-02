@@ -1,0 +1,141 @@
+{
+  "status": "COMPLETE",
+  "identity": {
+    "model": {
+      "repo": "Qwen/Qwen2.5-72B-Instruct-GGUF",
+      "revision": "7ca3bc388f97b264c4283bc9bf1055e2abc38441",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf",
+          "size": 3986869120,
+          "sha256": "3531a90691b5f4edb4bdf488246d72ce0b5d40cacfab1489718a662cec386e43"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00002-of-00012.gguf",
+          "size": 3877864544,
+          "sha256": "a4cfb079461591e2c23ef73953aeba4b2520a9b93afaa841f31adf4e480647ab"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00003-of-00012.gguf",
+          "size": 3963622720,
+          "sha256": "c67c3641d018b7ca646e7c37b50152687d4b52ce6ab6bf170b006a756b52778d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00004-of-00012.gguf",
+          "size": 3941463040,
+          "sha256": "92f5149d685ad5c5ab0fc30f5e0725d95a746d9a8e54d8397707b97dc435cd76"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00005-of-00012.gguf",
+          "size": 3963688384,
+          "sha256": "f5abb6ecd7f3ec4438a4e89ae704acd43405182a0477776d5e8aa35a71a5ecdc"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00006-of-00012.gguf",
+          "size": 3941463040,
+          "sha256": "ead67a4ac2648b0f7b71fea755f910ed208f3f8b881b55c208fc3fdca67359ee"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00007-of-00012.gguf",
+          "size": 3826849152,
+          "sha256": "f7b168a5fdf78695736a6441dc846b19251339750ea78bf993057b7bf499671d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00008-of-00012.gguf",
+          "size": 3983901792,
+          "sha256": "4ab253ada85c14097597546ac13cfb1426cb175d1d8da520b7a2904d0c323e32"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00009-of-00012.gguf",
+          "size": 3921183968,
+          "sha256": "51661b80af773b488e807a03fc7ea31bb64630c50e3ee77fbb5e37bdd9ff9979"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00010-of-00012.gguf",
+          "size": 3995005888,
+          "sha256": "fcc180433606a81e2137ba1f088defe3ad51ec9353f5d129a7209614597e16f9"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00011-of-00012.gguf",
+          "size": 3586683584,
+          "sha256": "57b9437649f12062bdbed6c623c3f6adc6924a3d2f4e7aabdd3ab32883f5485d"
+        },
+        {
+          "name": "qwen2.5-72b-instruct-q4_k_m-00012-of-00012.gguf",
+          "size": 1021870240,
+          "sha256": "60ae16428f9edb62b60e6c8657ba9344c6fae6ef44c497845dc6a6fd002e4d5b"
+        }
+      ],
+      "verified": true,
+      "firstShard": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf"
+    },
+    "runtime": {
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "revision": "8642541b255bfb5dc39cd351a178be09013a55d6",
+      "backend": "CPU",
+      "binarySha256": "16b08f91ec4044c935744c9d75ce210d710697f554a7b134ab3695a886353c0e"
+    },
+    "options": {
+      "model": "tps-qwen72b",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You design compact network-control programs. Follow the supplied observation and bounded-program contract exactly. Never invent simulator outcomes."
+        },
+        {
+          "role": "user",
+          "content": "{\"instruction\": \"Explain which observable conditions support revising reporting and dispatch. Distinguish measured pair effects from hypotheses. Keep useful earlier lessons.\", \"evidence\": {\"feedback\": {\"elites\": [{\"program\": {\"version\": 1, \"report\": {\"send\": true, \"intervalMs\": 100, \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], 1000000.0], [\"mul\", [\"var\", \"queue_trend\"], 1000000.0]]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6245219737154963, \"critical\": 0.6143629995449553, \"ordinary\": 0.6651578703976601, \"telemetryBytesPerSecond\": 1435.2}, {\"program\": {\"version\": 1, \"report\": {\"send\": true, \"intervalMs\": 100, \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"max\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], 1000000.0], 1]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.6222159784280533, \"critical\": 0.6121629843186035, \"ordinary\": 0.6624279548658523, \"telemetryBytesPerSecond\": 1435.2}, {\"program\": {\"version\": 1, \"report\": {\"send\": true, \"intervalMs\": 100, \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}, \"dispatch\": {\"admit\": true, \"score\": [\"add\", [\"var\", \"estimated_path_delay\"], [\"add\", [\"div\", [\"var\", \"work\"], [\"var\", \"server_rate\"]], [\"if\", [\"gt\", [\"var\", \"known\"], 0], [\"if\", [\"gt\", [\"var\", \"available\"], 0], [\"min\", 0, [\"sub\", [\"var\", \"reported_queue_delay\"], [\"var\", \"age\"]]], 1000000.0], [\"mul\", [\"var\", \"queue_trend\"], 1000000.0]]]], \"memory\": [[\"m\", 0], [\"m\", 1], [\"m\", 2], [\"m\", 3], [\"m\", 4], [\"m\", 5], [\"m\", 6], [\"m\", 7]]}}, \"score\": 0.562709918741787, \"critical\": 0.528949594169435, \"ordinary\": 0.6977512170311949, \"telemetryBytesPerSecond\": 1435.2}], \"pairedEvidence\": [{\"caseIndex\": 3, \"server\": 1, \"decision\": 101, \"time\": 20.0, \"observableServerState\": {\"arrival_rate\": 43.071555964469326, \"available\": 1, \"head_wait\": 0.0345938156, \"idle_resource\": 0.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.009879449038, \"queue_change\": 0.017733994662, \"queue_delay\": 0.0276134437, \"queue_work\": 2.209075496, \"report_age\": 0.9000000000000021, \"service_rate\": 80.0, \"storage\": 304800.0, \"time\": 20.0, \"tokens\": 72.0}, \"preInterventionPrefixSha256\": \"ff01abb4fa9eaab6cde563cdae0b458c9bc9aedc2e8c13fdb63fce835131b5c9\", \"deltaCritical\": 0.0, \"deltaOrdinary\": 0.0, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.0, \"refreshDirectory\": \"results/episodes/42dbcd77346432b45aef161e474cb99e636826cb88e465eff608ad5d5d791645\", \"holdDirectory\": \"results/episodes/a2dd257406bcfde3d70afa52e8c02d33c36d22b2fceb8e58de79ad9539051800\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}, {\"caseIndex\": 9, \"server\": 2, \"decision\": 141, \"time\": 24.0, \"observableServerState\": {\"arrival_rate\": 51.374096322915086, \"available\": 1, \"head_wait\": 0.0, \"idle_resource\": 80.0, \"last_outcome\": 1.0, \"last_report_queue\": 0.035118672813999996, \"queue_change\": -0.035118672813999996, \"queue_delay\": 0.0, \"queue_work\": 0.0, \"report_age\": 1.0, \"service_rate\": 80.0, \"storage\": 307200.0, \"time\": 24.0, \"tokens\": 80.0}, \"preInterventionPrefixSha256\": \"3c67d7f7004f6855114b0a84ecc1deaba4c95243c372b83db495f3c242246182\", \"deltaCritical\": 0.0, \"deltaOrdinary\": 0.0, \"deltaTelemetryIpBytes\": 0.0, \"measuredDeltaUtility\": 0.0, \"refreshDirectory\": \"results/episodes/cf6740900641c293dd18ba774270f074df27adaf8f46afce24dd1270fa91becd\", \"holdDirectory\": \"results/episodes/4495f89b63a93db94f00ee339978a2a8b9bd0cf9b5514329c7f5a4ea6ec2b5a7\", \"rule\": \"Full measured continuations; control cost and delay are included. No benefit is assumed.\"}], \"unpairedFailures\": [{\"caseIndex\": 5, \"outcome\": \"rejected\", \"critical\": false, \"observedBeforeDecision\": {\"observation\": {\"ack_failure_rate\": 0.0, \"critical\": 0, \"known_reports\": 3, \"last_response_delay\": 0.2473660317170001, \"local_head_wait\": 0.145525, \"local_idle_resource\": 0.0, \"local_queue_delay\": 0.1089433556265, \"local_storage\": 300000.0, \"max_remote_age\": 0.06797918439999862, \"min_remote_queue_delay\": 0.07836456834181504, \"remaining_access_time\": 169.5670517466492, \"slack\": 1.9726813375999999, \"telemetry_budget\": 3840.0, \"time\": 29.8679791844, \"uplink_rate\": 345583.891346715, \"uplink_trend\": 1456.059040258464, \"work\": 1.506771568}, \"cachedServers\": [{\"age\": 0.0, \"available\": true, \"estimated_path_delay\": 0.015, \"known\": 1, \"local\": 1, \"queue_trend\": 0, \"reported_queue_delay\": 0.1089433556265, \"reported_queue_work\": 8.71546845012, \"server_id\": 0, \"server_rate\": 80.0}, {\"age\": 0.06797918439999862, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.14634375274181366, \"reported_queue_work\": 11.707499504089355, \"server_id\": 1, \"server_rate\": 80.0}, {\"age\": 0.06797918439999862, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.2373170107603073, \"reported_queue_work\": 18.985361099243164, \"server_id\": 2, \"server_rate\": 80.0}, {\"age\": 0.06797918439999862, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.4899914264678955, \"reported_queue_work\": 39.19931411743164, \"server_id\": 3, \"server_rate\": 80.0}]}}, {\"caseIndex\": 4, \"outcome\": \"rejected\", \"critical\": false, \"observedBeforeDecision\": {\"observation\": {\"ack_failure_rate\": 0.0, \"critical\": 0, \"known_reports\": 3, \"last_response_delay\": 0.24341703939999704, \"local_head_wait\": 0.011309, \"local_idle_resource\": 0.0, \"local_queue_delay\": 0.025910469215499998, \"local_storage\": 304800.0, \"max_remote_age\": 0.27776318440000125, \"min_remote_queue_delay\": 0.0, \"remaining_access_time\": 120.27519664445336, \"slack\": 1.9687455366, \"telemetry_budget\": 960.0, \"time\": 29.4777631844, \"uplink_rate\": 338225.87465016276, \"uplink_trend\": -7767.4363478789455, \"work\": 1.997147869}, \"cachedServers\": [{\"age\": 0.0, \"available\": true, \"estimated_path_delay\": 0.015, \"known\": 1, \"local\": 1, \"queue_trend\": 0, \"reported_queue_delay\": 0.025910469215499998, \"reported_queue_work\": 2.07283753724, \"server_id\": 0, \"server_rate\": 80.0}, {\"age\": 0.27776318440000125, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.09368733316659927, \"reported_queue_work\": 7.494986534118652, \"server_id\": 1, \"server_rate\": 80.0}, {\"age\": 0.27776318440000125, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.5326741933822632, \"reported_queue_work\": 42.61393737792969, \"server_id\": 2, \"server_rate\": 80.0}, {\"age\": 0.27776318440000125, \"available\": true, \"estimated_path_delay\": 0.04, \"known\": 1, \"local\": 0, \"queue_trend\": 0, \"reported_queue_delay\": 0.27854835987091064, \"reported_queue_work\": 22.28386878967285, \"server_id\": 3, \"server_rate\": 80.0}]}}], \"invalidOutput\": \"\"}, \"earlierLessons\": \"### Observable Conditions for Revising Reporting and Dispatch\\n\\n#### Measured Pair Effects\\n\\n1. **Server 1 (Case Index 3):**\\n   - **Decision Time:** 20.0 seconds\\n   - **Decision:** 101\\n   - **Observable Server State:**\\n     - **Arrival Rate:** 43.071555964469326\\n     - **Available:** 1\\n     - **Head Wait:** 0.0345938156\\n     - **Queue Delay:** 0.0276134437\\n     - **Queue Work:** 2.209075496\\n     - **Report Age:** 0.9000000000000021\\n     - **Service Rate:** 80.0\\n   - **Measured Delta Utility:** 0.0\\n   - **Rule:** Full measured continuations; control cost and delay are included. No benefit is assumed.\\n\\n2. **Server 2 (Case Index 9):**\\n   - **Decision Time:** 24.0 seconds\\n   - **Decision:** 141\\n   - **Observable Server State:**\\n     - **Arrival Rate:** 51.374096322915086\\n     - **Available:** 1\\n     - **Head Wait:** 0.0\\n     - **Queue Delay:** 0.0\\n     - **Queue Work:** 0.0\\n     - **Report Age:** 1.0\\n     - **Service Rate:** 80.0\\n   - **Measured Delta Utility:** 0.0\\n   - **Rule:** Full measured continuations; control cost and delay are included. No benefit is assumed.\\n\\n#### Hypotheses\\n\\n- **Hypothesis 1:** The decision to admit a request (decision 101) on Server 1 does not significantly change the utility, as the queue delay and work are relatively low, and the report age is within an acceptable range.\\n- **Hypothesis 2:** The decision to admit a request (decision 141) on Server 2 also does not change the utility, as the server is idle and the queue is empty.\\n\\n#### Useful Earlier Lessons\\n\\n- **Lesson 1:** The decision to admit a\"}}"
+        }
+      ],
+      "max_tokens": 512,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "seed": 91008,
+      "stream": false
+    },
+    "label": "evidence_reflection_4",
+    "callIndex": 6
+  },
+  "reservedTokens": 512,
+  "completionTokens": 512,
+  "content": "### Observable Conditions for Revising Reporting and Dispatch\n\n#### Measured Pair Effects\n\n1. **Server 1 (Case Index 3):**\n   - **Decision Time:** 20.0 seconds\n   - **Decision:** 101\n   - **Observable Server State:**\n     - **Arrival Rate:** 43.071555964469326\n     - **Available:** 1\n     - **Head Wait:** 0.0345938156\n     - **Queue Delay:** 0.0276134437\n     - **Queue Work:** 2.209075496\n     - **Report Age:** 0.9000000000000021\n     - **Service Rate:** 80.0\n   - **Measured Delta Utility:** 0.0\n   - **Rule:** Full measured continuations; control cost and delay are included. No benefit is assumed.\n\n2. **Server 2 (Case Index 9):**\n   - **Decision Time:** 24.0 seconds\n   - **Decision:** 141\n   - **Observable Server State:**\n     - **Arrival Rate:** 51.374096322915086\n     - **Available:** 1\n     - **Head Wait:** 0.0\n     - **Queue Delay:** 0.0\n     - **Queue Work:** 0.0\n     - **Report Age:** 1.0\n     - **Service Rate:** 80.0\n   - **Measured Delta Utility:** 0.0\n   - **Rule:** Full measured continuations; control cost and delay are included. No benefit is assumed.\n\n#### Hypotheses\n\n- **Hypothesis 1:** The decision to admit a request (decision 101) on Server 1 does not significantly change the utility, as the queue delay and work are relatively low, and the report age is within an acceptable range.\n- **Hypothesis 2:** The decision to admit a request (decision 141) on Server 2 also does not change the utility, as the server is idle and the queue is empty.\n\n#### Useful Earlier Lessons\n\n- **Lesson 1:** The decision to admit a",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "length",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "### Observable Conditions for Revising Reporting and Dispatch\n\n#### Measured Pair Effects\n\n1. **Server 1 (Case Index 3):**\n   - **Decision Time:** 20.0 seconds\n   - **Decision:** 101\n   - **Observable Server State:**\n     - **Arrival Rate:** 43.071555964469326\n     - **Available:** 1\n     - **Head Wait:** 0.0345938156\n     - **Queue Delay:** 0.0276134437\n     - **Queue Work:** 2.209075496\n     - **Report Age:** 0.9000000000000021\n     - **Service Rate:** 80.0\n   - **Measured Delta Utility:** 0.0\n   - **Rule:** Full measured continuations; control cost and delay are included. No benefit is assumed.\n\n2. **Server 2 (Case Index 9):**\n   - **Decision Time:** 24.0 seconds\n   - **Decision:** 141\n   - **Observable Server State:**\n     - **Arrival Rate:** 51.374096322915086\n     - **Available:** 1\n     - **Head Wait:** 0.0\n     - **Queue Delay:** 0.0\n     - **Queue Work:** 0.0\n     - **Report Age:** 1.0\n     - **Service Rate:** 80.0\n   - **Measured Delta Utility:** 0.0\n   - **Rule:** Full measured continuations; control cost and delay are included. No benefit is assumed.\n\n#### Hypotheses\n\n- **Hypothesis 1:** The decision to admit a request (decision 101) on Server 1 does not significantly change the utility, as the queue delay and work are relatively low, and the report age is within an acceptable range.\n- **Hypothesis 2:** The decision to admit a request (decision 141) on Server 2 also does not change the utility, as the server is idle and the queue is empty.\n\n#### Useful Earlier Lessons\n\n- **Lesson 1:** The decision to admit a"
+        }
+      }
+    ],
+    "created": 1795985239,
+    "model": "tps-qwen72b",
+    "system_fingerprint": "b0-8642541b255bfb5dc39cd351a178be09013a55d6",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 4257,
+      "total_tokens": 4769,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    },
+    "id": "chatcmpl-H2SfZqvyAatfIXc90GjZDlSduQnJawS8",
+    "timings": {
+      "cache_n": 31,
+      "prompt_n": 4226,
+      "prompt_ms": 354430.236,
+      "prompt_per_token_ms": 83.86896261239943,
+      "prompt_per_second": 11.923361978632096,
+      "predicted_n": 512,
+      "predicted_ms": 271711.83,
+      "predicted_per_token_ms": 531.7256947162427,
+      "predicted_per_second": 1.8806689425337129
+    }
+  },
+  "wallSeconds": 626.6730691678822,
+  "slurmJobId": "3128090"
+}

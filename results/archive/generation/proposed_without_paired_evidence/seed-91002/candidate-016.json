@@ -1,0 +1,354 @@
+{
+  "valid": true,
+  "document": {
+    "version": 1,
+    "report": {
+      "send": [
+        "lt",
+        [
+          "var",
+          "last_outcome"
+        ],
+        [
+          "if",
+          [
+            "gt",
+            [
+              "var",
+              "tokens"
+            ],
+            0
+          ],
+          [
+            "max",
+            0,
+            [
+              "sub",
+              1000000,
+              [
+                "div",
+                104,
+                [
+                  "var",
+                  "tokens"
+                ]
+              ]
+            ]
+          ],
+          1000000
+        ]
+      ],
+      "intervalMs": [
+        "if",
+        [
+          "lt",
+          [
+            "var",
+            "last_outcome"
+          ],
+          0.5
+        ],
+        [
+          "if",
+          [
+            "lt",
+            [
+              "var",
+              "last_outcome"
+            ],
+            0.3
+          ],
+          30,
+          [
+            "if",
+            [
+              "gt",
+              [
+                "var",
+                "tokens"
+              ],
+              0
+            ],
+            40,
+            100
+          ]
+        ],
+        100
+      ],
+      "memory": [
+        [
+          "if",
+          [
+            "lt",
+            [
+              "var",
+              "last_outcome"
+            ],
+            0.5
+          ],
+          [
+            "var",
+            "last_outcome"
+          ],
+          [
+            "m",
+            0
+          ]
+        ],
+        [
+          "m",
+          1
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "m",
+          4
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "m",
+          6
+        ],
+        [
+          "m",
+          7
+        ]
+      ]
+    },
+    "dispatch": {
+      "admit": true,
+      "score": [
+        "add",
+        [
+          "var",
+          "estimated_path_delay"
+        ],
+        [
+          "add",
+          [
+            "div",
+            [
+              "var",
+              "work"
+            ],
+            [
+              "var",
+              "server_rate"
+            ]
+          ],
+          [
+            "if",
+            [
+              "gt",
+              [
+                "var",
+                "known"
+              ],
+              0
+            ],
+            [
+              "if",
+              [
+                "gt",
+                [
+                  "var",
+                  "available"
+                ],
+                0
+              ],
+              [
+                "max",
+                0,
+                [
+                  "sub",
+                  [
+                    "var",
+                    "reported_queue_delay"
+                  ],
+                  [
+                    "var",
+                    "age"
+                  ]
+                ]
+              ],
+              1000000.0
+            ],
+            [
+              "mul",
+              [
+                "var",
+                "slack"
+              ],
+              0.1
+            ]
+          ]
+        ]
+      ],
+      "memory": [
+        [
+          "m",
+          0
+        ],
+        [
+          "m",
+          1
+        ],
+        [
+          "m",
+          2
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "m",
+          4
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "m",
+          6
+        ],
+        [
+          "m",
+          7
+        ]
+      ]
+    }
+  },
+  "origin": {
+    "methodId": "proposed_without_paired_evidence",
+    "kind": "generated",
+    "callReceiptSha256": "8e21372b3392cca2f359edbec3028c57fd22e1f032476d9f55ab3f9ff431c3af",
+    "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-033.json",
+    "operator": "policy_revision_16",
+    "generationRole": "report",
+    "attempts": [
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-033.json",
+        "sha256": "8e21372b3392cca2f359edbec3028c57fd22e1f032476d9f55ab3f9ff431c3af",
+        "callIndex": 33,
+        "completionTokens": 287
+      }
+    ]
+  },
+  "policySha256": "8ae78a9e70c590d50d95d22ff01922f12c7715471b1a9ac3056d52507eed8c0a",
+  "slot": 16,
+  "thought": "Adjusted the reporting interval to be more frequent (40ms) when tokens are available and the last outcome was poor, to capture delays more often and improve decision-making. This leverages the observed high uplink rate and trend to take advantage of available bandwidth.",
+  "score": 0.62782707638252,
+  "critical": 0.6194557413937464,
+  "ordinary": 0.6613124163376146,
+  "telemetry": 1505.92,
+  "rows": [
+    {
+      "caseIndex": 0,
+      "environmentId": 0,
+      "critical": 0.9494296577946768,
+      "ordinary": 0.9667211106574112,
+      "telemetry": 237.12,
+      "directory": "results/episodes/1d29737361c5495ae9dfdeb92524b5f02794de64d46399b98511dc6209c01f3d"
+    },
+    {
+      "caseIndex": 1,
+      "environmentId": 0,
+      "critical": 0.970722433460076,
+      "ordinary": 0.9665169456921192,
+      "telemetry": 954.72,
+      "directory": "results/episodes/4d0d98cc87585b8bf01c289cdb5f8170882e01aaf07da69428939a32a962ff3f"
+    },
+    {
+      "caseIndex": 2,
+      "environmentId": 0,
+      "critical": 0.9703422053231939,
+      "ordinary": 0.9618211514904043,
+      "telemetry": 3120.0,
+      "directory": "results/episodes/1397de7904aa7e9d9976739bbbadfd7091ad232665f54a97e654ff1fcf3a1497"
+    },
+    {
+      "caseIndex": 3,
+      "environmentId": 0,
+      "critical": 0.29945921586300134,
+      "ordinary": 0.4121226583939864,
+      "telemetry": 237.12,
+      "directory": "results/episodes/1ccca918ddb4ed55645f4f5c247dc4b95ca6bb72c67c31704219de712c9e1fcc"
+    },
+    {
+      "caseIndex": 4,
+      "environmentId": 0,
+      "critical": 0.27917981072555204,
+      "ordinary": 0.3186970528576542,
+      "telemetry": 954.72,
+      "directory": "results/episodes/dc8c60af530b5befdbc08fd60f61f0969aef610a48c80f0ee488d18ebafe3b67"
+    },
+    {
+      "caseIndex": 5,
+      "environmentId": 0,
+      "critical": 0.27625056331680936,
+      "ordinary": 0.3127311776637633,
+      "telemetry": 3517.28,
+      "directory": "results/episodes/f7a60a601662614342679d683e1a3630da77288c0156c5fc4868ab80abbe939c"
+    },
+    {
+      "caseIndex": 6,
+      "environmentId": 0,
+      "critical": 0.9370550768077932,
+      "ordinary": 0.9617430441898527,
+      "telemetry": 237.12,
+      "directory": "results/episodes/a63bed7ba4b84dde730a8a0270c62218b72291451fac286346f13a1fdd51728b"
+    },
+    {
+      "caseIndex": 7,
+      "environmentId": 0,
+      "critical": 0.9370550768077932,
+      "ordinary": 0.9609247135842881,
+      "telemetry": 954.72,
+      "directory": "results/episodes/970e7ec00b1faf242afcf19735bcc1e5cf572fa1056903aa24ed2597ddf41374"
+    },
+    {
+      "caseIndex": 8,
+      "environmentId": 0,
+      "critical": 0.9535406519295616,
+      "ordinary": 0.9572422258592471,
+      "telemetry": 3153.28,
+      "directory": "results/episodes/826291c7ec100b5447e3a6f606934f2d0a30bf540773e48876d5671546875588"
+    },
+    {
+      "caseIndex": 9,
+      "environmentId": 0,
+      "critical": 0.3143553389455029,
+      "ordinary": 0.43662650602409636,
+      "telemetry": 237.12,
+      "directory": "results/episodes/161bf659fdcd9c639b1a85fa61c610aaad267d90a8608995299e4781bae8f11a"
+    },
+    {
+      "caseIndex": 10,
+      "environmentId": 0,
+      "critical": 0.270048737261852,
+      "ordinary": 0.3397590361445783,
+      "telemetry": 954.72,
+      "directory": "results/episodes/7a65464abd97c534b447071a628fdbc8833c31209bcb1c83f915da0b38271d56"
+    },
+    {
+      "caseIndex": 11,
+      "environmentId": 0,
+      "critical": 0.2760301284891449,
+      "ordinary": 0.3408433734939759,
+      "telemetry": 3513.12,
+      "directory": "results/episodes/adc8ede504a3e0fd5fc125387043736d08a1eea17d46e370ae766083698c9b1e"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "valid": false,
+  "error": "Invalid program schema",
+  "slot": 1,
+  "thought": "Request rejected by fixed context window; reserved tokens and candidate panel charged.",
+  "document": {},
+  "origin": {
+    "methodId": "proposed_without_paired_evidence",
+    "kind": "generated",
+    "callReceiptSha256": "e51b5fe54a0ee21d10ee81b7e55229e36dfb5b5eb1ba637f2c88e5d0278d0a6a",
+    "callReceipt": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-002.json",
+    "operator": "policy_revision_1",
+    "generationRole": "dispatch",
+    "attempts": [
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-001.json",
+        "sha256": "e83118b18b29137efc5250dd12d361c0bfd302d5bdc4e7d278e7ceebfabc52f7",
+        "callIndex": 1,
+        "completionTokens": 2048
+      },
+      {
+        "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-002.json",
+        "sha256": "e51b5fe54a0ee21d10ee81b7e55229e36dfb5b5eb1ba637f2c88e5d0278d0a6a",
+        "callIndex": 2,
+        "completionTokens": 0
+      }
+    ]
+  }
+}

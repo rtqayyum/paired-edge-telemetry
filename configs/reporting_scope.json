@@ -1,0 +1,14 @@
+{
+  "reportedMethods": [
+    "proposed_paired_evidence",
+    "cosmo2026",
+    "coupleevo2026",
+    "power4_control",
+    "proposed_without_paired_evidence"
+  ],
+  "reportedEpisodes": 1560,
+  "originalEpisodes": 1920,
+  "originalPrimaryComparisonFamilySize": 4,
+  "reportingDecision": "Reporting scope narrowed after the completed campaign; original adjusted tests retained",
+  "fullCampaignSummary": "results/archive/summary.json"
+}

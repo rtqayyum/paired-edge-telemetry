@@ -1,0 +1,117 @@
+[
+  {
+    "operation": "paired_interventions",
+    "count": 2
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "paired_interventions",
+    "count": 4
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "paired_interventions",
+    "count": 6
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "policy_revision_12",
+    "attempt": 0,
+    "error": "Expecting ',' delimiter: line 933 column 2 (char 9425)",
+    "receipt": {
+      "path": "results/generation/proposed_paired_evidence/seed-91001/model_calls/call-023.json",
+      "sha256": "3f9d6b9923acb531cbf84ce1c77b246252ac6d77b79a8d57422a804c9c470284",
+      "callIndex": 23,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "context_rejection",
+    "operator": "policy_revision_12",
+    "attempt": 1,
+    "receipt": {
+      "path": "results/generation/proposed_paired_evidence/seed-91001/model_calls/call-024.json",
+      "sha256": "04f5d539c9d9997dbe299589b288eb6a2fc8981cbafae5b06a4d1dc87136e572",
+      "callIndex": 24,
+      "completionTokens": 0
+    }
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "paired_interventions",
+    "count": 8
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": true
+  }
+]

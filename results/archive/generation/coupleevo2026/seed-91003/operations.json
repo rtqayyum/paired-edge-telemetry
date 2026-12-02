@@ -1,0 +1,102 @@
+[
+  {
+    "operation": "I1",
+    "role": "report",
+    "round": 0
+  },
+  {
+    "operation": "I1",
+    "role": "report",
+    "round": 0
+  },
+  {
+    "operation": "E1",
+    "role": "report",
+    "round": 0
+  },
+  {
+    "operation": "E2",
+    "role": "report",
+    "round": 0
+  },
+  {
+    "operation": "M1",
+    "role": "report",
+    "round": 0
+  },
+  {
+    "operation": "M2",
+    "role": "report",
+    "round": 0
+  },
+  {
+    "operation": "I1",
+    "role": "dispatch",
+    "round": 0
+  },
+  {
+    "operation": "I1",
+    "role": "dispatch",
+    "round": 0
+  },
+  {
+    "operation": "E1",
+    "role": "dispatch",
+    "round": 0
+  },
+  {
+    "operation": "E2",
+    "role": "dispatch",
+    "round": 0
+  },
+  {
+    "operation": "M1",
+    "role": "dispatch",
+    "round": 0
+  },
+  {
+    "operation": "M2",
+    "role": "dispatch",
+    "round": 0
+  },
+  {
+    "operation": "reevaluate_retained_component",
+    "role": "report",
+    "round": 1
+  },
+  {
+    "operation": "reevaluate_retained_component",
+    "role": "report",
+    "round": 1
+  },
+  {
+    "operation": "E1",
+    "role": "report",
+    "round": 1
+  },
+  {
+    "operation": "E2",
+    "role": "report",
+    "round": 1
+  },
+  {
+    "operation": "M1",
+    "role": "report",
+    "round": 1
+  },
+  {
+    "operation": "M2",
+    "role": "report",
+    "round": 1
+  },
+  {
+    "operation": "reevaluate_retained_component",
+    "role": "dispatch",
+    "round": 1
+  },
+  {
+    "operation": "reevaluate_retained_component",
+    "role": "dispatch",
+    "round": 1
+  }
+]

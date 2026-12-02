@@ -1,0 +1,8 @@
+{
+  "mapNet": {
+    "originalSha256": "39c715c11fb5698af205cf81a9bcbd88b10abebd7db2bed54db3468da29f6bef",
+    "releaseSha256": "f060697bc06d4d78f714e1260410d52eb582787bf67e615157d65f56ed9a3c13",
+    "canonicalXmlUnchanged": true,
+    "change": "XML comments with local paths removed"
+  }
+}

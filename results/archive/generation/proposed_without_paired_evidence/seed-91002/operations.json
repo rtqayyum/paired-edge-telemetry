@@ -1,0 +1,140 @@
+[
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "policy_revision_1",
+    "attempt": 0,
+    "error": "Expecting ',' delimiter: line 3627 column 1 (char 6165)",
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-001.json",
+      "sha256": "e83118b18b29137efc5250dd12d361c0bfd302d5bdc4e7d278e7ceebfabc52f7",
+      "callIndex": 1,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "context_rejection",
+    "operator": "policy_revision_1",
+    "attempt": 1,
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-002.json",
+      "sha256": "e51b5fe54a0ee21d10ee81b7e55229e36dfb5b5eb1ba637f2c88e5d0278d0a6a",
+      "callIndex": 2,
+      "completionTokens": 0
+    }
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "policy_revision_6",
+    "attempt": 0,
+    "error": "Policy exceeds expression depth or role node limit",
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-012.json",
+      "sha256": "388e4ec386ae3883eed8e1a80bcf59469af0fcfbd7006363c476ca8432e01233",
+      "callIndex": 12,
+      "completionTokens": 481
+    }
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "evidence_reflection",
+    "paired": false
+  },
+  {
+    "operation": "invalid_generation",
+    "operator": "policy_revision_20",
+    "attempt": 0,
+    "error": "Expecting ',' delimiter: line 3358 column 1 (char 5967)",
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-041.json",
+      "sha256": "a0ffc83e98678fbe3aa389fd14ee569dd5526997b679f02f57753d122d7439c1",
+      "callIndex": 41,
+      "completionTokens": 2048
+    }
+  },
+  {
+    "operation": "context_rejection",
+    "operator": "policy_revision_20",
+    "attempt": 1,
+    "receipt": {
+      "path": "results/generation/proposed_without_paired_evidence/seed-91002/model_calls/call-042.json",
+      "sha256": "52223b2f99a3b75dcd88ef0e17fc8ac71a15384675550a6652513565bb973906",
+      "callIndex": 42,
+      "completionTokens": 0
+    }
+  }
+]

@@ -1,0 +1,846 @@
+{
+  "status": "PASS",
+  "physicalTestRuns": 1920,
+  "registrationSha256": "d60bb769f4ca0c3c33e9a7b00a9b1d61e0571c3898ca756c9bf8793b311c42d6",
+  "methodSummary": {
+    "proposed_paired_evidence": {
+      "criticalCompletion": 0.6425409142720405,
+      "ordinaryCompletion": 0.6863331672607326,
+      "telemetryIpBytesPerSecond": 468.1097777777778,
+      "responseCoverage": 0.9351693272908793,
+      "meanPolicyAndIpcTimeUs": 321.6497688255371,
+      "meanRespondingLatencySeconds": 0.8799698253049552,
+      "meanPerRunRespondingP95Seconds": 2.649435504233332
+    },
+    "cosmo2026": {
+      "criticalCompletion": 0.49381798929542464,
+      "ordinaryCompletion": 0.5813983145880772,
+      "telemetryIpBytesPerSecond": 751.1413333333334,
+      "responseCoverage": 0.9418172467434667,
+      "meanPolicyAndIpcTimeUs": 607.4736816534072,
+      "meanRespondingLatencySeconds": 0.8996955315867281,
+      "meanPerRunRespondingP95Seconds": 3.323358668677777
+    },
+    "reevo2024": {
+      "criticalCompletion": 0.6929313480300091,
+      "ordinaryCompletion": 0.7746124759586984,
+      "telemetryIpBytesPerSecond": 1514.9333333333334,
+      "responseCoverage": 0.9445489446081341,
+      "meanPolicyAndIpcTimeUs": 321.81674832012925,
+      "meanRespondingLatencySeconds": 0.49258948382412626,
+      "meanPerRunRespondingP95Seconds": 1.6432026176444434
+    },
+    "coupleevo2026": {
+      "criticalCompletion": 0.6256061234181934,
+      "ordinaryCompletion": 0.6833365617848048,
+      "telemetryIpBytesPerSecond": 1055.964,
+      "responseCoverage": 0.9389587301625043,
+      "meanPolicyAndIpcTimeUs": 307.70539413310155,
+      "meanRespondingLatencySeconds": 0.8750748072316374,
+      "meanPerRunRespondingP95Seconds": 2.6267121539388882
+    },
+    "power4_control": {
+      "criticalCompletion": 0.6035942349449104,
+      "ordinaryCompletion": 0.6576487118659947,
+      "telemetryIpBytesPerSecond": 1435.2000000000003,
+      "responseCoverage": 0.9359094567656623,
+      "meanPolicyAndIpcTimeUs": 319.54604035595526,
+      "meanRespondingLatencySeconds": 0.9996905313283012,
+      "meanPerRunRespondingP95Seconds": 2.591535265624999
+    },
+    "proposed_without_paired_evidence": {
+      "criticalCompletion": 0.6236870036113441,
+      "ordinaryCompletion": 0.6721290350605414,
+      "telemetryIpBytesPerSecond": 644.5226666666666,
+      "responseCoverage": 0.9352598002701714,
+      "meanPolicyAndIpcTimeUs": 308.6491361029858,
+      "meanRespondingLatencySeconds": 0.9223797031033216,
+      "meanPerRunRespondingP95Seconds": 2.6187339888638874
+    }
+  },
+  "perCase": {
+    "0": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.9302945329895799,
+        "ordinaryCompletion": 0.943757426401488,
+        "telemetryIpBytesPerSecond": 145.87733333333333,
+        "responseCoverage": 0.9534454853337736,
+        "meanPolicyAndIpcTimeUs": 283.25592800257124
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.7122191463521254,
+        "ordinaryCompletion": 0.7363356630636592,
+        "telemetryIpBytesPerSecond": 151.29599999999996,
+        "responseCoverage": 0.9397609491659054,
+        "meanPolicyAndIpcTimeUs": 551.1345771788705
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.9252411166644782,
+        "ordinaryCompletion": 0.941338334743102,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9525078265572596,
+        "meanPolicyAndIpcTimeUs": 286.98949243138765
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.9264655588643411,
+        "ordinaryCompletion": 0.947467710891284,
+        "telemetryIpBytesPerSecond": 176.79999999999998,
+        "responseCoverage": 0.9536193506101135,
+        "meanPolicyAndIpcTimeUs": 276.9916428209927
+      },
+      "power4_control": {
+        "criticalCompletion": 0.9339983320772248,
+        "ordinaryCompletion": 0.9513750886553929,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9552826922402331,
+        "meanPolicyAndIpcTimeUs": 293.99264473258097
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.9280862493814503,
+        "ordinaryCompletion": 0.9407943492649636,
+        "telemetryIpBytesPerSecond": 85.21066666666665,
+        "responseCoverage": 0.9501825265957315,
+        "meanPolicyAndIpcTimeUs": 286.0495039456859
+      }
+    },
+    "1": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.9298624740169112,
+        "ordinaryCompletion": 0.9438575674854248,
+        "telemetryIpBytesPerSecond": 405.66933333333327,
+        "responseCoverage": 0.9531224399150214,
+        "meanPolicyAndIpcTimeUs": 283.6487656272051
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.6606643723143467,
+        "ordinaryCompletion": 0.7970722317545084,
+        "telemetryIpBytesPerSecond": 637.44,
+        "responseCoverage": 0.9450912096239403,
+        "meanPolicyAndIpcTimeUs": 552.462169701143
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.9280546169845624,
+        "ordinaryCompletion": 0.9422924939362155,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.9509285675522524,
+        "meanPolicyAndIpcTimeUs": 288.2651337280986
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.9305182999104313,
+        "ordinaryCompletion": 0.9469305166749844,
+        "telemetryIpBytesPerSecond": 655.2000000000002,
+        "responseCoverage": 0.9519038879901469,
+        "meanPolicyAndIpcTimeUs": 277.17325789153995
+      },
+      "power4_control": {
+        "criticalCompletion": 0.938898128213143,
+        "ordinaryCompletion": 0.9479701074353019,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.950243402298393,
+        "meanPolicyAndIpcTimeUs": 290.34184687243084
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.9307008080062605,
+        "ordinaryCompletion": 0.9441477366398812,
+        "telemetryIpBytesPerSecond": 335.6426666666667,
+        "responseCoverage": 0.9525457722959468,
+        "meanPolicyAndIpcTimeUs": 290.79602401259126
+      }
+    },
+    "2": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.928765812609028,
+        "ordinaryCompletion": 0.9425973407981698,
+        "telemetryIpBytesPerSecond": 751.3653333333334,
+        "responseCoverage": 0.9514055697297031,
+        "meanPolicyAndIpcTimeUs": 306.82337358764136
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.8762528627538985,
+        "ordinaryCompletion": 0.8977015452212079,
+        "telemetryIpBytesPerSecond": 1545.7279999999996,
+        "responseCoverage": 0.951660995415704,
+        "meanPolicyAndIpcTimeUs": 616.2703939779095
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.9417935743937339,
+        "ordinaryCompletion": 0.9454114905894748,
+        "telemetryIpBytesPerSecond": 3352.959999999999,
+        "responseCoverage": 0.9547566647437971,
+        "meanPolicyAndIpcTimeUs": 312.0107764873906
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.9334822392352797,
+        "ordinaryCompletion": 0.9477126561076809,
+        "telemetryIpBytesPerSecond": 2335.8400000000006,
+        "responseCoverage": 0.9535067211433407,
+        "meanPolicyAndIpcTimeUs": 293.950136715902
+      },
+      "power4_control": {
+        "criticalCompletion": 0.9462334769070172,
+        "ordinaryCompletion": 0.9502193595109782,
+        "telemetryIpBytesPerSecond": 3113.7599999999993,
+        "responseCoverage": 0.9511104734184869,
+        "meanPolicyAndIpcTimeUs": 295.68177086036695
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.9319860747519184,
+        "ordinaryCompletion": 0.942396655907696,
+        "telemetryIpBytesPerSecond": 1098.1706666666666,
+        "responseCoverage": 0.950063167730652,
+        "meanPolicyAndIpcTimeUs": 301.6503175120253
+      }
+    },
+    "3": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.3628450863479396,
+        "ordinaryCompletion": 0.44302767181065883,
+        "telemetryIpBytesPerSecond": 111.00266666666668,
+        "responseCoverage": 0.9178040235127998,
+        "meanPolicyAndIpcTimeUs": 316.6422074514811
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.11244059777831908,
+        "ordinaryCompletion": 0.5999829718029172,
+        "telemetryIpBytesPerSecond": 236.15999999999997,
+        "responseCoverage": 0.9319421542290949,
+        "meanPolicyAndIpcTimeUs": 593.7949061488147
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.4117444720795588,
+        "ordinaryCompletion": 0.5458502639391407,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9320276184335742,
+        "meanPolicyAndIpcTimeUs": 326.0329970671192
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.33744780637844674,
+        "ordinaryCompletion": 0.4605270731417314,
+        "telemetryIpBytesPerSecond": 176.79999999999998,
+        "responseCoverage": 0.9260672475086242,
+        "meanPolicyAndIpcTimeUs": 308.5142317862399
+      },
+      "power4_control": {
+        "criticalCompletion": 0.28826106429795323,
+        "ordinaryCompletion": 0.42858475089297327,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9242528194262648,
+        "meanPolicyAndIpcTimeUs": 336.9580966726737
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.32924376587531484,
+        "ordinaryCompletion": 0.44008448352836926,
+        "telemetryIpBytesPerSecond": 128.05866666666668,
+        "responseCoverage": 0.9247187264924317,
+        "meanPolicyAndIpcTimeUs": 306.43353665706957
+      }
+    },
+    "4": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.3589931011407069,
+        "ordinaryCompletion": 0.4290124963489257,
+        "telemetryIpBytesPerSecond": 357.4826666666667,
+        "responseCoverage": 0.9124060336174354,
+        "meanPolicyAndIpcTimeUs": 294.52926181117067
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.2599108505453586,
+        "ordinaryCompletion": 0.28839180671956627,
+        "telemetryIpBytesPerSecond": 637.44,
+        "responseCoverage": 0.9306555977436831,
+        "meanPolicyAndIpcTimeUs": 532.3739514217388
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.44048895289111284,
+        "ordinaryCompletion": 0.6354635744226518,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.931012176570343,
+        "meanPolicyAndIpcTimeUs": 303.3111566140969
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.32018288012658325,
+        "ordinaryCompletion": 0.4009617860311775,
+        "telemetryIpBytesPerSecond": 655.2000000000002,
+        "responseCoverage": 0.9140939665292785,
+        "meanPolicyAndIpcTimeUs": 296.840373506999
+      },
+      "power4_control": {
+        "criticalCompletion": 0.2683720544813198,
+        "ordinaryCompletion": 0.338643408757734,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.9050674085255288,
+        "meanPolicyAndIpcTimeUs": 299.2471929580887
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.31775729653535956,
+        "ordinaryCompletion": 0.3853150574100796,
+        "telemetryIpBytesPerSecond": 500.1013333333333,
+        "responseCoverage": 0.9144644436893715,
+        "meanPolicyAndIpcTimeUs": 289.2250918716
+      }
+    },
+    "5": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.3604778942921896,
+        "ordinaryCompletion": 0.4291215494711042,
+        "telemetryIpBytesPerSecond": 1031.9573333333335,
+        "responseCoverage": 0.9117124504821132,
+        "meanPolicyAndIpcTimeUs": 329.01875797621176
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.3608037028820185,
+        "ordinaryCompletion": 0.6487769975018732,
+        "telemetryIpBytesPerSecond": 2557.4400000000005,
+        "responseCoverage": 0.940106166637697,
+        "meanPolicyAndIpcTimeUs": 621.3155366248269
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.5248815809737545,
+        "ordinaryCompletion": 0.6375667324939714,
+        "telemetryIpBytesPerSecond": 3352.959999999999,
+        "responseCoverage": 0.9279905275162851,
+        "meanPolicyAndIpcTimeUs": 343.2481578496458
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.3209557306009417,
+        "ordinaryCompletion": 0.40178631963797906,
+        "telemetryIpBytesPerSecond": 2336.0480000000002,
+        "responseCoverage": 0.9152577493356046,
+        "meanPolicyAndIpcTimeUs": 333.54656212403137
+      },
+      "power4_control": {
+        "criticalCompletion": 0.2668913073613924,
+        "ordinaryCompletion": 0.33473276768156407,
+        "telemetryIpBytesPerSecond": 3113.7599999999993,
+        "responseCoverage": 0.9087733039115656,
+        "meanPolicyAndIpcTimeUs": 343.5620949680811
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.3170873531296086,
+        "ordinaryCompletion": 0.3864847522882864,
+        "telemetryIpBytesPerSecond": 1712.186666666667,
+        "responseCoverage": 0.9104944126048152,
+        "meanPolicyAndIpcTimeUs": 336.7337062731588
+      }
+    },
+    "6": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.9271800190580971,
+        "ordinaryCompletion": 0.9489385288476841,
+        "telemetryIpBytesPerSecond": 145.184,
+        "responseCoverage": 0.9585993649062233,
+        "meanPolicyAndIpcTimeUs": 331.21477039231326
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.6558957841302445,
+        "ordinaryCompletion": 0.5845316236392506,
+        "telemetryIpBytesPerSecond": 102.4,
+        "responseCoverage": 0.9491733269131138,
+        "meanPolicyAndIpcTimeUs": 653.138125793954
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.9202517719213588,
+        "ordinaryCompletion": 0.9476786420565462,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9568973551222929,
+        "meanPolicyAndIpcTimeUs": 331.0785040293926
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.9299173376637544,
+        "ordinaryCompletion": 0.9546990384457021,
+        "telemetryIpBytesPerSecond": 176.79999999999998,
+        "responseCoverage": 0.9601079127354955,
+        "meanPolicyAndIpcTimeUs": 317.9659398112409
+      },
+      "power4_control": {
+        "criticalCompletion": 0.9301643453742979,
+        "ordinaryCompletion": 0.956710904083446,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9588256837296142,
+        "meanPolicyAndIpcTimeUs": 353.86564949737937
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.926454343918703,
+        "ordinaryCompletion": 0.9465341235012489,
+        "telemetryIpBytesPerSecond": 85.488,
+        "responseCoverage": 0.9560921602097674,
+        "meanPolicyAndIpcTimeUs": 326.9653173490561
+      }
+    },
+    "7": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.9243182274936097,
+        "ordinaryCompletion": 0.9457365680946466,
+        "telemetryIpBytesPerSecond": 402.8266666666667,
+        "responseCoverage": 0.9547788432293797,
+        "meanPolicyAndIpcTimeUs": 357.6506453794867
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.6000374639768494,
+        "ordinaryCompletion": 0.5752636103126545,
+        "telemetryIpBytesPerSecond": 318.72,
+        "responseCoverage": 0.948014621850957,
+        "meanPolicyAndIpcTimeUs": 675.2102366074564
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.9264098991212942,
+        "ordinaryCompletion": 0.9505418900042685,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.959405745086661,
+        "meanPolicyAndIpcTimeUs": 344.8966701294759
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.9259736929730388,
+        "ordinaryCompletion": 0.9541050839634793,
+        "telemetryIpBytesPerSecond": 655.2000000000002,
+        "responseCoverage": 0.9587581874868897,
+        "meanPolicyAndIpcTimeUs": 332.1331866646975
+      },
+      "power4_control": {
+        "criticalCompletion": 0.9376504068605916,
+        "ordinaryCompletion": 0.9558812823812962,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.9567646267144592,
+        "meanPolicyAndIpcTimeUs": 342.31503716727195
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.9285590319296664,
+        "ordinaryCompletion": 0.9468125671804362,
+        "telemetryIpBytesPerSecond": 336.4746666666667,
+        "responseCoverage": 0.9555835611247131,
+        "meanPolicyAndIpcTimeUs": 333.3245762885109
+      }
+    },
+    "8": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.9255716855473515,
+        "ordinaryCompletion": 0.9482169785810352,
+        "telemetryIpBytesPerSecond": 766.4799999999998,
+        "responseCoverage": 0.9573996349742819,
+        "meanPolicyAndIpcTimeUs": 344.6384074031761
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.6683086055592592,
+        "ordinaryCompletion": 0.6705841918672953,
+        "telemetryIpBytesPerSecond": 540.6080000000001,
+        "responseCoverage": 0.948844861770656,
+        "meanPolicyAndIpcTimeUs": 692.6352010899698
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.9421066278533614,
+        "ordinaryCompletion": 0.9491668919856384,
+        "telemetryIpBytesPerSecond": 3352.959999999999,
+        "responseCoverage": 0.9586503197982204,
+        "meanPolicyAndIpcTimeUs": 342.454715835895
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.9332430671419372,
+        "ordinaryCompletion": 0.9553315821110578,
+        "telemetryIpBytesPerSecond": 2335.8400000000006,
+        "responseCoverage": 0.9594900239656253,
+        "meanPolicyAndIpcTimeUs": 318.4788139006451
+      },
+      "power4_control": {
+        "criticalCompletion": 0.9423124218785628,
+        "ordinaryCompletion": 0.9597293979689828,
+        "telemetryIpBytesPerSecond": 3113.7599999999993,
+        "responseCoverage": 0.9597386139009814,
+        "meanPolicyAndIpcTimeUs": 339.90363941927234
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.9300045905199776,
+        "ordinaryCompletion": 0.947977594279808,
+        "telemetryIpBytesPerSecond": 1101.776,
+        "responseCoverage": 0.9569436309282937,
+        "meanPolicyAndIpcTimeUs": 332.22416822443114
+      }
+    },
+    "9": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.35580805090147805,
+        "ordinaryCompletion": 0.43101186723530677,
+        "telemetryIpBytesPerSecond": 110.17066666666666,
+        "responseCoverage": 0.9206722586504331,
+        "meanPolicyAndIpcTimeUs": 349.52313178040544
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.37538049912378024,
+        "ordinaryCompletion": 0.3304879497157721,
+        "telemetryIpBytesPerSecond": 209.728,
+        "responseCoverage": 0.9347724702103685,
+        "meanPolicyAndIpcTimeUs": 642.1452235202538
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.4037569464587875,
+        "ordinaryCompletion": 0.5434148400012772,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.939303877128648,
+        "meanPolicyAndIpcTimeUs": 344.32900555327404
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.3266591061569972,
+        "ordinaryCompletion": 0.44855111530365105,
+        "telemetryIpBytesPerSecond": 176.79999999999998,
+        "responseCoverage": 0.9322882000747105,
+        "meanPolicyAndIpcTimeUs": 327.96047703132353
+      },
+      "power4_control": {
+        "criticalCompletion": 0.27705024888166746,
+        "ordinaryCompletion": 0.41779890130781,
+        "telemetryIpBytesPerSecond": 237.11999999999998,
+        "responseCoverage": 0.9289823532698975,
+        "meanPolicyAndIpcTimeUs": 329.9400781155784
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.3214622550672506,
+        "ordinaryCompletion": 0.4254169560609886,
+        "telemetryIpBytesPerSecond": 128.752,
+        "responseCoverage": 0.9255446134322418,
+        "meanPolicyAndIpcTimeUs": 309.06812519147354
+      }
+    },
+    "10": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.352736823823809,
+        "ordinaryCompletion": 0.41519000342896567,
+        "telemetryIpBytesPerSecond": 357.41333333333347,
+        "responseCoverage": 0.9171553273344013,
+        "meanPolicyAndIpcTimeUs": 335.7716520584578
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.30062595396864583,
+        "ordinaryCompletion": 0.5123466890106114,
+        "telemetryIpBytesPerSecond": 638.6560000000001,
+        "responseCoverage": 0.943160270259543,
+        "meanPolicyAndIpcTimeUs": 595.9293744023297
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.43425430438172324,
+        "ordinaryCompletion": 0.6260392574815548,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.9360939881837422,
+        "meanPolicyAndIpcTimeUs": 322.14375664684434
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.3099114522889292,
+        "ordinaryCompletion": 0.39106228826062017,
+        "telemetryIpBytesPerSecond": 655.2000000000002,
+        "responseCoverage": 0.9211436833494004,
+        "meanPolicyAndIpcTimeUs": 304.7118975576455
+      },
+      "power4_control": {
+        "criticalCompletion": 0.2548092086857035,
+        "ordinaryCompletion": 0.32562798952962524,
+        "telemetryIpBytesPerSecond": 954.7200000000001,
+        "responseCoverage": 0.9156189900453715,
+        "meanPolicyAndIpcTimeUs": 309.82597906951366
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.3106950375191919,
+        "ordinaryCompletion": 0.37912318120165056,
+        "telemetryIpBytesPerSecond": 503.4986666666667,
+        "responseCoverage": 0.9139744017111023,
+        "meanPolicyAndIpcTimeUs": 298.55244565117715
+      }
+    },
+    "11": {
+      "proposed_paired_evidence": {
+        "criticalCompletion": 0.35363726304378584,
+        "ordinaryCompletion": 0.4155300086253803,
+        "telemetryIpBytesPerSecond": 1031.888,
+        "responseCoverage": 0.9135304958049862,
+        "meanPolicyAndIpcTimeUs": 327.0803244363246
+      },
+      "cosmo2026": {
+        "criticalCompletion": 0.34327603216024916,
+        "ordinaryCompletion": 0.33530449444761135,
+        "telemetryIpBytesPerSecond": 1438.0800000000004,
+        "responseCoverage": 0.9386243371009361,
+        "meanPolicyAndIpcTimeUs": 563.2744833736186
+      },
+      "reevo2024": {
+        "criticalCompletion": 0.5161923126363824,
+        "ordinaryCompletion": 0.6305852998505415,
+        "telemetryIpBytesPerSecond": 3352.959999999999,
+        "responseCoverage": 0.935012668604534,
+        "meanPolicyAndIpcTimeUs": 317.04061346893
+      },
+      "coupleevo2026": {
+        "criticalCompletion": 0.3125163096776399,
+        "ordinaryCompletion": 0.3909035708483104,
+        "telemetryIpBytesPerSecond": 2335.8400000000006,
+        "responseCoverage": 0.921267831220823,
+        "meanPolicyAndIpcTimeUs": 304.1982097859614
+      },
+      "power4_control": {
+        "criticalCompletion": 0.25848982432005185,
+        "ordinaryCompletion": 0.3245105841868314,
+        "telemetryIpBytesPerSecond": 3113.7599999999993,
+        "responseCoverage": 0.9162531137071529,
+        "meanPolicyAndIpcTimeUs": 298.91845393822524
+      },
+      "proposed_without_paired_evidence": {
+        "criticalCompletion": 0.312207236701428,
+        "ordinaryCompletion": 0.3804609634630885,
+        "telemetryIpBytesPerSecond": 1718.912,
+        "responseCoverage": 0.9125101864269894,
+        "meanPolicyAndIpcTimeUs": 292.76682025904944
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "cosmo2026",
+      "criticalCompletion": {
+        "difference": 0.14872292497661593,
+        "ci95": [
+          0.0604813344389917,
+          0.305490249848142
+        ],
+        "pTwoSided": 0.0347965203479652,
+        "ordinarySimultaneousLower": 0.05821053068001127
+      },
+      "ordinaryCompletion": {
+        "difference": 0.10493485267265525,
+        "ci95": [
+          0.05549950358556987,
+          0.1754588820194848
+        ],
+        "pTwoSided": 9.999000099990002e-05,
+        "ordinarySimultaneousLower": 0.05238255045090579
+      },
+      "criticalHolmP": 0.1391860813918608,
+      "overallImprovementSupported": false
+    },
+    {
+      "baseline": "reevo2024",
+      "criticalCompletion": {
+        "difference": -0.05039043375796841,
+        "ci95": [
+          -0.09373954904937604,
+          0.014358771299860226
+        ],
+        "pTwoSided": 0.0347965203479652,
+        "ordinarySimultaneousLower": -0.09556358749088774
+      },
+      "ordinaryCompletion": {
+        "difference": -0.08827930869796606,
+        "ci95": [
+          -0.14703817542255276,
+          -0.008282649135911119
+        ],
+        "pTwoSided": 9.999000099990002e-05,
+        "ordinarySimultaneousLower": -0.15050948348862742
+      },
+      "criticalHolmP": 0.1391860813918608,
+      "overallImprovementSupported": false
+    },
+    {
+      "baseline": "coupleevo2026",
+      "criticalCompletion": {
+        "difference": 0.016934790853847158,
+        "ci95": [
+          -0.013106677161668289,
+          0.057537354485244566
+        ],
+        "pTwoSided": 0.43695630436956306,
+        "ordinarySimultaneousLower": -0.016006607367918035
+      },
+      "ordinaryCompletion": {
+        "difference": 0.00299660547592766,
+        "ci95": [
+          -0.036307771533746876,
+          0.04583019197252203
+        ],
+        "pTwoSided": 0.7649235076492351,
+        "ordinarySimultaneousLower": -0.0379554940314848
+      },
+      "criticalHolmP": 0.8739126087391261,
+      "overallImprovementSupported": false
+    },
+    {
+      "baseline": "proposed_without_paired_evidence",
+      "criticalCompletion": {
+        "difference": 0.01885391066069642,
+        "ci95": [
+          -0.05216386322462852,
+          0.05927698043227942
+        ],
+        "pTwoSided": 0.5542445755424458,
+        "ordinarySimultaneousLower": -0.05446386137486389
+      },
+      "ordinaryCompletion": {
+        "difference": 0.014204132200191047,
+        "ci95": [
+          -0.04331493697641584,
+          0.046963907408315554
+        ],
+        "pTwoSided": 0.5542445755424458,
+        "ordinarySimultaneousLower": -0.04601584569080634
+      },
+      "criticalHolmP": 0.8739126087391261,
+      "overallImprovementSupported": false
+    }
+  ],
+  "identicalPolicyAliases": [
+    {
+      "policySha256": "b73c172cca497535e77ef13ec10c6f0cb396e8902040001fa2c704e0e3311955",
+      "methods": [
+        "coupleevo2026",
+        "power4_control"
+      ]
+    }
+  ],
+  "developmentCosts": {
+    "proposed_paired_evidence": [
+      {
+        "policySeed": 91001,
+        "modelCalls": 39,
+        "completionTokens": 19233,
+        "promptTokens": 199382,
+        "inferenceWallSeconds": 20784.464034941047,
+        "contextRejectedRequests": 1,
+        "chargedCompletionTokenCredits": 21281,
+        "unknownRequestDurationCount": 1,
+        "chargedTrainingEpisodeSlots": 256
+      },
+      {
+        "policySeed": 91002,
+        "modelCalls": 38,
+        "completionTokens": 28954,
+        "promptTokens": 200757,
+        "inferenceWallSeconds": 22586.191575091332,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 28954,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 256
+      },
+      {
+        "policySeed": 91003,
+        "modelCalls": 39,
+        "completionTokens": 25034,
+        "promptTokens": 208542,
+        "inferenceWallSeconds": 24906.308432482183,
+        "contextRejectedRequests": 1,
+        "chargedCompletionTokenCredits": 27082,
+        "unknownRequestDurationCount": 1,
+        "chargedTrainingEpisodeSlots": 256
+      }
+    ],
+    "reevo2024": [
+      {
+        "policySeed": 91001,
+        "modelCalls": 31,
+        "completionTokens": 14592,
+        "promptTokens": 55755,
+        "inferenceWallSeconds": 10073.90754070133,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 14592,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 240
+      },
+      {
+        "policySeed": 91002,
+        "modelCalls": 34,
+        "completionTokens": 13352,
+        "promptTokens": 59402,
+        "inferenceWallSeconds": 8980.720652151853,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 13352,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 252
+      },
+      {
+        "policySeed": 91003,
+        "modelCalls": 37,
+        "completionTokens": 21179,
+        "promptTokens": 73036,
+        "inferenceWallSeconds": 12920.614758327603,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 21179,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 252
+      }
+    ],
+    "coupleevo2026": [
+      {
+        "policySeed": 91001,
+        "modelCalls": 16,
+        "completionTokens": 4280,
+        "promptTokens": 32127,
+        "inferenceWallSeconds": 2928.534530572593,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 4280,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 252
+      },
+      {
+        "policySeed": 91002,
+        "modelCalls": 16,
+        "completionTokens": 8612,
+        "promptTokens": 31478,
+        "inferenceWallSeconds": 4529.192286264151,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 8612,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 252
+      },
+      {
+        "policySeed": 91003,
+        "modelCalls": 16,
+        "completionTokens": 4394,
+        "promptTokens": 33120,
+        "inferenceWallSeconds": 3545.694573394954,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 4394,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 252
+      }
+    ],
+    "proposed_without_paired_evidence": [
+      {
+        "policySeed": 91001,
+        "modelCalls": 44,
+        "completionTokens": 29007,
+        "promptTokens": 158775,
+        "inferenceWallSeconds": 17073.77613801509,
+        "contextRejectedRequests": 2,
+        "chargedCompletionTokenCredits": 33103,
+        "unknownRequestDurationCount": 1,
+        "chargedTrainingEpisodeSlots": 252
+      },
+      {
+        "policySeed": 91002,
+        "modelCalls": 43,
+        "completionTokens": 21376,
+        "promptTokens": 158600,
+        "inferenceWallSeconds": 15744.430835593492,
+        "contextRejectedRequests": 2,
+        "chargedCompletionTokenCredits": 25472,
+        "unknownRequestDurationCount": 1,
+        "chargedTrainingEpisodeSlots": 252
+      },
+      {
+        "policySeed": 91003,
+        "modelCalls": 41,
+        "completionTokens": 17349,
+        "promptTokens": 145436,
+        "inferenceWallSeconds": 12562.27772430703,
+        "contextRejectedRequests": 0,
+        "chargedCompletionTokenCredits": 17349,
+        "unknownRequestDurationCount": 0,
+        "chargedTrainingEpisodeSlots": 252
+      }
+    ],
+    "cosmo2026": {
+      "independentRuns": 36,
+      "encoderCollectionEpisodes": 720,
+      "jointTrainingEpisodes": 2880,
+      "encoderEpochsPerRun": 50,
+      "note": "Specialized per scenario and development seed; training cost is larger and reported separately."
+    }
+  },
+  "uncertainty": "Paired crossed bootstrap over three development seeds and ten shared environments; twelve fixed scenario strata",
+  "ordinaryGuard": "One-sided Bonferroni lower bounds across four comparisons; margin -2 percentage points",
+  "scope": "One archived Dubai map; simulated NR access with static initial associations; comparator algorithms are disclosed adaptations"
+}

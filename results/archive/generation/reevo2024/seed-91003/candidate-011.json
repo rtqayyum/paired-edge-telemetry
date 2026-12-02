@@ -1,0 +1,29 @@
+{
+  "valid": false,
+  "error": "Invalid program schema",
+  "slot": 11,
+  "thought": "Malformed real-model output after charged repair: Expecting ',' delimiter: line 1 column 2306 (char 2305)",
+  "document": {},
+  "origin": {
+    "methodId": "reevo2024",
+    "kind": "generated",
+    "callReceiptSha256": "531aea5bfe13bfa741cd79928e8372b6a14b66500a17bb9a494f7e37d4d811f5",
+    "callReceipt": "results/generation/reevo2024/seed-91003/model_calls/call-017.json",
+    "operator": "reevo_mutation_1_0",
+    "generationRole": "whole",
+    "attempts": [
+      {
+        "path": "results/generation/reevo2024/seed-91003/model_calls/call-016.json",
+        "sha256": "b64925c1a72dd37205b5e6049b998ba561a9081fd204ebcad433c77386e01d39",
+        "callIndex": 16,
+        "completionTokens": 2048
+      },
+      {
+        "path": "results/generation/reevo2024/seed-91003/model_calls/call-017.json",
+        "sha256": "531aea5bfe13bfa741cd79928e8372b6a14b66500a17bb9a494f7e37d4d811f5",
+        "callIndex": 17,
+        "completionTokens": 2048
+      }
+    ]
+  }
+}
